@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-29T07:35:51+00:00",
+  "generated_at": "2026-11-29T20:44:58+00:00",
   "company_count": 419,
-  "job_count": 42156,
-  "open_job_count": 22467,
+  "job_count": 42165,
+  "open_job_count": 22465,
   "companies": [
     {
       "company_name": "Access AG",
@@ -125,8 +125,8 @@
       "company_name": "Cohere",
       "source_board": "ashby",
       "slug": "cohere",
-      "job_count": 203,
-      "open_job_count": 121,
+      "job_count": 204,
+      "open_job_count": 122,
       "updated_at": "2026-11-29T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -593,8 +593,8 @@
       "company_name": "Adyen",
       "source_board": "greenhouse",
       "slug": "adyen",
-      "job_count": 436,
-      "open_job_count": 233,
+      "job_count": 437,
+      "open_job_count": 234,
       "updated_at": "2026-11-29T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -684,7 +684,7 @@
       "source_board": "greenhouse",
       "slug": "brex",
       "job_count": 443,
-      "open_job_count": 266,
+      "open_job_count": 262,
       "updated_at": "2026-11-29T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1574,8 +1574,8 @@
       "company_name": "Audemars Piguet",
       "source_board": "smartrecruiters",
       "slug": "audemarspiguet",
-      "job_count": 175,
-      "open_job_count": 77,
+      "job_count": 176,
+      "open_job_count": 78,
       "updated_at": "2026-11-29T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1583,7 +1583,7 @@
       "company_name": "Bosch Group",
       "source_board": "smartrecruiters",
       "slug": "BoschGroup",
-      "job_count": 9744,
+      "job_count": 9745,
       "open_job_count": 5180,
       "updated_at": "2026-11-29T00:00:00+00:00",
       "last_read_complete": true
@@ -1628,8 +1628,8 @@
       "company_name": "Delivery Hero",
       "source_board": "smartrecruiters",
       "slug": "deliveryhero",
-      "job_count": 2336,
-      "open_job_count": 801,
+      "job_count": 2340,
+      "open_job_count": 805,
       "updated_at": "2026-11-29T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1728,7 +1728,7 @@
       "source_board": "smartrecruiters",
       "slug": "sgs",
       "job_count": 7175,
-      "open_job_count": 3969,
+      "open_job_count": 3963,
       "updated_at": "2026-11-29T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1763,8 +1763,8 @@
       "company_name": "Wise",
       "source_board": "smartrecruiters",
       "slug": "wise",
-      "job_count": 1302,
-      "open_job_count": 417,
+      "job_count": 1303,
+      "open_job_count": 418,
       "updated_at": "2026-11-29T00:00:00+00:00",
       "last_read_complete": true
     },

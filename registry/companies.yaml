@@ -1091,6 +1091,12 @@ companies:
   source: curated
   added_at: '2026-09-24T20:20:27+00:00'
   enabled: true
+- name: Evolution AG
+  provider: smartrecruiters
+  slug: evolution
+  source: zefix
+  added_at: '2026-12-02T00:32:17+00:00'
+  enabled: true
 - name: Freshworks
   provider: smartrecruiters
   slug: freshworks
@@ -1798,6 +1804,12 @@ companies:
   slug: la-ruche
   source: zefix
   added_at: '2026-11-06T13:25:11+00:00'
+  enabled: true
+- name: Laura SA
+  provider: workable
+  slug: laura
+  source: zefix
+  added_at: '2026-12-02T00:27:51+00:00'
   enabled: true
 - name: Lembro SA
   provider: workable

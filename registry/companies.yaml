@@ -1313,6 +1313,12 @@ companies:
   source: curated
   added_at: '2026-09-24T20:15:36+00:00'
   enabled: true
+- name: Amcor AG
+  provider: workable
+  slug: amcor
+  source: zefix
+  added_at: '2026-12-05T14:44:32+00:00'
+  enabled: true
 - name: Archetype SA
   provider: workable
   slug: archetype

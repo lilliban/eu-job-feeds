@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-06T07:41:48+00:00",
-  "company_count": 424,
-  "job_count": 44712,
+  "generated_at": "2026-12-06T20:42:48+00:00",
+  "company_count": 426,
+  "job_count": 44730,
   "open_job_count": 22031,
   "companies": [
     {
@@ -206,8 +206,8 @@
       "company_name": "FullStory",
       "source_board": "ashby",
       "slug": "fullstory",
-      "job_count": 18,
-      "open_job_count": 12,
+      "job_count": 19,
+      "open_job_count": 13,
       "updated_at": "2026-12-06T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -710,8 +710,8 @@
       "company_name": "Celonis",
       "source_board": "greenhouse",
       "slug": "celonis",
-      "job_count": 454,
-      "open_job_count": 234,
+      "job_count": 455,
+      "open_job_count": 237,
       "updated_at": "2026-12-06T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -728,8 +728,8 @@
       "company_name": "Cloudflare",
       "source_board": "greenhouse",
       "slug": "cloudflare",
-      "job_count": 814,
-      "open_job_count": 539,
+      "job_count": 815,
+      "open_job_count": 541,
       "updated_at": "2026-12-06T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -774,7 +774,7 @@
       "source_board": "greenhouse",
       "slug": "databricks",
       "job_count": 1337,
-      "open_job_count": 847,
+      "open_job_count": 846,
       "updated_at": "2026-12-06T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -896,6 +896,15 @@
       "last_read_complete": true
     },
     {
+      "company_name": "Help SA",
+      "source_board": "greenhouse",
+      "slug": "help",
+      "job_count": 11,
+      "open_job_count": 11,
+      "updated_at": "2026-12-06T00:00:00+00:00",
+      "last_read_complete": true
+    },
+    {
       "company_name": "Hex Technologies",
       "source_board": "greenhouse",
       "slug": "hextechnologies",
@@ -999,7 +1008,7 @@
       "source_board": "greenhouse",
       "slug": "mixpanel",
       "job_count": 87,
-      "open_job_count": 36,
+      "open_job_count": 35,
       "updated_at": "2026-12-06T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1026,7 +1035,7 @@
       "source_board": "greenhouse",
       "slug": "neo4j",
       "job_count": 111,
-      "open_job_count": 65,
+      "open_job_count": 64,
       "updated_at": "2026-12-06T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1053,7 +1062,7 @@
       "source_board": "greenhouse",
       "slug": "okta",
       "job_count": 747,
-      "open_job_count": 360,
+      "open_job_count": 358,
       "updated_at": "2026-12-06T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1152,7 +1161,7 @@
       "source_board": "greenhouse",
       "slug": "scout24",
       "job_count": 39,
-      "open_job_count": 18,
+      "open_job_count": 17,
       "updated_at": "2026-12-06T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1206,7 +1215,7 @@
       "source_board": "greenhouse",
       "slug": "stripe",
       "job_count": 1281,
-      "open_job_count": 750,
+      "open_job_count": 751,
       "updated_at": "2026-12-06T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1583,8 +1592,8 @@
       "company_name": "Audemars Piguet",
       "source_board": "smartrecruiters",
       "slug": "audemarspiguet",
-      "job_count": 196,
-      "open_job_count": 84,
+      "job_count": 197,
+      "open_job_count": 85,
       "updated_at": "2026-12-06T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1592,7 +1601,7 @@
       "company_name": "Bosch Group",
       "source_board": "smartrecruiters",
       "slug": "BoschGroup",
-      "job_count": 10274,
+      "job_count": 10275,
       "open_job_count": 5130,
       "updated_at": "2026-12-06T00:00:00+00:00",
       "last_read_complete": true
@@ -1637,8 +1646,8 @@
       "company_name": "Delivery Hero",
       "source_board": "smartrecruiters",
       "slug": "deliveryhero",
-      "job_count": 2473,
-      "open_job_count": 786,
+      "job_count": 2474,
+      "open_job_count": 787,
       "updated_at": "2026-12-06T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1710,7 +1719,7 @@
       "source_board": "smartrecruiters",
       "slug": "nexthink",
       "job_count": 178,
-      "open_job_count": 56,
+      "open_job_count": 55,
       "updated_at": "2026-12-06T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1745,8 +1754,8 @@
       "company_name": "SGS Group",
       "source_board": "smartrecruiters",
       "slug": "sgs",
-      "job_count": 7496,
-      "open_job_count": 3407,
+      "job_count": 7497,
+      "open_job_count": 3394,
       "updated_at": "2026-12-06T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -2843,6 +2852,15 @@
       "company_name": "Metabase",
       "source_board": "workable",
       "slug": "metabase",
+      "job_count": 0,
+      "open_job_count": 0,
+      "updated_at": "2026-12-06T00:00:00+00:00",
+      "last_read_complete": true
+    },
+    {
+      "company_name": "Metanord SA",
+      "source_board": "workable",
+      "slug": "metanord",
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-06T00:00:00+00:00",

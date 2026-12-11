@@ -1553,6 +1553,12 @@ companies:
   source: zefix
   added_at: '2026-11-09T14:35:09+00:00'
   enabled: true
+- name: Dover AG
+  provider: workable
+  slug: dover
+  source: zefix
+  added_at: '2026-12-11T22:27:55+00:00'
+  enabled: true
 - name: Dunex S.A.
   provider: workable
   slug: dunex

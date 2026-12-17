@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-17T06:02:29+00:00",
+  "generated_at": "2026-12-17T13:12:38+00:00",
   "company_count": 430,
-  "job_count": 48723,
-  "open_job_count": 21636,
+  "job_count": 48855,
+  "open_job_count": 21680,
   "companies": [
     {
       "company_name": "Access AG",
@@ -35,8 +35,8 @@
       "company_name": "Alan",
       "source_board": "ashby",
       "slug": "alan",
-      "job_count": 430,
-      "open_job_count": 131,
+      "job_count": 431,
+      "open_job_count": 129,
       "updated_at": "2026-12-17T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -126,7 +126,7 @@
       "source_board": "ashby",
       "slug": "cohere",
       "job_count": 241,
-      "open_job_count": 128,
+      "open_job_count": 127,
       "updated_at": "2026-12-17T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -179,8 +179,8 @@
       "company_name": "Doctolib",
       "source_board": "ashby",
       "slug": "doctolib",
-      "job_count": 289,
-      "open_job_count": 119,
+      "job_count": 290,
+      "open_job_count": 120,
       "updated_at": "2026-12-17T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -342,7 +342,7 @@
       "source_board": "ashby",
       "slug": "miro",
       "job_count": 34,
-      "open_job_count": 11,
+      "open_job_count": 10,
       "updated_at": "2026-12-17T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -396,7 +396,7 @@
       "source_board": "ashby",
       "slug": "paddle",
       "job_count": 42,
-      "open_job_count": 11,
+      "open_job_count": 10,
       "updated_at": "2026-12-17T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -441,7 +441,7 @@
       "source_board": "ashby",
       "slug": "qonto",
       "job_count": 159,
-      "open_job_count": 59,
+      "open_job_count": 60,
       "updated_at": "2026-12-17T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -459,7 +459,7 @@
       "source_board": "ashby",
       "slug": "ramp",
       "job_count": 285,
-      "open_job_count": 186,
+      "open_job_count": 185,
       "updated_at": "2026-12-17T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -539,8 +539,8 @@
       "company_name": "Snowflake",
       "source_board": "ashby",
       "slug": "snowflake",
-      "job_count": 781,
-      "open_job_count": 409,
+      "job_count": 784,
+      "open_job_count": 408,
       "updated_at": "2026-12-17T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -612,7 +612,7 @@
       "source_board": "greenhouse",
       "slug": "adyen",
       "job_count": 483,
-      "open_job_count": 230,
+      "open_job_count": 229,
       "updated_at": "2026-12-17T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -620,8 +620,8 @@
       "company_name": "Airbnb",
       "source_board": "greenhouse",
       "slug": "airbnb",
-      "job_count": 475,
-      "open_job_count": 179,
+      "job_count": 476,
+      "open_job_count": 177,
       "updated_at": "2026-12-17T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -675,7 +675,7 @@
       "source_board": "greenhouse",
       "slug": "asana",
       "job_count": 237,
-      "open_job_count": 120,
+      "open_job_count": 119,
       "updated_at": "2026-12-17T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -692,8 +692,8 @@
       "company_name": "Braze",
       "source_board": "greenhouse",
       "slug": "braze",
-      "job_count": 716,
-      "open_job_count": 400,
+      "job_count": 717,
+      "open_job_count": 401,
       "updated_at": "2026-12-17T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -728,8 +728,8 @@
       "company_name": "Celonis",
       "source_board": "greenhouse",
       "slug": "celonis",
-      "job_count": 492,
-      "open_job_count": 248,
+      "job_count": 495,
+      "open_job_count": 253,
       "updated_at": "2026-12-17T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -746,8 +746,8 @@
       "company_name": "Cloudflare",
       "source_board": "greenhouse",
       "slug": "cloudflare",
-      "job_count": 882,
-      "open_job_count": 559,
+      "job_count": 883,
+      "open_job_count": 558,
       "updated_at": "2026-12-17T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -756,7 +756,7 @@
       "source_board": "greenhouse",
       "slug": "conga",
       "job_count": 93,
-      "open_job_count": 47,
+      "open_job_count": 48,
       "updated_at": "2026-12-17T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -765,7 +765,7 @@
       "source_board": "greenhouse",
       "slug": "contentful",
       "job_count": 64,
-      "open_job_count": 46,
+      "open_job_count": 45,
       "updated_at": "2026-12-17T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -783,7 +783,7 @@
       "source_board": "greenhouse",
       "slug": "customerio",
       "job_count": 47,
-      "open_job_count": 15,
+      "open_job_count": 14,
       "updated_at": "2026-12-17T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -791,8 +791,8 @@
       "company_name": "Databricks",
       "source_board": "greenhouse",
       "slug": "databricks",
-      "job_count": 1405,
-      "open_job_count": 782,
+      "job_count": 1409,
+      "open_job_count": 777,
       "updated_at": "2026-12-17T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -800,8 +800,8 @@
       "company_name": "Datadog",
       "source_board": "greenhouse",
       "slug": "datadog",
-      "job_count": 748,
-      "open_job_count": 400,
+      "job_count": 751,
+      "open_job_count": 404,
       "updated_at": "2026-12-17T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -837,7 +837,7 @@
       "source_board": "greenhouse",
       "slug": "elastic",
       "job_count": 861,
-      "open_job_count": 316,
+      "open_job_count": 310,
       "updated_at": "2026-12-17T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -846,7 +846,7 @@
       "source_board": "greenhouse",
       "slug": "figma",
       "job_count": 287,
-      "open_job_count": 154,
+      "open_job_count": 155,
       "updated_at": "2026-12-17T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -855,7 +855,7 @@
       "source_board": "greenhouse",
       "slug": "fivetran",
       "job_count": 405,
-      "open_job_count": 175,
+      "open_job_count": 174,
       "updated_at": "2026-12-17T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -872,8 +872,8 @@
       "company_name": "GitLab",
       "source_board": "greenhouse",
       "slug": "gitlab",
-      "job_count": 526,
-      "open_job_count": 239,
+      "job_count": 527,
+      "open_job_count": 240,
       "updated_at": "2026-12-17T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -882,7 +882,7 @@
       "source_board": "greenhouse",
       "slug": "grafanalabs",
       "job_count": 353,
-      "open_job_count": 120,
+      "open_job_count": 119,
       "updated_at": "2026-12-17T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -962,8 +962,8 @@
       "company_name": "Intercom",
       "source_board": "greenhouse",
       "slug": "intercom",
-      "job_count": 221,
-      "open_job_count": 151,
+      "job_count": 223,
+      "open_job_count": 153,
       "updated_at": "2026-12-17T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1026,7 +1026,7 @@
       "source_board": "greenhouse",
       "slug": "mixpanel",
       "job_count": 96,
-      "open_job_count": 38,
+      "open_job_count": 37,
       "updated_at": "2026-12-17T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1035,7 +1035,7 @@
       "source_board": "greenhouse",
       "slug": "mongodb",
       "job_count": 836,
-      "open_job_count": 453,
+      "open_job_count": 449,
       "updated_at": "2026-12-17T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1061,8 +1061,8 @@
       "company_name": "New Relic",
       "source_board": "greenhouse",
       "slug": "newrelic",
-      "job_count": 132,
-      "open_job_count": 41,
+      "job_count": 133,
+      "open_job_count": 42,
       "updated_at": "2026-12-17T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1080,7 +1080,7 @@
       "source_board": "greenhouse",
       "slug": "okta",
       "job_count": 808,
-      "open_job_count": 341,
+      "open_job_count": 338,
       "updated_at": "2026-12-17T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1161,7 +1161,7 @@
       "source_board": "greenhouse",
       "slug": "scaleai",
       "job_count": 267,
-      "open_job_count": 164,
+      "open_job_count": 162,
       "updated_at": "2026-12-17T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1178,8 +1178,8 @@
       "company_name": "Scout24 Switzerland",
       "source_board": "greenhouse",
       "slug": "scout24",
-      "job_count": 45,
-      "open_job_count": 13,
+      "job_count": 46,
+      "open_job_count": 14,
       "updated_at": "2026-12-17T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1232,8 +1232,8 @@
       "company_name": "Stripe",
       "source_board": "greenhouse",
       "slug": "stripe",
-      "job_count": 1366,
-      "open_job_count": 738,
+      "job_count": 1369,
+      "open_job_count": 741,
       "updated_at": "2026-12-17T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1242,7 +1242,7 @@
       "source_board": "greenhouse",
       "slug": "sunrise",
       "job_count": 45,
-      "open_job_count": 18,
+      "open_job_count": 17,
       "updated_at": "2026-12-17T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1260,7 +1260,7 @@
       "source_board": "greenhouse",
       "slug": "twilio",
       "job_count": 342,
-      "open_job_count": 106,
+      "open_job_count": 105,
       "updated_at": "2026-12-17T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1502,8 +1502,8 @@
       "company_name": "Personio",
       "source_board": "personio",
       "slug": "personio",
-      "job_count": 98,
-      "open_job_count": 68,
+      "job_count": 100,
+      "open_job_count": 70,
       "updated_at": "2026-12-17T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1565,8 +1565,8 @@
       "company_name": "Kuoni",
       "source_board": "recruitee",
       "slug": "kuoni",
-      "job_count": 121,
-      "open_job_count": 82,
+      "job_count": 122,
+      "open_job_count": 83,
       "updated_at": "2026-12-17T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1619,7 +1619,7 @@
       "company_name": "Audemars Piguet",
       "source_board": "smartrecruiters",
       "slug": "audemarspiguet",
-      "job_count": 215,
+      "job_count": 216,
       "open_job_count": 87,
       "updated_at": "2026-12-17T00:00:00+00:00",
       "last_read_complete": true
@@ -1628,8 +1628,8 @@
       "company_name": "Bosch Group",
       "source_board": "smartrecruiters",
       "slug": "BoschGroup",
-      "job_count": 11336,
-      "open_job_count": 5043,
+      "job_count": 11391,
+      "open_job_count": 5080,
       "updated_at": "2026-12-17T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1673,8 +1673,8 @@
       "company_name": "Delivery Hero",
       "source_board": "smartrecruiters",
       "slug": "deliveryhero",
-      "job_count": 2740,
-      "open_job_count": 799,
+      "job_count": 2752,
+      "open_job_count": 810,
       "updated_at": "2026-12-17T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1682,8 +1682,8 @@
       "company_name": "Evolution AG",
       "source_board": "smartrecruiters",
       "slug": "evolution",
-      "job_count": 338,
-      "open_job_count": 275,
+      "job_count": 340,
+      "open_job_count": 277,
       "updated_at": "2026-12-17T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1692,7 +1692,7 @@
       "source_board": "smartrecruiters",
       "slug": "freshworks",
       "job_count": 329,
-      "open_job_count": 115,
+      "open_job_count": 114,
       "updated_at": "2026-12-17T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1727,8 +1727,8 @@
       "company_name": "MERITIS AG",
       "source_board": "smartrecruiters",
       "slug": "meritis",
-      "job_count": 469,
-      "open_job_count": 134,
+      "job_count": 473,
+      "open_job_count": 138,
       "updated_at": "2026-12-17T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1745,8 +1745,8 @@
       "company_name": "Nexthink",
       "source_board": "smartrecruiters",
       "slug": "nexthink",
-      "job_count": 204,
-      "open_job_count": 57,
+      "job_count": 206,
+      "open_job_count": 58,
       "updated_at": "2026-12-17T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1781,8 +1781,8 @@
       "company_name": "SGS Group",
       "source_board": "smartrecruiters",
       "slug": "sgs",
-      "job_count": 7977,
-      "open_job_count": 3339,
+      "job_count": 7997,
+      "open_job_count": 3341,
       "updated_at": "2026-12-17T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1799,8 +1799,8 @@
       "company_name": "Swissquote",
       "source_board": "smartrecruiters",
       "slug": "swissquote",
-      "job_count": 115,
-      "open_job_count": 42,
+      "job_count": 116,
+      "open_job_count": 43,
       "updated_at": "2026-12-17T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1817,8 +1817,8 @@
       "company_name": "Wise",
       "source_board": "smartrecruiters",
       "slug": "wise",
-      "job_count": 1541,
-      "open_job_count": 334,
+      "job_count": 1544,
+      "open_job_count": 332,
       "updated_at": "2026-12-17T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -3005,8 +3005,8 @@
       "company_name": "Netcetera",
       "source_board": "workable",
       "slug": "netcetera",
-      "job_count": 45,
-      "open_job_count": 37,
+      "job_count": 48,
+      "open_job_count": 40,
       "updated_at": "2026-12-17T00:00:00+00:00",
       "last_read_complete": true
     },

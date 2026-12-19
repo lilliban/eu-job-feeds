@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-19T17:14:25+00:00",
+  "generated_at": "2026-12-19T21:28:46+00:00",
   "company_count": 433,
-  "job_count": 49702,
-  "open_job_count": 21532,
+  "job_count": 49704,
+  "open_job_count": 21528,
   "companies": [
     {
       "company_name": "Access AG",
@@ -629,8 +629,8 @@
       "company_name": "Adyen",
       "source_board": "greenhouse",
       "slug": "adyen",
-      "job_count": 487,
-      "open_job_count": 206,
+      "job_count": 488,
+      "open_job_count": 207,
       "updated_at": "2026-12-19T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -900,7 +900,7 @@
       "source_board": "greenhouse",
       "slug": "grafanalabs",
       "job_count": 359,
-      "open_job_count": 111,
+      "open_job_count": 110,
       "updated_at": "2026-12-19T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -927,7 +927,7 @@
       "source_board": "greenhouse",
       "slug": "hellofresh",
       "job_count": 992,
-      "open_job_count": 342,
+      "open_job_count": 341,
       "updated_at": "2026-12-19T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1656,7 +1656,7 @@
       "source_board": "smartrecruiters",
       "slug": "BoschGroup",
       "job_count": 11565,
-      "open_job_count": 4970,
+      "open_job_count": 4969,
       "updated_at": "2026-12-19T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1700,8 +1700,8 @@
       "company_name": "Delivery Hero",
       "source_board": "smartrecruiters",
       "slug": "deliveryhero",
-      "job_count": 2799,
-      "open_job_count": 802,
+      "job_count": 2800,
+      "open_job_count": 803,
       "updated_at": "2026-12-19T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1710,7 +1710,7 @@
       "source_board": "smartrecruiters",
       "slug": "evolution",
       "job_count": 357,
-      "open_job_count": 276,
+      "open_job_count": 275,
       "updated_at": "2026-12-19T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1809,7 +1809,7 @@
       "source_board": "smartrecruiters",
       "slug": "sgs",
       "job_count": 8067,
-      "open_job_count": 3321,
+      "open_job_count": 3319,
       "updated_at": "2026-12-19T00:00:00+00:00",
       "last_read_complete": true
     },

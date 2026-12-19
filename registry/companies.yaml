@@ -125,6 +125,12 @@ companies:
   source: discovered
   added_at: '2026-09-26T17:17:56+00:00'
   enabled: true
+- name: Filigran AG
+  provider: ashby
+  slug: filigran
+  source: zefix
+  added_at: '2026-12-19T11:28:06+00:00'
+  enabled: true
 - name: Frontify
   provider: ashby
   slug: frontify
@@ -322,6 +328,12 @@ companies:
   slug: rifa
   source: zefix
   added_at: '2026-11-03T13:11:57+00:00'
+  enabled: true
+- name: Rogo SA
+  provider: ashby
+  slug: rogo
+  source: zefix
+  added_at: '2026-12-19T11:15:57+00:00'
   enabled: true
 - name: Runway
   provider: ashby

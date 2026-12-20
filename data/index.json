@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-20T05:09:37+00:00",
+  "generated_at": "2026-12-20T12:23:19+00:00",
   "company_count": 433,
-  "job_count": 49706,
-  "open_job_count": 21516,
+  "job_count": 49709,
+  "open_job_count": 21513,
   "companies": [
     {
       "company_name": "Access AG",
@@ -36,7 +36,7 @@
       "source_board": "ashby",
       "slug": "alan",
       "job_count": 453,
-      "open_job_count": 122,
+      "open_job_count": 121,
       "updated_at": "2026-12-20T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -396,7 +396,7 @@
       "source_board": "ashby",
       "slug": "notion",
       "job_count": 244,
-      "open_job_count": 173,
+      "open_job_count": 172,
       "updated_at": "2026-12-20T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -638,8 +638,8 @@
       "company_name": "Airbnb",
       "source_board": "greenhouse",
       "slug": "airbnb",
-      "job_count": 500,
-      "open_job_count": 189,
+      "job_count": 501,
+      "open_job_count": 190,
       "updated_at": "2026-12-20T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -765,7 +765,7 @@
       "source_board": "greenhouse",
       "slug": "cloudflare",
       "job_count": 899,
-      "open_job_count": 561,
+      "open_job_count": 560,
       "updated_at": "2026-12-20T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -855,7 +855,7 @@
       "source_board": "greenhouse",
       "slug": "elastic",
       "job_count": 879,
-      "open_job_count": 324,
+      "open_job_count": 323,
       "updated_at": "2026-12-20T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1206,7 +1206,7 @@
       "source_board": "greenhouse",
       "slug": "sigmacomputing",
       "job_count": 103,
-      "open_job_count": 75,
+      "open_job_count": 74,
       "updated_at": "2026-12-20T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1323,7 +1323,7 @@
       "source_board": "greenhouse",
       "slug": "yotpo",
       "job_count": 27,
-      "open_job_count": 6,
+      "open_job_count": 7,
       "updated_at": "2026-12-20T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1521,7 +1521,7 @@
       "source_board": "personio",
       "slug": "personio",
       "job_count": 104,
-      "open_job_count": 73,
+      "open_job_count": 74,
       "updated_at": "2026-12-20T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1656,7 +1656,7 @@
       "source_board": "smartrecruiters",
       "slug": "BoschGroup",
       "job_count": 11566,
-      "open_job_count": 4970,
+      "open_job_count": 4968,
       "updated_at": "2026-12-20T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1808,7 +1808,7 @@
       "company_name": "SGS Group",
       "source_board": "smartrecruiters",
       "slug": "sgs",
-      "job_count": 8067,
+      "job_count": 8068,
       "open_job_count": 3319,
       "updated_at": "2026-12-20T00:00:00+00:00",
       "last_read_complete": true
@@ -1844,8 +1844,8 @@
       "company_name": "Wise",
       "source_board": "smartrecruiters",
       "slug": "wise",
-      "job_count": 1560,
-      "open_job_count": 319,
+      "job_count": 1561,
+      "open_job_count": 320,
       "updated_at": "2026-12-20T00:00:00+00:00",
       "last_read_complete": true
     },

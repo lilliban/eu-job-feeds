@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-20T17:31:54+00:00",
+  "generated_at": "2026-12-20T21:48:28+00:00",
   "company_count": 433,
-  "job_count": 49730,
-  "open_job_count": 21522,
+  "job_count": 49731,
+  "open_job_count": 21508,
   "companies": [
     {
       "company_name": "Access AG",
@@ -504,7 +504,7 @@
       "source_board": "ashby",
       "slug": "rogo",
       "job_count": 100,
-      "open_job_count": 100,
+      "open_job_count": 99,
       "updated_at": "2026-12-20T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -720,7 +720,7 @@
       "source_board": "greenhouse",
       "slug": "brex",
       "job_count": 545,
-      "open_job_count": 283,
+      "open_job_count": 278,
       "updated_at": "2026-12-20T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -810,7 +810,7 @@
       "source_board": "greenhouse",
       "slug": "databricks",
       "job_count": 1416,
-      "open_job_count": 745,
+      "open_job_count": 744,
       "updated_at": "2026-12-20T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -927,7 +927,7 @@
       "source_board": "greenhouse",
       "slug": "hellofresh",
       "job_count": 993,
-      "open_job_count": 341,
+      "open_job_count": 340,
       "updated_at": "2026-12-20T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1250,8 +1250,8 @@
       "company_name": "Stripe",
       "source_board": "greenhouse",
       "slug": "stripe",
-      "job_count": 1386,
-      "open_job_count": 741,
+      "job_count": 1387,
+      "open_job_count": 742,
       "updated_at": "2026-12-20T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1296,7 +1296,7 @@
       "source_board": "greenhouse",
       "slug": "vercel",
       "job_count": 137,
-      "open_job_count": 82,
+      "open_job_count": 81,
       "updated_at": "2026-12-20T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1701,7 +1701,7 @@
       "source_board": "smartrecruiters",
       "slug": "deliveryhero",
       "job_count": 2805,
-      "open_job_count": 805,
+      "open_job_count": 802,
       "updated_at": "2026-12-20T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1809,7 +1809,7 @@
       "source_board": "smartrecruiters",
       "slug": "sgs",
       "job_count": 8069,
-      "open_job_count": 3310,
+      "open_job_count": 3307,
       "updated_at": "2026-12-20T00:00:00+00:00",
       "last_read_complete": true
     },

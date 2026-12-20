@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-20T12:23:19+00:00",
+  "generated_at": "2026-12-20T17:31:54+00:00",
   "company_count": 433,
-  "job_count": 49709,
-  "open_job_count": 21513,
+  "job_count": 49730,
+  "open_job_count": 21522,
   "companies": [
     {
       "company_name": "Access AG",
@@ -449,8 +449,8 @@
       "company_name": "Qonto",
       "source_board": "ashby",
       "slug": "qonto",
-      "job_count": 165,
-      "open_job_count": 58,
+      "job_count": 166,
+      "open_job_count": 59,
       "updated_at": "2026-12-20T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -774,7 +774,7 @@
       "source_board": "greenhouse",
       "slug": "conga",
       "job_count": 95,
-      "open_job_count": 46,
+      "open_job_count": 45,
       "updated_at": "2026-12-20T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -926,7 +926,7 @@
       "company_name": "HelloFresh",
       "source_board": "greenhouse",
       "slug": "hellofresh",
-      "job_count": 992,
+      "job_count": 993,
       "open_job_count": 341,
       "updated_at": "2026-12-20T00:00:00+00:00",
       "last_read_complete": true
@@ -1655,8 +1655,8 @@
       "company_name": "Bosch Group",
       "source_board": "smartrecruiters",
       "slug": "BoschGroup",
-      "job_count": 11566,
-      "open_job_count": 4968,
+      "job_count": 11579,
+      "open_job_count": 4981,
       "updated_at": "2026-12-20T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1700,8 +1700,8 @@
       "company_name": "Delivery Hero",
       "source_board": "smartrecruiters",
       "slug": "deliveryhero",
-      "job_count": 2800,
-      "open_job_count": 800,
+      "job_count": 2805,
+      "open_job_count": 805,
       "updated_at": "2026-12-20T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1808,8 +1808,8 @@
       "company_name": "SGS Group",
       "source_board": "smartrecruiters",
       "slug": "sgs",
-      "job_count": 8068,
-      "open_job_count": 3319,
+      "job_count": 8069,
+      "open_job_count": 3310,
       "updated_at": "2026-12-20T00:00:00+00:00",
       "last_read_complete": true
     },

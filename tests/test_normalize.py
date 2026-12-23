@@ -59,6 +59,16 @@ class TestSplitLocation:
     def test_a_country_alone_is_not_a_city(self) -> None:
         assert split_location("Germany") == (None, "DE")
 
+    def test_a_country_with_a_parenthetical_suffix_is_still_recognised(self) -> None:
+        """A single-part location like "Switzerland (Remote)" used to lose the
+        country entirely: the city loop cleaned the "(Remote)" suffix, but the
+        country loop checked the raw, uncleaned text and never matched."""
+        assert split_location("Switzerland (Remote)") == (None, "CH")
+        assert split_location("Germany (Hybrid)") == (None, "DE")
+
+    def test_a_city_and_country_with_a_parenthetical_suffix(self) -> None:
+        assert split_location("Zurich, Switzerland (HQ)") == ("Zurich", "CH")
+
     def test_non_places_yield_nothing(self) -> None:
         for value in ("Remote", "Anywhere", "EMEA", "Multiple Locations", "-"):
             assert split_location(value) == (None, None), value

@@ -38,11 +38,20 @@ DETAIL_BUDGET = 250
 
 class SmartRecruitersConnector(Connector):
     provider = "smartrecruiters"
+    #: `fetch` accepts `country=` and filters at the source.
+    supports_country = True
 
     BASE = "https://api.smartrecruiters.com/v1/companies"
 
-    def list_url(self, slug: str, offset: int = 0, limit: int = PAGE_SIZE) -> str:
-        return f"{self.BASE}/{slug}/postings?limit={limit}&offset={offset}"
+    def list_url(
+        self, slug: str, offset: int = 0, limit: int = PAGE_SIZE, country: str | None = None
+    ) -> str:
+        url = f"{self.BASE}/{slug}/postings?limit={limit}&offset={offset}"
+        if country:
+            # Documented query parameter of the Posting API. Eurofins: 2572 postings
+            # worldwide, 18 with `country=ch`.
+            url += f"&country={country.lower()}"
+        return url
 
     def detail_url(self, slug: str, posting_id: str) -> str:
         return f"{self.BASE}/{slug}/postings/{posting_id}"
@@ -56,6 +65,7 @@ class SmartRecruitersConnector(Connector):
         slug: str,
         *,
         already_detailed: frozenset[str] = frozenset(),
+        country: str | None = None,
     ) -> FetchOutcome:
         entries: list[dict] = []
         offset = 0
@@ -63,7 +73,7 @@ class SmartRecruitersConnector(Connector):
 
         while True:
             try:
-                status, payload = await client.get_json(self.list_url(slug, offset))
+                status, payload = await client.get_json(self.list_url(slug, offset, country=country))
             except Exception as exc:
                 return self._failed(slug, f"transport at offset {offset}: {exc!r}")
             if status != 200:
@@ -93,6 +103,10 @@ class SmartRecruitersConnector(Connector):
         for entry in entries:
             job = self._parse(entry, slug)
             if job is None:
+                continue
+            # The query already filtered. This is the belt to that braces: the
+            # detail call is the expensive part and must never be spent abroad.
+            if country and (job.country_code or "").lower() != country.lower():
                 continue
             if job.external_id not in already_detailed and spent < DETAIL_BUDGET:
                 spent += 1

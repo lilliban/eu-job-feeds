@@ -732,3 +732,72 @@ too) — not a shortfall to fix, since nothing exists to read for the others.
 Any future provider found to expose a real, unambiguously-named skills field
 should populate this same field, not a new one, keeping one shape for "the
 ATS's own structured tags" across providers.
+
+
+## 22. Swiss focus: country filter, detail text carried over, and where the collector stops
+
+**Context.** The Swiss feed held about 170 open postings, a handful relevant.
+Three causes, found by reading the code and the archive:
+
+1. `lifecycle.merge` rebuilt every still-open posting from the fresh read and
+   kept only four fields. SmartRecruiters and Workday skip the per-advert detail
+   call for adverts already stored (`already_detailed_ids`), so the fresh read
+   carried no text and the stored text was overwritten with nothing. The archive
+   never held more adverts with text than one run's detail budget (250 for
+   SmartRecruiters): Bosch 297 of 5464, SGS 290 of 4931, Delivery Hero 316 of 1139.
+   Every run re-spent the same budget on the same adverts.
+2. Several registry entries pointed at the wrong ATS (Novartis, Alcon, Logitech,
+   Lonza and others were registered on Workable or SmartRecruiters; the Workable
+   accounts exist but hold 0 postings; the real catalogues are on Workday).
+3. A global board (Novartis, Eurofins, Unilever) read in full is thousands of
+   postings and, for Workday and SmartRecruiters, one detail call each.
+
+**Decision.**
+
+- `merge` rebuilds a posting from its stored text, source URL, contract type,
+  start date and country when the connector skipped the detail call
+  (`_detail_was_skipped`). Everything derived from the text is recomputed, so
+  `content_hash` is unchanged. An advert re-read with text still replaces the
+  stored one: companies edit adverts in place.
+- `CompanyEntry.country` (ISO alpha-2, optional). Workday filters at the source
+  with the tenant's own country facet, SmartRecruiters with `country=`; both
+  before any detail call. Every other provider reads everything in one request
+  and is filtered afterwards in `pipeline.filter_country`. The filter only ever
+  runs on a complete read, so a posting that disappears from the filtered read
+  closes after two misses like any other. A Workday site with no country facet is
+  reported as an incomplete read and skipped, never read unfiltered. A posting
+  whose country cannot be established is not kept.
+- Disabled, not deleted: the empty Workable shells, the dead Recruitee
+  `debiopharm`, and SmartRecruiters `lonza`. `enabled: false` keeps the record,
+  so discovery does not add them back.
+- Lever: a `404` on `api.lever.co` is checked against `api.eu.lever.co` before it
+  is read as "no such board". Personio: `fetch` tries `.jobs.personio.com` when
+  `.de` has no feed (`probe` does not, see #13). Lever is spaced at 1s, the
+  `Crawl-delay` its robots.txt asks for.
+- The webhook URL is the credential: logs carry the host only. Workflow inputs
+  reach the shell through `env:`, not by interpolation.
+
+**Where the collector stops.**
+
+- **Anti-bot challenge.** Cloudflare answers some clients with a challenge page
+  (`cf-mitigated: challenge`, under status 429). Measured on Workday tenants from
+  one machine: the Python client was challenged, one `curl` request to the same
+  URL was not. The collector does not try to get past a challenge, which would
+  mean pretending to be a different client. `RateLimitedClient` raises
+  `BlockedByChallenge` on the first one, never retries it, and asks that host
+  nothing more for the run; the read is incomplete, so nothing is closed. Workday
+  tenants now share one limiter at one request a second: a burst over two dozen
+  tenants was enough to be challenged on most of them.
+- **robots.txt.** Checked before adding a source. `api.smartrecruiters.com` says
+  `User-agent: * / Disallow: /` (only LinkedInBot is allowed). No new
+  SmartRecruiters entry was added on this basis. The 20 that were already in the
+  registry are untouched; whether they stay is a decision for the owner, not a
+  side effect of this change. Workday tenants allow their site path and disallow
+  only `/refreshFacet/`; Greenhouse disallows `/embed/`; Lever, Workable,
+  Recruitee and Personio publish no restriction on the API paths.
+
+**Consequences.** The first run after this change still reads the text of
+adverts it has never seen; from the second run on, only new adverts cost a detail
+call. `update --only ...` rebuilds the database from the companies it queried,
+so rows of every other company disappear from `jobs.sqlite`: leave the manual
+`only` input of the workflow empty in production.

@@ -78,3 +78,36 @@ class TestFailureIsSwallowed:
 
         sent = await notify_new_postings(BrokenClient(), [posting()], url=WEBHOOK)
         assert sent is False
+
+
+class TestTheSecretStaysOutOfTheLogs:
+    """The webhook address is the credential. Logs are readable by anyone with repo access."""
+
+    SECRET = "https://job-matcher.example/webhooks/new-postings?token=s3cr3t-value"
+
+    async def test_success_log_has_no_path_or_token(self, caplog) -> None:
+        caplog.set_level("DEBUG", logger="eu_job_feeds")
+        client = FakeClient({self.SECRET: (200, "{}")})
+        await notify_new_postings(client, [posting()], url=self.SECRET)
+        assert "s3cr3t-value" not in caplog.text
+        assert "/webhooks/" not in caplog.text
+        assert "job-matcher.example" in caplog.text
+
+    async def test_http_error_log_has_no_path_or_token(self, caplog) -> None:
+        caplog.set_level("DEBUG", logger="eu_job_feeds")
+        client = FakeClient({self.SECRET: (500, "")})
+        await notify_new_postings(client, [posting()], url=self.SECRET)
+        assert "s3cr3t-value" not in caplog.text
+        assert "/webhooks/" not in caplog.text
+
+    async def test_transport_error_log_has_no_url_even_if_the_error_text_carries_it(
+        self, caplog
+    ) -> None:
+        caplog.set_level("DEBUG", logger="eu_job_feeds")
+
+        class LeakyClient:
+            async def post_json(self, url: str, json_body: object, **kwargs: object):
+                raise ConnectionError(f"cannot reach {url}")
+
+        await notify_new_postings(LeakyClient(), [posting()], url=self.SECRET)
+        assert "s3cr3t-value" not in caplog.text

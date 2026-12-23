@@ -23,6 +23,17 @@ USER_AGENT = (
     "public-ATS-feed-collector"
 )
 
+class BlockedByChallenge(Exception):
+    """The host answered with an anti-bot challenge, and no longer gets requests this run.
+
+    Cloudflare answers a client it does not trust with a challenge page (header
+    `cf-mitigated: challenge`, usually under status 429). That is a block, not a
+    transient error: retrying only asks again, and getting past it would mean
+    pretending to be a browser, which this collector does not do. The host is
+    left alone for the rest of the run and the read is reported as incomplete.
+    """
+
+
 # Status codes worth trying again. 408/425/429 are explicit "later" signals;
 # 5xx are usually transient. Everything else (401/403/404/422) is a real answer.
 RETRY_STATUS = {408, 425, 429, 500, 502, 503, 504}
@@ -59,8 +70,19 @@ class RateLimitedClient:
         # every slug 429ed for minutes, including ones that had just worked.
         # Three seconds is the interval that held up in practice.
         "jobs.personio.de": 3.0,
+        "jobs.personio.com": 3.0,
+        # Lever's robots.txt asks for `Crawl-delay: 1` on both regions.
+        "api.lever.co": 1.0,
+        "api.eu.lever.co": 1.0,
         "api.smartrecruiters.com": 0.5,
         "apply.workable.com": 0.5,
+        # Workday answered `429` to a burst of first requests spread over two
+        # dozen different tenants, so the throttle is not per tenant. One
+        # shared limiter for every tenant, one request a second. The endpoint is
+        # not documented, so this errs on the slow side.
+        "myworkdayjobs.com": 1.0,
+        # Telegram allows about one message a second into the same chat.
+        "api.telegram.org": 1.1,
     }
 
     def __init__(
@@ -72,6 +94,8 @@ class RateLimitedClient:
     ) -> None:
         self._limiters: dict[str, HostLimiter] = {}
         self._limiters_lock = asyncio.Lock()
+        #: Hosts that answered with a challenge; asked nothing more until the run ends.
+        self._blocked: set[str] = set()
         self._max_retries = max_retries
         self._client = httpx.AsyncClient(
             timeout=httpx.Timeout(timeout),
@@ -107,8 +131,6 @@ class RateLimitedClient:
         else:
             if host.endswith(".recruitee.com"):
                 key = "recruitee.com"
-            elif host.endswith(".myworkdayjobs.com"):
-                key = host  # each Workday tenant is a separate deployment
 
         async with self._limiters_lock:
             limiter = self._limiters.get(key)
@@ -130,6 +152,8 @@ class RateLimitedClient:
         to the connector, not here.
         """
         host = urlsplit(url).hostname or ""
+        if host in self._blocked:
+            raise BlockedByChallenge(f"{host} answered with an anti-bot challenge earlier in this run")
         limiter = await self._limiter(host)
         last_exc: Exception | None = None
 
@@ -143,6 +167,11 @@ class RateLimitedClient:
                     raise
                 await self._backoff(attempt, host, repr(exc))
                 continue
+
+            if resp.headers.get("cf-mitigated", "").lower() == "challenge":
+                self._blocked.add(host)
+                log.warning("%s answered with an anti-bot challenge; not retrying, not asking again", host)
+                raise BlockedByChallenge(f"{host} answered with an anti-bot challenge")
 
             if resp.status_code in RETRY_STATUS and attempt < self._max_retries:
                 await self._backoff(

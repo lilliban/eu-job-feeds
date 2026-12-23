@@ -63,9 +63,15 @@ jobs:
           # Optional. Unset until job_matcher hands us an endpoint — the
           # collector runs identically either way (see src/eu_job_feeds/notify.py).
           JOB_MATCHER_WEBHOOK_URL: ${{ secrets.JOB_MATCHER_WEBHOOK_URL }}
+          # Optional. Both unset means no Telegram message (src/eu_job_feeds/telegram.py).
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          # Passed through the environment, never spliced into the script text:
+          # a manual input with a quote or `$(...)` in it would otherwise run as shell.
+          INPUT_ONLY: ${{ inputs.only }}
         run: |
-          if [ -n "${{ inputs.only }}" ]; then
-            python -m eu_job_feeds.cli update --only "${{ inputs.only }}"
+          if [ -n "$INPUT_ONLY" ]; then
+            python -m eu_job_feeds.cli update --only "$INPUT_ONLY"
           else
             python -m eu_job_feeds.cli update
           fi

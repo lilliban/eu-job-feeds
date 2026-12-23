@@ -234,3 +234,109 @@ class TestAlreadyDetailed:
         stored[0].description = None
         stored[0].requirements_raw = None
         assert already_detailed_ids(stored) == frozenset()
+
+
+class TestDetailSkippedByTheConnector:
+    """SmartRecruiters and Workday skip the per-advert call for adverts already stored.
+
+    The list response has no text, so the skipped advert arrives as a bare
+    `RawJob`. The stored text must survive that, or the archive never holds more
+    adverts with text than one run's detail budget.
+    """
+
+    @staticmethod
+    def detailed(external_id: str = "1") -> RawJob:
+        return RawJob(
+            provider="smartrecruiters",
+            external_id=external_id,
+            title="Supply Chain Analyst",
+            source_url=f"https://jobs.smartrecruiters.com/Acme/{external_id}-supply-chain-analyst",
+            description_html="<p>Plan demand for Switzerland.</p>",
+            requirements_html="<ul><li>SQL</li><li>3+ years experience</li></ul>",
+            contract_type="Full-time",
+            posted_date="2026-09-01",
+            country_code="ch",
+        )
+
+    @staticmethod
+    def bare(external_id: str = "1") -> RawJob:
+        """What the connector returns for an advert whose detail call it skipped."""
+        return RawJob(
+            provider="smartrecruiters",
+            external_id=external_id,
+            title="Supply Chain Analyst",
+            source_url=f"https://jobs.smartrecruiters.com/Acme/{external_id}",
+            country_code="ch",
+        )
+
+    @staticmethod
+    def read(*jobs: RawJob) -> FetchOutcome:
+        return FetchOutcome(provider="smartrecruiters", slug="Acme", complete=True, jobs=list(jobs))
+
+    def stored(self) -> list[JobPosting]:
+        postings, _ = merge([], self.read(self.detailed()), company_name=COMPANY)
+        return postings
+
+    def test_the_text_survives_a_run_that_skips_the_detail_call(self) -> None:
+        before = self.stored()
+        assert before[0].description and before[0].requirements_raw
+
+        after, _ = merge(before, self.read(self.bare()), company_name=COMPANY)
+
+        assert after[0].description == before[0].description
+        assert after[0].requirements_raw == before[0].requirements_raw
+
+    def test_the_text_survives_many_runs_in_a_row(self) -> None:
+        postings = self.stored()
+        for _ in range(5):
+            postings, _ = merge(postings, self.read(self.bare()), company_name=COMPANY)
+        assert postings[0].description and postings[0].requirements_raw
+
+    def test_fields_that_come_from_the_text_are_kept_unchanged(self) -> None:
+        before = self.stored()
+        after, _ = merge(before, self.read(self.bare()), company_name=COMPANY)
+        for name in ("content_hash", "min_years_exp", "languages", "work_mode", "seniority"):
+            assert getattr(after[0], name) == getattr(before[0], name), name
+
+    def test_the_detail_only_fields_are_kept(self) -> None:
+        before = self.stored()
+        after, _ = merge(before, self.read(self.bare()), company_name=COMPANY)
+        assert after[0].source_url == before[0].source_url  # the real URL, not the constructed one
+        assert after[0].contract_type == before[0].contract_type
+        assert after[0].posted_date == before[0].posted_date
+        assert after[0].country_code == "CH"
+
+    def test_the_lifecycle_fields_still_move(self) -> None:
+        before = self.stored()
+        before[0].first_seen_at = "2020-01-01T00:00:00+00:00"
+        after, stats = merge(
+            before, self.read(self.bare()), company_name=COMPANY, seen_at="2026-11-16T00:00:00+00:00"
+        )
+        assert stats.still_open == 1
+        assert after[0].first_seen_at == "2020-01-01T00:00:00+00:00"
+        assert after[0].last_seen_at == "2026-11-16T00:00:00+00:00"
+
+    def test_a_fresh_detail_replaces_the_stored_text(self) -> None:
+        """An advert edited in place must still be refreshed when its text is re-read."""
+        before = self.stored()
+        edited = self.detailed()
+        edited.description_html = "<p>Completely new description.</p>"
+        after, _ = merge(before, self.read(edited), company_name=COMPANY)
+        assert "Completely new description" in (after[0].description or "")
+
+    def test_an_advert_with_no_stored_text_stays_without_text(self) -> None:
+        """Nothing to carry over: the next run still has to fetch its detail."""
+        first, _ = merge([], self.read(self.bare()), company_name=COMPANY)
+        again, _ = merge(first, self.read(self.bare()), company_name=COMPANY)
+        assert again[0].description is None and again[0].requirements_raw is None
+        assert already_detailed_ids(again) == frozenset()
+
+    def test_a_new_advert_is_not_given_anyone_elses_text(self) -> None:
+        before = self.stored()
+        after, stats = merge(
+            before, self.read(self.bare("1"), self.bare("2")), company_name=COMPANY
+        )
+        by_id = {p.external_id: p for p in after}
+        assert stats.new == 1
+        assert by_id["1"].description
+        assert by_id["2"].description is None

@@ -131,6 +131,12 @@ companies:
   source: zefix
   added_at: '2026-12-19T11:28:06+00:00'
   enabled: true
+- name: Flink Switzerland
+  provider: ashby
+  slug: flink
+  source: discovered
+  added_at: '2026-10-11T10:08:33+00:00'
+  enabled: true
 - name: Frontify
   provider: ashby
   slug: frontify
@@ -160,6 +166,12 @@ companies:
   slug: gooddata
   source: discovered
   added_at: '2026-09-26T17:18:31+00:00'
+  enabled: true
+- name: Helion Energy
+  provider: ashby
+  slug: helion
+  source: discovered
+  added_at: '2026-10-11T10:09:14+00:00'
   enabled: true
 - name: Hex Technologies
   provider: ashby
@@ -479,6 +491,13 @@ companies:
   source: discovered
   added_at: '2026-09-26T17:20:57+00:00'
   enabled: true
+- name: BridgeBio
+  provider: greenhouse
+  slug: bridgebio
+  source: curated
+  added_at: '2026-11-16T15:52:11+00:00'
+  enabled: true
+  country: CH
 - name: Calendly
   provider: greenhouse
   slug: calendly
@@ -527,6 +546,12 @@ companies:
   source: discovered
   added_at: '2026-09-27T08:26:26+00:00'
   enabled: true
+- name: CSS Insurance
+  provider: greenhouse
+  slug: css
+  source: discovered
+  added_at: '2026-10-11T11:55:27+00:00'
+  enabled: true
 - name: Customer.io
   provider: greenhouse
   slug: customerio
@@ -550,6 +575,12 @@ companies:
   slug: dataiku
   source: discovered
   added_at: '2026-09-26T17:15:36+00:00'
+  enabled: true
+- name: Day One Biopharmaceuticals
+  provider: greenhouse
+  slug: dayonebiopharmaceuticals
+  source: discovered
+  added_at: '2026-10-11T10:18:25+00:00'
   enabled: true
 - name: Doctolib
   provider: greenhouse
@@ -641,6 +672,12 @@ companies:
   source: discovered
   added_at: '2026-09-26T17:20:34+00:00'
   enabled: true
+- name: ImmoScout24 Switzerland
+  provider: greenhouse
+  slug: immoscout24
+  source: discovered
+  added_at: '2026-10-11T10:24:55+00:00'
+  enabled: true
 - name: Imply
   provider: greenhouse
   slug: imply
@@ -652,6 +689,12 @@ companies:
   slug: intercom
   source: discovered
   added_at: '2026-09-26T17:20:47+00:00'
+  enabled: true
+- name: Inyova
+  provider: greenhouse
+  slug: inyova
+  source: discovered
+  added_at: '2026-10-11T10:04:19+00:00'
   enabled: true
 - name: Iterable
   provider: greenhouse
@@ -689,6 +732,13 @@ companies:
   source: discovered
   added_at: '2026-09-26T17:21:06+00:00'
   enabled: true
+- name: Mirum Pharmaceuticals
+  provider: greenhouse
+  slug: mirumpharmaceuticals
+  source: curated
+  added_at: '2026-11-16T15:52:11+00:00'
+  enabled: true
+  country: CH
 - name: Mixpanel
   provider: greenhouse
   slug: mixpanel
@@ -724,6 +774,12 @@ companies:
   slug: ntd
   source: zefix
   added_at: '2026-10-15T10:35:11+00:00'
+  enabled: true
+- name: Numab Therapeutics
+  provider: greenhouse
+  slug: numab
+  source: discovered
+  added_at: '2026-10-11T10:13:37+00:00'
   enabled: true
 - name: Okta
   provider: greenhouse
@@ -857,6 +913,13 @@ companies:
   source: curated
   added_at: '2026-09-24T20:24:26+00:00'
   enabled: true
+- name: Vaxcyte
+  provider: greenhouse
+  slug: vaxcyte
+  source: curated
+  added_at: '2026-11-16T15:52:11+00:00'
+  enabled: true
+  country: CH
 - name: Vercel
   provider: greenhouse
   slug: vercel
@@ -898,6 +961,12 @@ companies:
   slug: aleph
   source: discovered
   added_at: '2026-09-26T17:17:49+00:00'
+  enabled: true
+- name: Anybotics
+  provider: lever
+  slug: anybotics
+  source: discovered
+  added_at: '2026-10-11T10:10:53+00:00'
   enabled: true
 - name: BlaBlaCar
   provider: lever
@@ -995,24 +1064,73 @@ companies:
   source: discovered
   added_at: '2026-09-27T08:10:14+00:00'
   enabled: true
+- name: Zurich Instruments
+  provider: lever
+  slug: zurichinstruments
+  source: curated
+  added_at: '2026-11-16T15:52:11+00:00'
+  enabled: true
+  country: CH
+- name: Athebio
+  provider: personio
+  slug: athebio
+  source: curated
+  added_at: '2026-11-16T15:52:11+00:00'
+  enabled: true
+  country: CH
+- name: Basilea Pharmaceutica
+  provider: personio
+  slug: basilea
+  source: curated
+  added_at: '2026-11-16T15:52:11+00:00'
+  enabled: true
+  country: CH
 - name: Baumgartner Partner GmbH
   provider: personio
   slug: baumgartner-partner
   source: zefix
   added_at: '2026-11-30T17:43:18+00:00'
   enabled: true
+- name: FELFEL
+  provider: personio
+  slug: felfel
+  source: curated
+  added_at: '2026-11-16T15:52:11+00:00'
+  enabled: true
+  country: CH
 - name: Giò-Giò SA
   provider: personio
   slug: gigi
   source: zefix
   added_at: '2026-11-19T15:04:20+00:00'
   enabled: true
+- name: isolutions
+  provider: personio
+  slug: isolutions
+  source: curated
+  added_at: '2026-11-16T15:52:11+00:00'
+  enabled: true
+  country: CH
 - name: Personio
   provider: personio
   slug: personio
   source: curated
   added_at: '2026-09-24T20:15:36+00:00'
   enabled: true
+- name: Speedgoat
+  provider: personio
+  slug: speedgoat
+  source: curated
+  added_at: '2026-11-16T15:52:11+00:00'
+  enabled: true
+  country: CH
+- name: ten23 health
+  provider: personio
+  slug: ten23-health
+  source: curated
+  added_at: '2026-11-16T15:52:11+00:00'
+  enabled: true
+  country: CH
 - name: ThePool GmbH
   provider: personio
   slug: thepool
@@ -1043,11 +1161,29 @@ companies:
   source: curated
   added_at: '2026-09-24T22:22:14+00:00'
   enabled: true
+- name: Debiopharm
+  provider: recruitee
+  slug: debiopharm
+  source: discovered
+  added_at: '2026-10-11T10:17:15+00:00'
+  enabled: false
 - name: DeepL
   provider: recruitee
   slug: deepl
   source: discovered
   added_at: '2026-09-26T17:15:24+00:00'
+  enabled: true
+- name: Elca Informatique
+  provider: recruitee
+  slug: elca
+  source: discovered
+  added_at: '2026-10-11T10:04:59+00:00'
+  enabled: true
+- name: Flink Switzerland
+  provider: recruitee
+  slug: flink
+  source: discovered
+  added_at: '2026-10-11T10:08:33+00:00'
   enabled: true
 - name: Kuoni
   provider: recruitee
@@ -1067,6 +1203,12 @@ companies:
   source: discovered
   added_at: '2026-09-26T17:25:09+00:00'
   enabled: true
+- name: Memo Therapeutics
+  provider: recruitee
+  slug: memo
+  source: discovered
+  added_at: '2026-10-11T10:13:19+00:00'
+  enabled: true
 - name: M Studio SA
   provider: recruitee
   slug: mstudio
@@ -1079,6 +1221,13 @@ companies:
   source: discovered
   added_at: '2026-09-26T17:20:49+00:00'
   enabled: true
+- name: SkyCell
+  provider: recruitee
+  slug: skycellag
+  source: curated
+  added_at: '2026-11-16T15:52:11+00:00'
+  enabled: true
+  country: CH
 - name: Swisscom
   provider: recruitee
   slug: swisscom
@@ -1114,6 +1263,12 @@ companies:
   slug: cciconsulting
   source: zefix
   added_at: '2026-10-23T10:34:58+00:00'
+  enabled: true
+- name: Conforama Switzerland
+  provider: smartrecruiters
+  slug: conforama
+  source: discovered
+  added_at: '2026-10-11T10:26:16+00:00'
   enabled: true
 - name: Crealogix
   provider: smartrecruiters
@@ -1162,7 +1317,7 @@ companies:
   slug: lonza
   source: discovered
   added_at: '2026-09-27T08:23:54+00:00'
-  enabled: true
+  enabled: false
 - name: MERITIS AG
   provider: smartrecruiters
   slug: meritis
@@ -1234,6 +1389,12 @@ companies:
   slug: workato
   source: discovered
   added_at: '2026-09-26T17:25:11+00:00'
+  enabled: true
+- name: 11teamsports
+  provider: workable
+  slug: 11teamsports
+  source: discovered
+  added_at: '2026-10-11T10:05:04+00:00'
   enabled: true
 - name: Aced SA
   provider: workable
@@ -1318,7 +1479,7 @@ companies:
   slug: alcon
   source: discovered
   added_at: '2026-09-27T08:25:19+00:00'
-  enabled: true
+  enabled: false
 - name: Aleph Alpha
   provider: workable
   slug: aleph
@@ -1385,6 +1546,13 @@ companies:
   source: discovered
   added_at: '2026-09-26T17:20:13+00:00'
   enabled: true
+- name: Ascendis Pharma
+  provider: workable
+  slug: ascendis-pharma
+  source: curated
+  added_at: '2026-11-16T15:52:11+00:00'
+  enabled: true
+  country: CH
 - name: ASEC AG
   provider: workable
   slug: asec
@@ -1396,6 +1564,12 @@ companies:
   slug: autodesk
   source: zefix
   added_at: '2026-10-28T11:52:38+00:00'
+  enabled: true
+- name: Ava Women
+  provider: workable
+  slug: ava-women
+  source: discovered
+  added_at: '2026-10-11T10:05:21+00:00'
   enabled: true
 - name: AVP GmbH
   provider: workable
@@ -1420,6 +1594,12 @@ companies:
   slug: bch
   source: zefix
   added_at: '2026-10-23T10:46:43+00:00'
+  enabled: true
+- name: Belimo
+  provider: workable
+  slug: belimo
+  source: discovered
+  added_at: '2026-10-11T10:05:48+00:00'
   enabled: true
 - name: BlaBlaCar
   provider: workable
@@ -1529,6 +1709,12 @@ companies:
   source: discovered
   added_at: '2026-09-26T17:16:50+00:00'
   enabled: true
+- name: Conforama Switzerland
+  provider: workable
+  slug: conforama
+  source: discovered
+  added_at: '2026-10-11T10:26:16+00:00'
+  enabled: true
 - name: Contentsquare
   provider: workable
   slug: contentsquare
@@ -1559,6 +1745,13 @@ companies:
   source: discovered
   added_at: '2026-09-26T17:17:08+00:00'
   enabled: true
+- name: Debiopharm
+  provider: workable
+  slug: debiopharm
+  source: curated
+  added_at: '2026-11-16T15:52:11+00:00'
+  enabled: true
+  country: CH
 - name: Deel
   provider: workable
   slug: deel
@@ -1571,6 +1764,12 @@ companies:
   source: zefix
   added_at: '2026-10-13T13:02:40+00:00'
   enabled: true
+- name: Distalmotion
+  provider: workable
+  slug: distalmotion
+  source: discovered
+  added_at: '2026-10-11T10:11:35+00:00'
+  enabled: true
 - name: Doctolib
   provider: workable
   slug: doctolib
@@ -1582,6 +1781,12 @@ companies:
   slug: dominion
   source: zefix
   added_at: '2026-11-09T14:35:09+00:00'
+  enabled: true
+- name: dormakaba
+  provider: workable
+  slug: dormakaba
+  source: discovered
+  added_at: '2026-10-11T10:05:49+00:00'
   enabled: true
 - name: Dover AG
   provider: workable
@@ -1600,6 +1805,12 @@ companies:
   slug: elastic
   source: discovered
   added_at: '2026-09-26T17:16:48+00:00'
+  enabled: true
+- name: Elca Informatique
+  provider: workable
+  slug: elca-informatique
+  source: discovered
+  added_at: '2026-10-11T10:04:59+00:00'
   enabled: true
 - name: EMS-Chemie
   provider: workable
@@ -1631,6 +1842,12 @@ companies:
   source: discovered
   added_at: '2026-09-26T17:25:34+00:00'
   enabled: true
+- name: Flyability
+  provider: workable
+  slug: flyability
+  source: discovered
+  added_at: '2026-10-11T10:10:42+00:00'
+  enabled: true
 - name: Freshworks
   provider: workable
   slug: freshworks
@@ -1661,6 +1878,12 @@ companies:
   source: discovered
   added_at: '2026-09-26T17:23:34+00:00'
   enabled: true
+- name: Futurae
+  provider: workable
+  slug: futurae
+  source: discovered
+  added_at: '2026-10-11T10:04:09+00:00'
+  enabled: true
 - name: Gainsight
   provider: workable
   slug: gainsight
@@ -1690,7 +1913,7 @@ companies:
   slug: givaudan
   source: discovered
   added_at: '2026-09-27T08:23:00+00:00'
-  enabled: true
+  enabled: false
 - name: Glencore
   provider: workable
   slug: glencore
@@ -1835,6 +2058,12 @@ companies:
   source: zefix
   added_at: '2026-11-21T13:54:47+00:00'
   enabled: true
+- name: Klara
+  provider: workable
+  slug: klara
+  source: discovered
+  added_at: '2026-10-11T10:04:20+00:00'
+  enabled: true
 - name: Klaviyo
   provider: workable
   slug: klaviyo
@@ -1846,7 +2075,7 @@ companies:
   slug: kuehnenagel
   source: discovered
   added_at: '2026-09-27T08:25:26+00:00'
-  enabled: true
+  enabled: false
 - name: Kyon AG
   provider: workable
   slug: kyon
@@ -1877,6 +2106,12 @@ companies:
   source: discovered
   added_at: '2026-09-26T17:21:12+00:00'
   enabled: true
+- name: Liip
+  provider: workable
+  slug: liip
+  source: discovered
+  added_at: '2026-10-11T10:05:03+00:00'
+  enabled: true
 - name: Linco AG
   provider: workable
   slug: linco
@@ -1888,13 +2123,13 @@ companies:
   slug: logitech
   source: curated
   added_at: '2026-09-24T20:28:05+00:00'
-  enabled: true
+  enabled: false
 - name: Lombard Odier
   provider: workable
   slug: lombard
   source: discovered
   added_at: '2026-09-27T08:11:36+00:00'
-  enabled: true
+  enabled: false
 - name: LOreal
   provider: workable
   slug: loreal
@@ -1930,6 +2165,12 @@ companies:
   slug: meilisearch
   source: discovered
   added_at: '2026-09-26T17:21:47+00:00'
+  enabled: true
+- name: Memo AG
+  provider: workable
+  slug: memo
+  source: discovered
+  added_at: '2026-10-11T10:18:29+00:00'
   enabled: true
 - name: Mercury
   provider: workable
@@ -2062,12 +2303,18 @@ companies:
   slug: novartis
   source: discovered
   added_at: '2026-09-27T08:10:46+00:00'
-  enabled: true
+  enabled: false
 - name: NTD SA
   provider: workable
   slug: ntd
   source: zefix
   added_at: '2026-10-15T10:35:12+00:00'
+  enabled: true
+- name: Oculis
+  provider: workable
+  slug: oculis
+  source: discovered
+  added_at: '2026-10-11T10:15:07+00:00'
   enabled: true
 - name: Okta
   provider: workable
@@ -2177,12 +2424,18 @@ companies:
   source: discovered
   added_at: '2026-09-26T17:27:05+00:00'
   enabled: true
+- name: Pricehubble
+  provider: workable
+  slug: pricehubble
+  source: discovered
+  added_at: '2026-10-11T10:22:04+00:00'
+  enabled: true
 - name: Procter and Gamble
   provider: workable
   slug: procter-and-gamble
   source: discovered
   added_at: '2026-09-27T08:22:47+00:00'
-  enabled: true
+  enabled: false
 - name: Proto SA
   provider: workable
   slug: proto
@@ -2200,6 +2453,12 @@ companies:
   slug: ptm
   source: zefix
   added_at: '2026-11-10T14:02:31+00:00'
+  enabled: true
+- name: Puzzle ITC
+  provider: workable
+  slug: puzzle
+  source: discovered
+  added_at: '2026-10-11T10:04:50+00:00'
   enabled: true
 - name: PVO GmbH
   provider: workable
@@ -2261,6 +2520,12 @@ companies:
   source: curated
   added_at: '2026-09-24T20:15:51+00:00'
   enabled: true
+- name: Ricardo AG
+  provider: workable
+  slug: ricardo
+  source: discovered
+  added_at: '2026-10-11T10:24:55+00:00'
+  enabled: true
 - name: Richard Mille
   provider: workable
   slug: richard
@@ -2284,7 +2549,7 @@ companies:
   slug: roche
   source: discovered
   added_at: '2026-09-27T08:10:45+00:00'
-  enabled: true
+  enabled: false
 - name: Rod SA
   provider: workable
   slug: rod
@@ -2345,6 +2610,12 @@ companies:
   source: discovered
   added_at: '2026-09-26T17:16:58+00:00'
   enabled: true
+- name: Selma Finance
+  provider: workable
+  slug: selma
+  source: discovered
+  added_at: '2026-10-11T10:03:57+00:00'
+  enabled: true
 - name: Sentry
   provider: workable
   slug: sentry
@@ -2393,6 +2664,12 @@ companies:
   source: curated
   added_at: '2026-09-24T22:22:46+00:00'
   enabled: true
+- name: Smartpension
+  provider: workable
+  slug: smartpension
+  source: discovered
+  added_at: '2026-10-11T10:19:08+00:00'
+  enabled: true
 - name: Softec AG
   provider: workable
   slug: softec
@@ -2416,6 +2693,12 @@ companies:
   slug: sonova
   source: discovered
   added_at: '2026-09-27T08:24:57+00:00'
+  enabled: true
+- name: SOPHiA Genetics
+  provider: workable
+  slug: sophia-genetics
+  source: discovered
+  added_at: '2026-10-11T10:05:13+00:00'
   enabled: true
 - name: Squirro
   provider: workable
@@ -2446,6 +2729,12 @@ companies:
   slug: sunrise
   source: discovered
   added_at: '2026-09-27T08:11:40+00:00'
+  enabled: true
+- name: Supertext
+  provider: workable
+  slug: supertext
+  source: discovered
+  added_at: '2026-10-11T10:04:52+00:00'
   enabled: true
 - name: Swarovski
   provider: workable
@@ -2482,24 +2771,36 @@ companies:
   slug: temenos
   source: curated
   added_at: '2026-09-24T20:27:37+00:00'
-  enabled: true
+  enabled: false
 - name: ThoughtSpot
   provider: workable
   slug: thoughtspot
   source: discovered
   added_at: '2026-09-26T17:17:02+00:00'
   enabled: true
+- name: ti&m
+  provider: workable
+  slug: tim
+  source: discovered
+  added_at: '2026-10-11T10:05:01+00:00'
+  enabled: true
 - name: Trafigura
   provider: workable
   slug: trafigura
   source: discovered
   added_at: '2026-09-27T08:21:37+00:00'
-  enabled: true
+  enabled: false
 - name: TravelPerk
   provider: workable
   slug: travelperk
   source: curated
   added_at: '2026-09-24T20:24:14+00:00'
+  enabled: true
+- name: True Wealth
+  provider: workable
+  slug: true-wealth
+  source: discovered
+  added_at: '2026-10-11T10:04:17+00:00'
   enabled: true
 - name: Twilio
   provider: workable
@@ -2519,6 +2820,20 @@ companies:
   source: discovered
   added_at: '2026-09-27T08:10:46+00:00'
   enabled: true
+- name: Unilabs
+  provider: workable
+  slug: unilabs
+  source: curated
+  added_at: '2026-11-16T15:52:11+00:00'
+  enabled: true
+  country: CH
+- name: Unit8
+  provider: workable
+  slug: unit8
+  source: curated
+  added_at: '2026-11-16T15:52:11+00:00'
+  enabled: true
+  country: CH
 - name: UserTesting
   provider: workable
   slug: usertesting
@@ -2548,6 +2863,12 @@ companies:
   slug: whimsical
   source: discovered
   added_at: '2026-09-26T17:24:42+00:00'
+  enabled: true
+- name: WISeKey
+  provider: workable
+  slug: wisekey
+  source: discovered
+  added_at: '2026-10-11T10:21:24+00:00'
   enabled: true
 - name: Workato
   provider: workable
@@ -2585,12 +2906,178 @@ companies:
   source: discovered
   added_at: '2026-09-27T08:27:48+00:00'
   enabled: true
+- name: Zuhlke
+  provider: workable
+  slug: zuhlke
+  source: discovered
+  added_at: '2026-10-11T10:04:37+00:00'
+  enabled: false
 - name: Zurich Insurance
   provider: workable
   slug: zurich-insurance
   source: discovered
   added_at: '2026-09-27T08:11:01+00:00'
   enabled: true
+- name: Accenture
+  provider: workday
+  workday:
+    tenant: accenture
+    wd: wd103
+    site: AccentureCareers
+  source: curated
+  added_at: '2026-11-16T15:52:11+00:00'
+  enabled: false
+  country: CH
+- name: Alcon
+  provider: workday
+  workday:
+    tenant: alcon
+    wd: wd5
+    site: careers_alcon
+  source: curated
+  added_at: '2026-11-16T15:52:11+00:00'
+  enabled: true
+  country: CH
+- name: Biogen
+  provider: workday
+  workday:
+    tenant: biibhr
+    wd: wd3
+    site: External
+  source: curated
+  added_at: '2026-11-16T15:52:11+00:00'
+  enabled: false
+  country: CH
+- name: CRISPR Therapeutics
+  provider: workday
+  workday:
+    tenant: crisprtx
+    wd: wd12
+    site: careers
+  source: curated
+  added_at: '2026-11-16T15:52:11+00:00'
+  enabled: false
+  country: CH
+- name: Ferring
+  provider: workday
+  workday:
+    tenant: ferring
+    wd: wd3
+    site: Ferring
+  source: curated
+  added_at: '2026-11-16T15:52:11+00:00'
+  enabled: true
+  country: CH
+- name: Galderma
+  provider: workday
+  workday:
+    tenant: galderma
+    wd: wd3
+    site: External
+  source: curated
+  added_at: '2026-11-16T15:52:11+00:00'
+  enabled: true
+  country: CH
+- name: Georg Fischer
+  provider: workday
+  workday:
+    tenant: georgfischer
+    wd: wd103
+    site: GeorgFischer_Careers
+  source: curated
+  added_at: '2026-11-16T15:52:11+00:00'
+  enabled: true
+  country: CH
+- name: Hamilton
+  provider: workday
+  workday:
+    tenant: hamilton
+    wd: wd3
+    site: hamilton_jobs
+  source: curated
+  added_at: '2026-11-16T15:52:11+00:00'
+  enabled: true
+  country: CH
+- name: Huntsman
+  provider: workday
+  workday:
+    tenant: huntsman
+    wd: wd1
+    site: Huntsman
+  source: curated
+  added_at: '2026-11-16T15:52:11+00:00'
+  enabled: false
+  country: CH
+- name: Kantonsspital Baden
+  provider: workday
+  workday:
+    tenant: kantonsspitalbaden
+    wd: wd3
+    site: KSB-Careers
+  source: curated
+  added_at: '2026-11-16T15:52:11+00:00'
+  enabled: false
+  country: CH
+- name: Lindt & Sprüngli
+  provider: workday
+  workday:
+    tenant: lindtspruengli
+    wd: wd103
+    site: LindtSpruengliGroupCareers
+  source: curated
+  added_at: '2026-11-16T15:52:11+00:00'
+  enabled: true
+  country: CH
+- name: Logitech
+  provider: workday
+  workday:
+    tenant: logitech
+    wd: wd5
+    site: logitech
+  source: curated
+  added_at: '2026-11-16T15:52:11+00:00'
+  enabled: false
+  country: CH
+- name: Lombard Odier
+  provider: workday
+  workday:
+    tenant: lombardodier
+    wd: wd3
+    site: Lombard_Odier_Careers
+  source: curated
+  added_at: '2026-11-16T15:52:11+00:00'
+  enabled: false
+  country: CH
+- name: Lonza
+  provider: workday
+  workday:
+    tenant: lonza
+    wd: wd3
+    site: Lonza_Careers
+  source: curated
+  added_at: '2026-11-16T15:52:11+00:00'
+  enabled: true
+  country: CH
+- name: Médecins Sans Frontières (Ginevra)
+  provider: workday
+  workday:
+    tenant: msf
+    wd: wd3
+    site: work-with-msf-ocg-hq-lhs
+  source: curated
+  added_at: '2026-11-16T15:52:11+00:00'
+  enabled: false
+  country: CH
+- name: Novartis
+  provider: workday
+  workday:
+    tenant: novartis
+    wd: wd3
+    site: Novartis_Careers
+  source: curated
+  added_at: '2026-11-16T15:52:11+00:00'
+  enabled: true
+  country: CH
 - name: NVIDIA
   provider: workday
   workday:
@@ -2600,3 +3087,83 @@ companies:
   source: curated
   added_at: '2026-09-24T20:15:36+00:00'
   enabled: true
+- name: Richemont
+  provider: workday
+  workday:
+    tenant: richemont
+    wd: wd3
+    site: Richemont
+  source: curated
+  added_at: '2026-11-16T15:52:11+00:00'
+  enabled: false
+  country: CH
+- name: Siegfried
+  provider: workday
+  workday:
+    tenant: siegfried
+    wd: wd103
+    site: external
+  source: curated
+  added_at: '2026-11-16T15:52:11+00:00'
+  enabled: true
+  country: CH
+- name: Sulzer
+  provider: workday
+  workday:
+    tenant: sulzer
+    wd: wd502
+    site: SulzerJobs
+  source: curated
+  added_at: '2026-11-16T15:52:11+00:00'
+  enabled: true
+  country: CH
+- name: Temenos
+  provider: workday
+  workday:
+    tenant: temenos
+    wd: wd103
+    site: TemenosCareers
+  source: curated
+  added_at: '2026-11-16T15:52:11+00:00'
+  enabled: false
+  country: CH
+- name: Trafigura
+  provider: workday
+  workday:
+    tenant: trafigura
+    wd: wd3
+    site: TrafiguraCareerSite
+  source: curated
+  added_at: '2026-11-16T15:52:11+00:00'
+  enabled: false
+  country: CH
+- name: Unilever
+  provider: workday
+  workday:
+    tenant: unilever
+    wd: wd3
+    site: Unilever_Experienced_Professionals
+  source: curated
+  added_at: '2026-11-16T15:52:11+00:00'
+  enabled: false
+  country: CH
+- name: Vontobel
+  provider: workday
+  workday:
+    tenant: vontobel
+    wd: wd3
+    site: Vontobel_External_Career
+  source: curated
+  added_at: '2026-11-16T15:52:11+00:00'
+  enabled: false
+  country: CH
+- name: Zühlke
+  provider: workday
+  workday:
+    tenant: zuehlke
+    wd: wd3
+    site: Zuhlke-Careers
+  source: curated
+  added_at: '2026-11-16T15:52:11+00:00'
+  enabled: false
+  country: CH

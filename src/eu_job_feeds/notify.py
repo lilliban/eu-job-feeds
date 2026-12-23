@@ -17,6 +17,7 @@ from __future__ import annotations
 
 import logging
 import os
+from urllib.parse import urlsplit
 
 from .http import RateLimitedClient
 from .models import JobPosting, utcnow_iso
@@ -26,6 +27,16 @@ log = logging.getLogger(__name__)
 #: Name of the environment variable carrying the webhook URL. Set from the
 #: `JOB_MATCHER_WEBHOOK_URL` repository secret in `.github/workflows/update.yml`.
 WEBHOOK_URL_ENV = "JOB_MATCHER_WEBHOOK_URL"
+
+
+def _where(url: str) -> str:
+    """The host only, for log lines.
+
+    The webhook URL is the secret: whoever has the whole address can post to the
+    consumer. The workflow logs are readable by anyone with repo access, so a log
+    line carries the host and never the path or query.
+    """
+    return urlsplit(url).hostname or "webhook"
 
 
 async def notify_new_postings(
@@ -56,12 +67,14 @@ async def notify_new_postings(
     try:
         status, _ = await client.post_json(target, payload)
     except Exception as exc:  # a notification failure must not sink the run
-        log.warning("webhook POST to %s failed: %r", target, exc)
+        # Only the exception class: the text of a transport error can carry the
+        # full URL, which is the secret.
+        log.warning("webhook POST to %s failed: %s", _where(target), type(exc).__name__)
         return False
 
     if not 200 <= status < 300:
-        log.warning("webhook POST to %s answered http %s", target, status)
+        log.warning("webhook POST to %s answered http %s", _where(target), status)
         return False
 
-    log.info("notified %s of %d new posting(s)", target, len(postings))
+    log.info("notified %s of %d new posting(s)", _where(target), len(postings))
     return True

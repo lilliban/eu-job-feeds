@@ -57,9 +57,12 @@ jobs:
           gzip -dk -f state/zefix.sqlite.gz
 
       - name: Probe the next batch for an ATS board
+        env:
+          # Passed through the environment, never spliced into the script text.
+          INPUT_BATCH_SIZE: ${{ inputs.batch_size }}
         run: |
-          if [ -n "${{ inputs.batch_size }}" ]; then
-            python -m eu_job_feeds.cli zefix-discover --batch-size "${{ inputs.batch_size }}"
+          if [ -n "$INPUT_BATCH_SIZE" ]; then
+            python -m eu_job_feeds.cli zefix-discover --batch-size "$INPUT_BATCH_SIZE"
           else
             python -m eu_job_feeds.cli zefix-discover
           fi

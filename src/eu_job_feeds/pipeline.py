@@ -12,8 +12,10 @@ from .changes import CHANGES_PATH, write_changes
 from .connectors import CONNECTORS, WorkdayConnector
 from .http import RateLimitedClient
 from .lifecycle import MergeStats, already_detailed_ids, merge
-from .models import FetchOutcome, JobPosting, seen_stamp
+from .models import FetchOutcome, JobPosting, RawJob, seen_stamp
+from .normalize import normalize_country_code, split_location
 from .notify import notify_new_postings
+from .telegram import notify_telegram
 from .registry import CompanyEntry, Registry
 from .sqlite_store import DB_PATH, CompanyPostings
 from .store import DATA_DIR, write_index
@@ -76,6 +78,31 @@ class RunSummary:
         return "\n".join(lines) + "\n"
 
 
+def _in_country(job: RawJob, country: str) -> bool:
+    """True when the posting is located in `country`. Unknown counts as not in it."""
+    code = normalize_country_code(job.country_code) or split_location(job.location)[1]
+    return code == country.upper()
+
+
+def filter_country(outcome: FetchOutcome, country: str | None) -> FetchOutcome:
+    """Keep only the postings located in `country`.
+
+    Applied to a *complete* read, so it is safe for the lifecycle: a posting that
+    is now abroad, or whose place cannot be established, is simply absent from
+    the read and closes after two misses like any other. An incomplete read is
+    returned untouched, because it changes nothing anyway.
+    """
+    if not country or not outcome.complete:
+        return outcome
+    kept = [job for job in outcome.jobs if _in_country(job, country)]
+    if len(kept) != len(outcome.jobs):
+        log.info(
+            "%s/%s: kept %d of %d postings located in %s",
+            outcome.provider, outcome.slug, len(kept), len(outcome.jobs), country,
+        )
+    return outcome.model_copy(update={"jobs": kept})
+
+
 async def _fetch_one(
     client: RateLimitedClient,
     entry: CompanyEntry,
@@ -85,8 +112,11 @@ async def _fetch_one(
 
     if entry.provider == "workday":
         assert entry.workday is not None  # guaranteed by CompanyEntry validation
+        # Filtered at the source by the tenant's own country facet. Not filtered
+        # again here: a posting whose detail call was skipped has no country of its
+        # own in the read, and the facet already vouches for it.
         return await WorkdayConnector().fetch(
-            client, entry.workday.to_target(), already_detailed=detailed
+            client, entry.workday.to_target(), already_detailed=detailed, country=entry.country
         )
 
     connector = CONNECTORS.get(entry.provider)
@@ -97,7 +127,14 @@ async def _fetch_one(
             complete=False,
             error=f"no connector for provider {entry.provider!r}",
         )
-    return await connector.fetch(client, entry.slug or "", already_detailed=detailed)
+    if getattr(connector, "supports_country", False):
+        # Filtered at the source, before the per-advert detail call (SmartRecruiters).
+        return await connector.fetch(
+            client, entry.slug or "", already_detailed=detailed, country=entry.country
+        )
+    # The rest read everything in one request, so filtering the result costs nothing.
+    outcome = await connector.fetch(client, entry.slug or "", already_detailed=detailed)
+    return filter_country(outcome, entry.country)
 
 
 async def run_update(
@@ -166,6 +203,7 @@ async def run_update(
     try:
         await asyncio.gather(*(one(e) for e in entries))
         await notify_new_postings(http, new_postings)
+        await notify_telegram(http, new_postings)
     finally:
         if owned_client:
             await http.aclose()

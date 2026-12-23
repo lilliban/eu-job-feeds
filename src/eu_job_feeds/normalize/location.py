@@ -69,6 +69,27 @@ _CITY_COUNTRY: dict[str, str] = {
     "antwerpen": "BE", "ghent": "BE", "gent": "BE", "leuven": "BE",
     "zurich": "CH", "zürich": "CH", "geneva": "CH", "genève": "CH",
     "basel": "CH", "lausanne": "CH", "bern": "CH", "lugano": "CH", "zug": "CH",
+    # Swiss sites of pharma, industry and luxury. A board filtered to one country
+    # drops what it cannot place, so a town missing here is a posting lost.
+    # Only names that are not also a town elsewhere (no "Baden", "Stein", "Cham").
+    "visp": "CH", "allschwil": "CH", "muttenz": "CH", "pratteln": "CH",
+    "kaiseraugst": "CH", "schlieren": "CH", "baar": "CH", "zofingen": "CH",
+    "bonaduz": "CH", "saint-prex": "CH", "meyrin": "CH",
+    "vernier": "CH", "satigny": "CH", "winterthur": "CH",
+    "schaffhausen": "CH", "sciaffusa": "CH", "lenzburg": "CH", "aarau": "CH",
+    "luzern": "CH", "lucerne": "CH", "st. gallen": "CH", "sankt gallen": "CH",
+    "neuchâtel": "CH", "neuchatel": "CH", "fribourg": "CH", "sion": "CH",
+    "bellinzona": "CH", "biel": "CH", "bienne": "CH", "thun": "CH", "chur": "CH",
+    "olten": "CH", "solothurn": "CH", "wädenswil": "CH", "horgen": "CH",
+    "rotkreuz": "CH", "dübendorf": "CH", "opfikon": "CH", "glattbrugg": "CH",
+    "wallisellen": "CH", "kloten": "CH", "rapperswil-jona": "CH",
+    "sursee": "CH", "genolier": "CH", "nyon": "CH", "vevey": "CH", "morges": "CH",
+    "yverdon-les-bains": "CH", "montreux": "CH", "martigny": "CH", "monthey": "CH",
+    "liebefeld": "CH", "köniz": "CH", "ittigen": "CH", "zollikofen": "CH",
+    "kriens": "CH", "le locle": "CH", "la chaux-de-fonds": "CH",
+    "le sentier": "CH", "le brassus": "CH", "grenchen": "CH", "courtelary": "CH",
+    "niederbipp": "CH", "romanshorn": "CH", "villars-sur-glane": "CH",
+    "fehraltorf": "CH",
     "vienna": "AT", "wien": "AT", "graz": "AT", "salzburg": "AT", "linz": "AT",
     "london": "GB", "manchester": "GB", "birmingham": "GB", "edinburgh": "GB",
     "glasgow": "GB", "bristol": "GB", "leeds": "GB", "liverpool": "GB",
@@ -156,15 +177,24 @@ def split_location(raw: str | None) -> tuple[str | None, str | None]:
     if not parts:
         return None, None
 
+    # A parenthetical annotation like "(Remote)" sits on the country token
+    # just as often as on the city ("Switzerland (Remote)"), so the country
+    # search needs the same cleaned text the city search already used —
+    # otherwise a single-part location like that never matches a country at
+    # all, even though `_lookup_country` would recognise "Switzerland" alone.
+    cleaned_parts = [
+        re.sub(r"\s*\((?:remote|hybrid|onsite|hq|office)\)\s*", "", p, flags=re.I).strip()
+        for p in parts
+    ]
+
     country = None
-    for part in reversed(parts):
+    for part in reversed(cleaned_parts):
         country = normalize_country_code(part) if len(part) <= 3 else _lookup_country(part)
         if country:
             break
 
     city = None
-    for part in parts:
-        cleaned = re.sub(r"\s*\((?:remote|hybrid|onsite|hq|office)\)\s*", "", part, flags=re.I).strip()
+    for cleaned in cleaned_parts:
         if not cleaned or _NON_PLACE.match(cleaned):
             continue
         if _lookup_country(cleaned) and len(parts) > 1:
@@ -175,7 +205,7 @@ def split_location(raw: str | None) -> tuple[str | None, str | None]:
     if country is None and city:
         country = _CITY_COUNTRY.get(city.lower())
     if country is None:
-        for part in parts:
+        for part in cleaned_parts:
             hit = _CITY_COUNTRY.get(part.strip().lower())
             if hit:
                 country = hit

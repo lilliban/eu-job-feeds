@@ -90,8 +90,35 @@ class TestLever:
         assert (await LeverConnector().probe(client, "plaid")).value == "found"
 
     async def test_missing_board(self) -> None:
-        client = FakeClient({"api.lever.co": (404, '{"ok":false,"error":"Document not found"}')})
+        not_found = (404, '{"ok":false,"error":"Document not found"}')
+        client = FakeClient({"api.lever.co": not_found, "api.eu.lever.co": not_found})
         assert (await LeverConnector().probe(client, "nope")).value == "not_found"
+        outcome = await LeverConnector().fetch(client, "nope")
+        assert outcome.complete is True and outcome.jobs == []
+
+    async def test_a_board_only_on_the_eu_instance_is_read(self) -> None:
+        """A 404 on the global host must not close an EU company's postings."""
+        client = FakeClient({
+            "api.lever.co": (404, '{"ok":false,"error":"Document not found"}'),
+            "api.eu.lever.co": (200, load_fixture("lever_spotify.json")),
+        })
+        outcome = await LeverConnector().fetch(client, "eucompany")
+        assert outcome.complete is True
+        assert len(outcome.jobs) == 3
+        assert (await LeverConnector().probe(client, "eucompany")).value == "found"
+
+    async def test_the_eu_host_is_not_asked_when_the_global_one_answers(self) -> None:
+        client = FakeClient({"api.lever.co": (200, "[]")})
+        await LeverConnector().fetch(client, "plaid")
+        assert len(client.calls) == 1
+
+    async def test_a_server_error_on_the_eu_host_is_incomplete(self) -> None:
+        client = FakeClient({
+            "api.lever.co": (404, "{}"),
+            "api.eu.lever.co": (503, ""),
+        })
+        outcome = await LeverConnector().fetch(client, "x")
+        assert outcome.complete is False
 
 
 class TestAshby:

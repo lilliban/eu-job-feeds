@@ -13,6 +13,11 @@ The check is therefore structural: **the parsed XML root element must be
 `workzag-jobs`**. Anything else — HTML, a redirect body, an empty document — is
 "no board here".
 
+Some accounts live on `{slug}.jobs.personio.com` instead of `.de`. `fetch` tries
+`.com` when `.de` has no feed, so those boards are not read as empty and closed.
+`probe` does not: discovery tries many slugs that do not exist, and a second
+request each at a three second spacing would double its cost for nothing.
+
 Probing Personio is also rate-limited hard: a handful of consecutive unknown
 slugs starts returning 429, which is why `RateLimitedClient` spaces this host at
 two seconds.
@@ -69,6 +74,9 @@ class PersonioConnector(Connector):
     def list_url(self, slug: str) -> str:
         return f"https://{slug}.jobs.personio.de/xml"
 
+    def com_list_url(self, slug: str) -> str:
+        return f"https://{slug}.jobs.personio.com/xml"
+
     def job_url(self, slug: str, job_id: str) -> str:
         return f"https://{slug}.jobs.personio.de/job/{job_id}"
 
@@ -85,13 +93,22 @@ class PersonioConnector(Connector):
         except Exception as exc:
             return self._failed(slug, f"transport: {exc!r}")
 
-        if resp.status_code == 404:
-            return self._empty(slug)
-        if resp.status_code != 200:
+        root = None
+        if resp.status_code not in (404, 200):
             # 429 in particular: a throttled read tells us nothing about the board.
             return self._failed(slug, f"http {resp.status_code}")
-
-        root = self._parse_root(resp.text)
+        if resp.status_code == 200:
+            root = self._parse_root(resp.text)
+        if root is None:
+            # Not on `.de`. Before believing that, look on `.com`.
+            try:
+                resp = await client.request("GET", self.com_list_url(slug))
+            except Exception as exc:
+                return self._failed(slug, f"transport (.com): {exc!r}")
+            if resp.status_code not in (404, 200):
+                return self._failed(slug, f"http {resp.status_code} (.com)")
+            if resp.status_code == 200:
+                root = self._parse_root(resp.text)
         if root is None:
             # Trap 1: a 200 that is not a workzag-jobs document means the slug
             # does not exist and Personio served its marketing site instead.

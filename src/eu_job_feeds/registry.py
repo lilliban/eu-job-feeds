@@ -58,6 +58,11 @@ class CompanyEntry(BaseModel):
     added_at: str = Field(default_factory=utcnow_iso)
     #: Set to False to keep an entry on record without querying it.
     enabled: bool = True
+    #: ISO 3166-1 alpha-2. When set, only postings located in that country are
+    #: kept. For a company whose board is global (Novartis, Eurofins, Unilever)
+    #: this stops thousands of postings elsewhere from being read, stored and
+    #: fetched one by one. Left unset, every posting is kept.
+    country: str | None = None
 
     @field_validator("name")
     @classmethod
@@ -65,6 +70,16 @@ class CompanyEntry(BaseModel):
         if not v.strip():
             raise ValueError("company name must not be blank")
         return v.strip()
+
+    @field_validator("country")
+    @classmethod
+    def _country_is_iso2(cls, v: str | None) -> str | None:
+        if v is None:
+            return None
+        v = v.strip().upper()
+        if len(v) != 2 or not v.isalpha():
+            raise ValueError(f"country must be a two-letter ISO code, got {v!r}")
+        return v
 
     @property
     def key(self) -> str:

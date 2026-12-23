@@ -29,6 +29,7 @@ from dataclasses import dataclass
 
 from ..http import RateLimitedClient
 from ..models import FetchOutcome, RawJob
+from ..normalize.location import normalize_country_code
 
 log = logging.getLogger(__name__)
 
@@ -70,10 +71,27 @@ class WorkdayTarget:
         return f"{self.host}/{self.site}{external_path}"
 
 
+def _walk_facets(facets: object):
+    """Every facet dict in a response, however deeply `values` nests them."""
+    if not isinstance(facets, list):
+        return
+    for facet in facets:
+        if not isinstance(facet, dict):
+            continue
+        yield facet
+        values = facet.get("values")
+        if isinstance(values, list) and any(
+            isinstance(v, dict) and "facetParameter" in v for v in values
+        ):
+            yield from _walk_facets(values)
+
+
 class WorkdayConnector:
     """Reads one Workday career site."""
 
     provider = "workday"
+    #: `fetch` accepts `country=` and filters at the source.
+    supports_country = True
 
     async def fetch(
         self,
@@ -81,7 +99,21 @@ class WorkdayConnector:
         target: WorkdayTarget,
         *,
         already_detailed: frozenset[str] = frozenset(),
+        country: str | None = None,
     ) -> FetchOutcome:
+        applied_facets: dict[str, list[str]] = {}
+        if country:
+            facet = await self._country_facet(client, target, country)
+            if isinstance(facet, FetchOutcome):
+                return facet
+            if facet is None:
+                # The site has a country facet and nothing is posted in `country`:
+                # a complete, empty answer, like any company with no open roles.
+                return FetchOutcome(
+                    provider=self.provider, slug=target.slug, complete=True, jobs=[]
+                )
+            applied_facets = {facet[0]: [facet[1]]}
+
         postings: list[dict] = []
         offset = 0
         total: int | None = None
@@ -91,7 +123,7 @@ class WorkdayConnector:
 
         while True:
             body = {
-                "appliedFacets": {},
+                "appliedFacets": applied_facets,
                 "limit": PAGE_SIZE,
                 "offset": offset,
                 "searchText": "",
@@ -165,6 +197,50 @@ class WorkdayConnector:
         return FetchOutcome(
             provider=self.provider, slug=target.slug, complete=True, jobs=jobs
         )
+
+    async def _country_facet(
+        self, client: RateLimitedClient, target: WorkdayTarget, country: str
+    ) -> tuple[str, str] | FetchOutcome | None:
+        """Find the site's own facet for `country`.
+
+        Workday lists the filterable countries in the first response, under a
+        facet whose parameter name varies by tenant (`locationCountry`,
+        `Location_Country`, ...) and whose values are opaque ids. Returns
+        `(parameter, id)`; `None` when the site has a country facet but not this
+        country; a failed `FetchOutcome` when the site has no country facet or
+        cannot be read, which means the filter is not possible and the company
+        is skipped rather than read unfiltered.
+        """
+        body = {"appliedFacets": {}, "limit": 1, "offset": 0, "searchText": ""}
+        try:
+            status, payload = await client.post_json(target.list_url(), body)
+        except Exception as exc:
+            return self._failed(target, f"transport reading facets: {exc!r}")
+        if status != 200 or not isinstance(payload, dict):
+            return self._failed(target, f"http {status} reading facets")
+
+        found_country_facet = False
+        for facet in _walk_facets(payload.get("facets")):
+            parameter = facet.get("facetParameter")
+            if not isinstance(parameter, str) or "country" not in parameter.lower():
+                continue
+            values = facet.get("values")
+            if not isinstance(values, list):
+                continue
+            found_country_facet = True
+            for value in values:
+                if not isinstance(value, dict):
+                    continue
+                descriptor, value_id = value.get("descriptor"), value.get("id")
+                if (
+                    isinstance(descriptor, str)
+                    and isinstance(value_id, str)
+                    and normalize_country_code(descriptor) == country.upper()
+                ):
+                    return parameter, value_id
+        if found_country_facet:
+            return None
+        return self._failed(target, "no country facet: cannot filter by country at the source")
 
     async def _add_detail(
         self,

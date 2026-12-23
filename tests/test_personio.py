@@ -55,7 +55,10 @@ class TestRootElementValidation:
 class TestFetch:
     async def test_marketing_page_yields_no_jobs(self, connector: PersonioConnector) -> None:
         """A 200 full of marketing HTML means 'no board here', not 'a board'."""
-        client = FakeClient({"jobs.personio.de": (200, load_fixture(MARKETING_HTML))})
+        client = FakeClient({
+            "jobs.personio.de": (200, load_fixture(MARKETING_HTML)),
+            "jobs.personio.com": (404, load_fixture(MARKETING_HTML)),
+        })
         outcome = await connector.fetch(client, "zzznotarealcompanyzzz")
         assert outcome.jobs == []
         # Complete, because the question *was* answered: this slug has no board.
@@ -107,7 +110,47 @@ class TestFetch:
         assert (await connector.probe(client, "acme")).value == "error"
 
     async def test_clean_404_is_an_empty_board(self, connector: PersonioConnector) -> None:
-        client = FakeClient({"jobs.personio.de": (404, "Not Found")})
+        client = FakeClient({
+            "jobs.personio.de": (404, "Not Found"),
+            "jobs.personio.com": (404, "Not Found"),
+        })
         outcome = await connector.fetch(client, "acme")
         assert outcome.complete is True
         assert outcome.jobs == []
+
+
+class TestComDomain:
+    """Some accounts live on `.jobs.personio.com`, not `.de`."""
+
+    async def test_a_board_only_on_com_is_read(self, connector: PersonioConnector) -> None:
+        client = FakeClient({
+            "jobs.personio.de": (404, "Not Found"),
+            "jobs.personio.com": (200, load_fixture(REAL_XML)),
+        })
+        outcome = await connector.fetch(client, "personio")
+        assert outcome.complete is True
+        assert len(outcome.jobs) == 1
+        assert client.calls[0].endswith(".jobs.personio.de/xml")
+        assert client.calls[1].endswith(".jobs.personio.com/xml")
+
+    async def test_com_is_not_asked_when_de_has_the_feed(self, connector: PersonioConnector) -> None:
+        client = FakeClient({"jobs.personio.de": (200, load_fixture(REAL_XML))})
+        outcome = await connector.fetch(client, "personio")
+        assert len(outcome.jobs) == 1
+        assert len(client.calls) == 1
+
+    async def test_a_throttled_com_is_not_an_empty_board(self, connector: PersonioConnector) -> None:
+        """`.de` says nothing and `.com` is throttled: the question went unanswered."""
+        client = FakeClient({
+            "jobs.personio.de": (404, "Not Found"),
+            "jobs.personio.com": (429, ""),
+        })
+        outcome = await connector.fetch(client, "personio")
+        assert outcome.complete is False
+
+    async def test_probe_does_not_pay_for_a_second_request(
+        self, connector: PersonioConnector
+    ) -> None:
+        client = FakeClient({"jobs.personio.de": (404, "Not Found")})
+        assert (await connector.probe(client, "acme")).value == "not_found"
+        assert len(client.calls) == 1

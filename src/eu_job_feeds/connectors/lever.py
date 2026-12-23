@@ -7,6 +7,12 @@ Verified against `spotify` (105 postings) and an invented slug (clean 404 JSON).
 different thing from a missing one and must not be cached as "not found".
 
 The payload is a JSON array at the root, not an object.
+
+**Lever has two regions.** A company on the EU instance answers `404` on
+`api.lever.co` and is only served by `api.eu.lever.co` (same path, same payload).
+Reading a `404` on the global host as "no such board" would report every EU
+company as a complete, empty catalogue and close all its stored postings, so a
+`404` on the global host is checked against the EU host before it is believed.
 """
 
 from __future__ import annotations
@@ -20,9 +26,13 @@ class LeverConnector(Connector):
     provider = "lever"
 
     BASE = "https://api.lever.co/v0/postings"
+    EU_BASE = "https://api.eu.lever.co/v0/postings"
 
     def list_url(self, slug: str) -> str:
         return f"{self.BASE}/{slug}?mode=json"
+
+    def eu_list_url(self, slug: str) -> str:
+        return f"{self.EU_BASE}/{slug}?mode=json"
 
     async def fetch(
         self,
@@ -40,7 +50,12 @@ class LeverConnector(Connector):
             return self._failed(slug, f"transport: {exc!r}")
 
         if status == 404:
-            return self._empty(slug)
+            try:
+                status, payload = await client.get_json(self.eu_list_url(slug))
+            except Exception as exc:
+                return self._failed(slug, f"transport (eu): {exc!r}")
+            if status == 404:
+                return self._empty(slug)
         if status != 200:
             return self._failed(slug, f"http {status}")
         if not isinstance(payload, list):
@@ -55,7 +70,12 @@ class LeverConnector(Connector):
         except Exception:
             return ProbeResult.ERROR
         if status == 404:
-            return ProbeResult.NOT_FOUND
+            try:
+                status, payload = await client.get_json(self.eu_list_url(slug))
+            except Exception:
+                return ProbeResult.ERROR
+            if status == 404:
+                return ProbeResult.NOT_FOUND
         if status == 200 and isinstance(payload, list):
             return ProbeResult.FOUND
         return ProbeResult.ERROR

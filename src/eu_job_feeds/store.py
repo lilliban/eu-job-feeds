@@ -40,6 +40,19 @@ def write_index(entries: list[dict], *, data_dir: Path = DATA_DIR) -> bool:
     return True
 
 
+def read_unhealthy_since(*, data_dir: Path = DATA_DIR) -> dict[tuple[str, str], str]:
+    """`(provider, slug) -> unhealthy_since` from the previous run's index."""
+    try:
+        document = json.loads((data_dir / "index.json").read_text(encoding="utf-8"))
+        return {
+            (c["source_board"], c["slug"]): c["unhealthy_since"]
+            for c in document["companies"]
+            if "unhealthy_since" in c
+        }
+    except (OSError, json.JSONDecodeError, KeyError, TypeError):
+        return {}
+
+
 def _without_generated_at(document: str) -> str:
     try:
         parsed = json.loads(document)

@@ -5,6 +5,7 @@ from __future__ import annotations
 import asyncio
 import logging
 from dataclasses import dataclass, field
+from datetime import date
 from pathlib import Path
 
 from . import sqlite_store
@@ -18,13 +19,18 @@ from .notify import notify_new_postings
 from .telegram import notify_telegram
 from .registry import CompanyEntry, Registry
 from .sqlite_store import DB_PATH, CompanyPostings
-from .store import DATA_DIR, write_index
+from .store import DATA_DIR, read_unhealthy_since, write_index
 
 log = logging.getLogger(__name__)
 
 #: How many companies are read at once. Spacing is enforced per host anyway, so
 #: this only bounds memory and how many hosts are in flight together.
 DEFAULT_CONCURRENCY = 6
+
+#: A source that gave nothing for this long is listed in the run summary. One bad
+#: run is normal (an outage, a challenge); several days usually mean the company
+#: moved to another system or the registry entry is wrong.
+UNHEALTHY_AFTER_DAYS = 3
 
 
 @dataclass
@@ -38,6 +44,9 @@ class RunSummary:
     #: provider -> list of "slug: reason" for reads that did not complete.
     failures: dict[str, list[str]] = field(default_factory=dict)
     skipped: int = 0
+    #: Sources with no usable answer for `UNHEALTHY_AFTER_DAYS` or more, as
+    #: "provider/slug: reason since date".
+    unhealthy: list[str] = field(default_factory=list)
 
     def record(self, entry: CompanyEntry, stats: MergeStats) -> None:
         self.companies_queried += 1
@@ -75,6 +84,15 @@ class RunSummary:
                     lines.append(f"  - …and {len(entries) - 10} more")
         else:
             lines += ["", "No provider failures."]
+        if self.unhealthy:
+            lines += [
+                "",
+                f"### Sources giving nothing for {UNHEALTHY_AFTER_DAYS}+ days ({len(self.unhealthy)})",
+                "",
+                "No open postings can simply mean no openings; a failing read cannot.",
+                "",
+            ]
+            lines += [f"- {s}" for s in sorted(self.unhealthy)]
         return "\n".join(lines) + "\n"
 
 
@@ -155,6 +173,9 @@ async def run_update(
     #: nothing here mutates it, so every concurrent task can read it safely.
     prior = sqlite_store.load_all(db_path)
 
+    #: Read before `write_index` replaces the file at the end of the run.
+    unhealthy_since = read_unhealthy_since(data_dir=data_dir)
+
     owned_client = client is None
     http = client or RateLimitedClient()
     gate = asyncio.Semaphore(concurrency)
@@ -188,17 +209,26 @@ async def run_update(
         closed_postings.extend(stats.closed_postings)
         db_rows.append(CompanyPostings(entry.provider, entry.key, postings))
 
-        index.append(
-            {
-                "company_name": entry.name,
-                "source_board": entry.provider,
-                "slug": entry.key,
-                "job_count": len(postings),
-                "open_job_count": sum(1 for p in postings if not p.is_closed),
-                "updated_at": stamp,
-                "last_read_complete": not stats.skipped,
-            }
-        )
+        open_count = sum(1 for p in postings if not p.is_closed)
+        record = {
+            "company_name": entry.name,
+            "source_board": entry.provider,
+            "slug": entry.key,
+            "job_count": len(postings),
+            "open_job_count": open_count,
+            "updated_at": stamp,
+            "last_read_complete": not stats.skipped,
+        }
+        if stats.skipped or not open_count:
+            since = unhealthy_since.get((entry.provider, entry.key), stamp)
+            record["unhealthy_since"] = since
+            days = (date.fromisoformat(stamp[:10]) - date.fromisoformat(since[:10])).days
+            if days >= UNHEALTHY_AFTER_DAYS:
+                reason = "read failing" if stats.skipped else "no open postings"
+                summary.unhealthy.append(
+                    f"{entry.provider}/{entry.key}: {reason} since {since[:10]}"
+                )
+        index.append(record)
 
     try:
         await asyncio.gather(*(one(e) for e in entries))

@@ -86,3 +86,38 @@ async def test_a_second_run_with_the_same_postings_reports_nothing_new(
 
     assert summary.new_jobs == 0
     assert summary.total_jobs == 1
+
+
+async def test_a_source_that_stays_empty_is_reported_until_it_answers_again(
+    tmp_path: Path, monkeypatch
+) -> None:
+    fake = FakeConnector([])
+    monkeypatch.setitem(pipeline.CONNECTORS, "greenhouse", fake)
+    registry = Registry(companies=[CompanyEntry(name="Acme", provider="greenhouse", slug="acme")])
+    data_dir = tmp_path / "data"
+
+    async def run(day: str):
+        monkeypatch.setattr(pipeline, "seen_stamp", lambda: f"{day}T00:00:00+00:00")
+        async with RateLimitedClient() as client:
+            summary = await pipeline.run_update(
+                registry,
+                data_dir=data_dir,
+                db_path=tmp_path / "jobs.sqlite",
+                changes_path=tmp_path / "changes.json",
+                client=client,
+            )
+        index = json.loads((data_dir / "index.json").read_text(encoding="utf-8"))
+        return summary, index["companies"][0]
+
+    summary, record = await run("2026-01-01")
+    assert summary.unhealthy == []
+    assert record["unhealthy_since"].startswith("2026-01-01")
+
+    summary, record = await run("2026-01-04")
+    assert summary.unhealthy == ["greenhouse/acme: no open postings since 2026-01-01"]
+    assert "Sources giving nothing" in summary.as_markdown()
+
+    fake.jobs = [raw("1")]
+    summary, record = await run("2026-01-05")
+    assert summary.unhealthy == []
+    assert "unhealthy_since" not in record

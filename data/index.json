@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-24T13:55:54+00:00",
-  "company_count": 482,
-  "job_count": 51807,
-  "open_job_count": 21747,
+  "generated_at": "2026-12-24T23:01:46+00:00",
+  "company_count": 486,
+  "job_count": 52070,
+  "open_job_count": 21717,
   "companies": [
     {
       "company_name": "Access AG",
@@ -29,7 +29,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Alan",
@@ -47,7 +48,8 @@
       "job_count": 9,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Anomalo",
@@ -83,7 +85,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Bubble",
@@ -125,8 +128,8 @@
       "company_name": "Cohere",
       "source_board": "ashby",
       "slug": "cohere",
-      "job_count": 254,
-      "open_job_count": 139,
+      "job_count": 256,
+      "open_job_count": 141,
       "updated_at": "2026-12-24T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -137,7 +140,8 @@
       "job_count": 17,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Count",
@@ -146,7 +150,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Deel",
@@ -155,7 +160,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "DeepL",
@@ -173,7 +179,8 @@
       "job_count": 3,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Doctolib",
@@ -299,7 +306,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "LaunchDarkly",
@@ -308,7 +316,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Lightspeed",
@@ -335,7 +344,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Maincode GmbH",
@@ -362,7 +372,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Miro",
@@ -378,7 +389,7 @@
       "source_board": "ashby",
       "slug": "mollie",
       "job_count": 113,
-      "open_job_count": 40,
+      "open_job_count": 38,
       "updated_at": "2026-12-24T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -396,7 +407,7 @@
       "source_board": "ashby",
       "slug": "n8n",
       "job_count": 135,
-      "open_job_count": 77,
+      "open_job_count": 76,
       "updated_at": "2026-12-24T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -515,7 +526,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Rogo SA",
@@ -569,7 +581,8 @@
       "job_count": 4,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Snowflake",
@@ -614,7 +627,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Volta AG",
@@ -648,7 +662,7 @@
       "source_board": "greenhouse",
       "slug": "adyen",
       "job_count": 494,
-      "open_job_count": 195,
+      "open_job_count": 194,
       "updated_at": "2026-12-24T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -695,7 +709,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Artest SA",
@@ -704,7 +719,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Asana",
@@ -737,8 +753,8 @@
       "company_name": "Brex",
       "source_board": "greenhouse",
       "slug": "brex",
-      "job_count": 561,
-      "open_job_count": 278,
+      "job_count": 566,
+      "open_job_count": 283,
       "updated_at": "2026-12-24T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -821,14 +837,15 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "CSS Insurance",
       "source_board": "greenhouse",
       "slug": "css",
-      "job_count": 26,
-      "open_job_count": 24,
+      "job_count": 27,
+      "open_job_count": 25,
       "updated_at": "2026-12-24T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -845,8 +862,8 @@
       "company_name": "Databricks",
       "source_board": "greenhouse",
       "slug": "databricks",
-      "job_count": 1437,
-      "open_job_count": 725,
+      "job_count": 1440,
+      "open_job_count": 728,
       "updated_at": "2026-12-24T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -855,7 +872,7 @@
       "source_board": "greenhouse",
       "slug": "datadog",
       "job_count": 771,
-      "open_job_count": 379,
+      "open_job_count": 378,
       "updated_at": "2026-12-24T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -864,7 +881,7 @@
       "source_board": "greenhouse",
       "slug": "dataiku",
       "job_count": 62,
-      "open_job_count": 32,
+      "open_job_count": 33,
       "updated_at": "2026-12-24T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -875,7 +892,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Doctolib",
@@ -884,7 +902,8 @@
       "job_count": 224,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Dremio",
@@ -900,7 +919,7 @@
       "source_board": "greenhouse",
       "slug": "elastic",
       "job_count": 898,
-      "open_job_count": 317,
+      "open_job_count": 316,
       "updated_at": "2026-12-24T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -918,7 +937,7 @@
       "source_board": "greenhouse",
       "slug": "fivetran",
       "job_count": 430,
-      "open_job_count": 171,
+      "open_job_count": 170,
       "updated_at": "2026-12-24T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -929,14 +948,15 @@
       "job_count": 93,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "GitLab",
       "source_board": "greenhouse",
       "slug": "gitlab",
-      "job_count": 570,
-      "open_job_count": 245,
+      "job_count": 574,
+      "open_job_count": 247,
       "updated_at": "2026-12-24T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -992,7 +1012,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Hightouch",
@@ -1001,7 +1022,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "HubSpot",
@@ -1010,7 +1032,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "ImmoScout24 Switzerland",
@@ -1034,8 +1057,8 @@
       "company_name": "Intercom",
       "source_board": "greenhouse",
       "slug": "intercom",
-      "job_count": 243,
-      "open_job_count": 166,
+      "job_count": 246,
+      "open_job_count": 169,
       "updated_at": "2026-12-24T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1046,7 +1069,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Iterable",
@@ -1055,7 +1079,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Klaviyo",
@@ -1134,7 +1159,7 @@
       "source_board": "greenhouse",
       "slug": "n26",
       "job_count": 125,
-      "open_job_count": 18,
+      "open_job_count": 17,
       "updated_at": "2026-12-24T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1143,7 +1168,7 @@
       "source_board": "greenhouse",
       "slug": "neo4j",
       "job_count": 126,
-      "open_job_count": 55,
+      "open_job_count": 54,
       "updated_at": "2026-12-24T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1152,7 +1177,7 @@
       "source_board": "greenhouse",
       "slug": "newrelic",
       "job_count": 138,
-      "open_job_count": 36,
+      "open_job_count": 35,
       "updated_at": "2026-12-24T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1163,7 +1188,8 @@
       "job_count": 6,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Numab Therapeutics",
@@ -1179,7 +1205,7 @@
       "source_board": "greenhouse",
       "slug": "okta",
       "job_count": 834,
-      "open_job_count": 326,
+      "open_job_count": 322,
       "updated_at": "2026-12-24T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1253,14 +1279,15 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Scale AI",
       "source_board": "greenhouse",
       "slug": "scaleai",
       "job_count": 269,
-      "open_job_count": 146,
+      "open_job_count": 145,
       "updated_at": "2026-12-24T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1269,7 +1296,7 @@
       "source_board": "greenhouse",
       "slug": "scandit",
       "job_count": 49,
-      "open_job_count": 14,
+      "open_job_count": 12,
       "updated_at": "2026-12-24T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1298,7 +1325,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Stability AI",
@@ -1313,7 +1341,7 @@
       "company_name": "Starburst",
       "source_board": "greenhouse",
       "slug": "starburst",
-      "job_count": 55,
+      "job_count": 56,
       "open_job_count": 29,
       "updated_at": "2026-12-24T00:00:00+00:00",
       "last_read_complete": true
@@ -1332,7 +1360,7 @@
       "source_board": "greenhouse",
       "slug": "stripe",
       "job_count": 1405,
-      "open_job_count": 726,
+      "open_job_count": 724,
       "updated_at": "2026-12-24T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1397,7 +1425,8 @@
       "job_count": 27,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Workato",
@@ -1469,7 +1498,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Contentsquare",
@@ -1487,7 +1517,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Frontify",
@@ -1496,7 +1527,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Labelbox",
@@ -1505,7 +1537,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "LogRocket",
@@ -1532,7 +1565,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Neon Switzerland",
@@ -1559,7 +1593,8 @@
       "job_count": 8,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Plaid",
@@ -1568,7 +1603,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Qonto",
@@ -1577,7 +1613,8 @@
       "job_count": 92,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Spotify",
@@ -1586,7 +1623,8 @@
       "job_count": 198,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "TAG Heuer",
@@ -1739,7 +1777,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Elca Informatique",
@@ -1748,7 +1787,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Flink Switzerland",
@@ -1757,7 +1797,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Kuoni",
@@ -1775,7 +1816,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Make",
@@ -1818,7 +1860,7 @@
       "source_board": "recruitee",
       "slug": "skycellag",
       "job_count": 3,
-      "open_job_count": 3,
+      "open_job_count": 2,
       "updated_at": "2026-12-24T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1838,14 +1880,15 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Audemars Piguet",
       "source_board": "smartrecruiters",
       "slug": "audemarspiguet",
-      "job_count": 236,
-      "open_job_count": 98,
+      "job_count": 237,
+      "open_job_count": 99,
       "updated_at": "2026-12-24T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1853,8 +1896,8 @@
       "company_name": "Bosch Group",
       "source_board": "smartrecruiters",
       "slug": "BoschGroup",
-      "job_count": 11908,
-      "open_job_count": 4678,
+      "job_count": 11910,
+      "open_job_count": 4428,
       "updated_at": "2026-12-24T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1863,7 +1906,7 @@
       "source_board": "smartrecruiters",
       "slug": "canva",
       "job_count": 255,
-      "open_job_count": 36,
+      "open_job_count": 30,
       "updated_at": "2026-12-24T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1907,7 +1950,7 @@
       "company_name": "Delivery Hero",
       "source_board": "smartrecruiters",
       "slug": "deliveryhero",
-      "job_count": 2924,
+      "job_count": 2926,
       "open_job_count": 797,
       "updated_at": "2026-12-24T00:00:00+00:00",
       "last_read_complete": true
@@ -1916,8 +1959,8 @@
       "company_name": "Evolution AG",
       "source_board": "smartrecruiters",
       "slug": "evolution",
-      "job_count": 376,
-      "open_job_count": 274,
+      "job_count": 379,
+      "open_job_count": 277,
       "updated_at": "2026-12-24T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1997,8 +2040,8 @@
       "company_name": "PRT GmbH",
       "source_board": "smartrecruiters",
       "slug": "prt",
-      "job_count": 27,
-      "open_job_count": 10,
+      "job_count": 28,
+      "open_job_count": 11,
       "updated_at": "2026-12-24T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -2006,8 +2049,8 @@
       "company_name": "SGS Group",
       "source_board": "smartrecruiters",
       "slug": "sgs",
-      "job_count": 8247,
-      "open_job_count": 3237,
+      "job_count": 8266,
+      "open_job_count": 3252,
       "updated_at": "2026-12-24T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -2025,7 +2068,7 @@
       "source_board": "smartrecruiters",
       "slug": "swissquote",
       "job_count": 126,
-      "open_job_count": 49,
+      "open_job_count": 48,
       "updated_at": "2026-12-24T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -2034,7 +2077,7 @@
       "source_board": "smartrecruiters",
       "slug": "vitol",
       "job_count": 68,
-      "open_job_count": 37,
+      "open_job_count": 36,
       "updated_at": "2026-12-24T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -2043,7 +2086,7 @@
       "source_board": "smartrecruiters",
       "slug": "wise",
       "job_count": 1590,
-      "open_job_count": 273,
+      "open_job_count": 270,
       "updated_at": "2026-12-24T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -2063,7 +2106,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Aced SA",
@@ -2072,7 +2116,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Actelion",
@@ -2081,7 +2126,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "AD S.A.",
@@ -2090,7 +2136,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "ADAMS AG",
@@ -2099,7 +2146,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Adas SA",
@@ -2108,7 +2156,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "ADMIN AG",
@@ -2117,7 +2166,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Admiral SA",
@@ -2126,7 +2176,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "ADOS AG",
@@ -2135,7 +2186,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Advance AG",
@@ -2144,7 +2196,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Adyen",
@@ -2153,7 +2206,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Airbnb",
@@ -2162,7 +2216,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Airbyte",
@@ -2171,7 +2226,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Albex SA",
@@ -2180,7 +2236,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Aleph Alpha",
@@ -2189,7 +2246,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Alexandra S.A.",
@@ -2198,7 +2256,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Algolia",
@@ -2207,7 +2266,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Alteryx",
@@ -2216,7 +2276,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Amatus S.A.",
@@ -2225,7 +2286,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Amazing Care Home Health Services",
@@ -2243,7 +2305,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Archetype SA",
@@ -2252,7 +2315,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "ARO AG",
@@ -2270,7 +2334,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Asana",
@@ -2279,7 +2344,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Ascendis Pharma",
@@ -2297,7 +2363,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Autodesk SA",
@@ -2306,7 +2373,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Ava Women",
@@ -2315,7 +2383,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "AVP GmbH",
@@ -2324,7 +2393,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "AXA Switzerland",
@@ -2333,7 +2403,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "BARSAM Sàrl",
@@ -2342,7 +2413,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "BCH AG",
@@ -2351,7 +2423,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Belimo",
@@ -2360,7 +2433,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "BlaBlaCar",
@@ -2369,7 +2443,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Brainz SA",
@@ -2378,7 +2453,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Bubble",
@@ -2387,7 +2463,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Buhler Group",
@@ -2396,7 +2473,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Canva",
@@ -2405,7 +2483,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Cartier",
@@ -2414,7 +2493,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Celigo",
@@ -2423,7 +2503,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Celonis",
@@ -2432,7 +2513,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Chanel",
@@ -2441,7 +2523,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Chargebee",
@@ -2450,7 +2533,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Charles Vogele",
@@ -2459,7 +2543,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Chartio",
@@ -2468,7 +2553,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Climeworks",
@@ -2477,7 +2563,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Cloudera",
@@ -2486,7 +2573,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "CMS Consulting GmbH",
@@ -2495,7 +2583,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Codem S.A.",
@@ -2504,7 +2593,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Cohere",
@@ -2513,7 +2603,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Confluent",
@@ -2522,7 +2613,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Conforama Switzerland",
@@ -2531,7 +2623,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Contentsquare",
@@ -2540,7 +2633,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Credit Suisse",
@@ -2549,7 +2643,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Datadog",
@@ -2558,7 +2653,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Dataiku",
@@ -2567,7 +2663,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "DataRobot",
@@ -2576,7 +2673,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Debiopharm",
@@ -2594,7 +2692,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "DIETSMANN SA",
@@ -2603,7 +2702,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Distalmotion",
@@ -2621,7 +2721,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Dominion GmbH",
@@ -2630,7 +2731,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "dormakaba",
@@ -2639,7 +2741,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Dover AG",
@@ -2648,7 +2751,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Dunex S.A.",
@@ -2657,7 +2761,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Elastic",
@@ -2666,7 +2771,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Elca Informatique",
@@ -2675,7 +2781,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "EMS-Chemie",
@@ -2684,7 +2791,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Explo",
@@ -2693,7 +2801,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Fabo SA",
@@ -2702,7 +2811,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Figma",
@@ -2711,7 +2821,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Fivetran",
@@ -2720,7 +2831,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Flyability",
@@ -2738,7 +2850,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Frontify",
@@ -2747,7 +2860,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "FUJIFILM (Switzerland) AG",
@@ -2756,7 +2870,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Fujitsu Technology Solutions AG",
@@ -2765,7 +2880,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "FullStory",
@@ -2774,7 +2890,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Futurae",
@@ -2783,7 +2900,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Gainsight",
@@ -2792,7 +2910,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "GetYourGuide",
@@ -2801,7 +2920,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "GIF S.A.",
@@ -2810,7 +2930,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "GitLab",
@@ -2819,7 +2940,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Glencore",
@@ -2828,7 +2950,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Gloria AG",
@@ -2837,7 +2960,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "GoodData",
@@ -2846,7 +2970,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Grafana Labs",
@@ -2855,7 +2980,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Gucci",
@@ -2864,7 +2990,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Gusto",
@@ -2873,7 +3000,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "HashiCorp",
@@ -2882,7 +3010,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "HelloFresh",
@@ -2891,7 +3020,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Henry's SA",
@@ -2900,7 +3030,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Hermes",
@@ -2909,7 +3040,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Hero Group",
@@ -2918,7 +3050,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Hex Technologies",
@@ -2927,7 +3060,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Holistics",
@@ -2936,7 +3070,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Hugging Face",
@@ -2954,7 +3089,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Isola SA",
@@ -2963,7 +3099,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "IWC Schaffhausen",
@@ -2972,7 +3109,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Jaeger-LeCoultre",
@@ -2981,7 +3119,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Japan Tobacco International",
@@ -2990,7 +3129,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "JPS SA",
@@ -2999,7 +3139,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Julius Baer",
@@ -3008,7 +3149,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Kawa AG",
@@ -3017,7 +3159,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Khalid GmbH",
@@ -3026,7 +3169,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Kim AG",
@@ -3035,7 +3179,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Klara",
@@ -3044,7 +3189,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Klaviyo",
@@ -3053,7 +3199,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Kyon AG",
@@ -3062,7 +3209,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "La Ruche SA",
@@ -3071,7 +3219,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Laura SA",
@@ -3080,7 +3229,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Lembro SA",
@@ -3089,7 +3239,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Lightspeed",
@@ -3098,7 +3249,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Liip",
@@ -3107,7 +3259,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Linco AG",
@@ -3116,7 +3269,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "LOreal",
@@ -3125,7 +3279,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Louis Vuitton",
@@ -3134,7 +3289,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "lula GmbH",
@@ -3143,7 +3299,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Make",
@@ -3152,7 +3309,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Mediatrix AG",
@@ -3161,7 +3319,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Meilisearch",
@@ -3170,7 +3329,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Memo AG",
@@ -3179,7 +3339,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Mercury",
@@ -3188,7 +3349,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Metabase",
@@ -3197,7 +3359,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Metanord SA",
@@ -3206,7 +3369,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Midland AG",
@@ -3215,7 +3379,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Migros",
@@ -3224,7 +3389,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Miro",
@@ -3233,7 +3399,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Mode Analytics",
@@ -3242,7 +3409,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "MongoDB",
@@ -3251,7 +3419,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "MuleSoft",
@@ -3260,7 +3429,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "N26",
@@ -3269,7 +3439,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "n8n",
@@ -3278,7 +3449,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Neon Switzerland",
@@ -3287,7 +3459,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Nespresso",
@@ -3296,7 +3469,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Nestle",
@@ -3305,7 +3479,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Netcetera",
@@ -3323,7 +3498,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "New Relic",
@@ -3332,7 +3508,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Nexthink",
@@ -3341,7 +3518,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "NMC SA",
@@ -3350,7 +3528,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Notion",
@@ -3359,7 +3538,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Novamont GmbH",
@@ -3368,7 +3548,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "NTD SA",
@@ -3377,7 +3558,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Oculis",
@@ -3386,7 +3568,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Okta",
@@ -3395,7 +3578,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Omega",
@@ -3404,7 +3588,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Ondaï SA",
@@ -3413,7 +3598,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Osea SA",
@@ -3431,7 +3617,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Paddle",
@@ -3440,7 +3627,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "PagerDuty",
@@ -3449,7 +3637,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Paros SA",
@@ -3458,7 +3647,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "peerless ag",
@@ -3467,7 +3657,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Pendo",
@@ -3476,7 +3667,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Pensa GmbH",
@@ -3485,7 +3677,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Personio",
@@ -3494,7 +3687,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Philip Morris International",
@@ -3503,7 +3697,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Piaget",
@@ -3512,7 +3707,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Plaid",
@@ -3521,7 +3717,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Prada",
@@ -3530,7 +3727,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Prefect",
@@ -3539,7 +3737,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Presto",
@@ -3548,7 +3747,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Pricehubble",
@@ -3557,7 +3757,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Proto SA",
@@ -3566,7 +3767,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "PRT GmbH",
@@ -3575,7 +3777,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "PTM SA",
@@ -3584,7 +3787,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Puzzle ITC",
@@ -3593,7 +3797,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "PVO GmbH",
@@ -3602,7 +3807,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Qdrant",
@@ -3611,7 +3817,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Qonto",
@@ -3620,7 +3827,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "RAB AG",
@@ -3629,7 +3837,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Raiffeisen Switzerland",
@@ -3638,7 +3847,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Railway",
@@ -3647,7 +3857,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Recurly",
@@ -3665,7 +3876,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Render",
@@ -3674,7 +3886,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Revolut",
@@ -3683,7 +3896,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Ricardo AG",
@@ -3692,7 +3906,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Richard Mille",
@@ -3701,7 +3916,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Ringier",
@@ -3710,7 +3926,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Rippling",
@@ -3719,7 +3936,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Rod SA",
@@ -3728,7 +3946,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Runway",
@@ -3737,7 +3956,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Sabo AG",
@@ -3746,7 +3966,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Sabra SA",
@@ -3755,7 +3976,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Salt Mobile",
@@ -3764,7 +3986,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Sandoz",
@@ -3773,7 +3996,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Scale AI",
@@ -3782,7 +4006,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Scandit",
@@ -3791,7 +4016,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Schindler Group",
@@ -3800,7 +4026,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Segment",
@@ -3809,7 +4036,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Selma Finance",
@@ -3818,7 +4046,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Sentry",
@@ -3827,7 +4056,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "SGS Group",
@@ -3836,7 +4066,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Sigma Computing",
@@ -3845,7 +4076,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Sisense",
@@ -3854,7 +4086,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Sisu Data",
@@ -3863,7 +4096,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "SITEL S.A.",
@@ -3872,7 +4106,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "SIX Group",
@@ -3881,7 +4116,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Smallpdf",
@@ -3890,7 +4126,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Smartpension",
@@ -3899,7 +4136,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Softec AG",
@@ -3908,7 +4146,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Solidus SA",
@@ -3917,7 +4156,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Sonesta SA",
@@ -3926,7 +4166,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Sonova",
@@ -3935,7 +4176,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "SOPHiA Genetics",
@@ -3953,7 +4195,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Stability AI",
@@ -3962,7 +4205,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Straumann Group",
@@ -3971,7 +4215,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Stripe",
@@ -3980,7 +4225,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Sunrise",
@@ -3989,7 +4235,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Supertext",
@@ -3998,7 +4245,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Swarovski",
@@ -4007,7 +4255,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Swatch Group",
@@ -4016,7 +4265,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Swicon AG",
@@ -4025,7 +4275,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Swiss Re",
@@ -4034,7 +4285,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "TAG Heuer",
@@ -4043,7 +4295,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "ThoughtSpot",
@@ -4052,7 +4305,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "ti&m",
@@ -4061,7 +4315,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "TravelPerk",
@@ -4070,7 +4325,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "True Wealth",
@@ -4079,7 +4335,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Twilio",
@@ -4088,7 +4345,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Typeform",
@@ -4097,7 +4355,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "UBS",
@@ -4106,7 +4365,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Unilabs",
@@ -4115,7 +4375,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Unit8",
@@ -4133,7 +4394,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Viana AG",
@@ -4142,7 +4404,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Visa SA",
@@ -4151,7 +4414,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Wander AG",
@@ -4160,7 +4424,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Whimsical",
@@ -4169,7 +4434,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "WISeKey",
@@ -4178,7 +4444,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Workato",
@@ -4187,7 +4454,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "WTI AG",
@@ -4196,7 +4464,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Zalando",
@@ -4205,7 +4474,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Zapier",
@@ -4214,7 +4484,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Zendesk",
@@ -4223,7 +4494,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Zenith Watches",
@@ -4232,7 +4504,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Zurich Insurance",
@@ -4241,7 +4514,8 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
     {
       "company_name": "Alcon",
@@ -4250,7 +4524,7 @@
       "job_count": 6,
       "open_job_count": 6,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": false
+      "last_read_complete": true
     },
     {
       "company_name": "Ferring",
@@ -4298,11 +4572,20 @@
       "last_read_complete": true
     },
     {
+      "company_name": "Logitech",
+      "source_board": "workday",
+      "slug": "logitech",
+      "job_count": 15,
+      "open_job_count": 15,
+      "updated_at": "2026-12-24T00:00:00+00:00",
+      "last_read_complete": true
+    },
+    {
       "company_name": "Lonza",
       "source_board": "workday",
       "slug": "lonza",
       "job_count": 235,
-      "open_job_count": 235,
+      "open_job_count": 233,
       "updated_at": "2026-12-24T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -4322,7 +4605,17 @@
       "job_count": 0,
       "open_job_count": 0,
       "updated_at": "2026-12-24T00:00:00+00:00",
-      "last_read_complete": false
+      "last_read_complete": false,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
+    },
+    {
+      "company_name": "Richemont",
+      "source_board": "workday",
+      "slug": "richemont",
+      "job_count": 201,
+      "open_job_count": 201,
+      "updated_at": "2026-12-24T00:00:00+00:00",
+      "last_read_complete": true
     },
     {
       "company_name": "Siegfried",
@@ -4341,6 +4634,26 @@
       "open_job_count": 5,
       "updated_at": "2026-12-24T00:00:00+00:00",
       "last_read_complete": true
+    },
+    {
+      "company_name": "Temenos",
+      "source_board": "workday",
+      "slug": "temenos",
+      "job_count": 0,
+      "open_job_count": 0,
+      "updated_at": "2026-12-24T00:00:00+00:00",
+      "last_read_complete": false,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
+    },
+    {
+      "company_name": "Zühlke",
+      "source_board": "workday",
+      "slug": "zuehlke",
+      "job_count": 0,
+      "open_job_count": 0,
+      "updated_at": "2026-12-24T00:00:00+00:00",
+      "last_read_complete": false,
+      "unhealthy_since": "2026-12-24T00:00:00+00:00"
     }
   ]
 }

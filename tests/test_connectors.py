@@ -353,12 +353,25 @@ class TestWorkday:
         client = FakeClient({
             "/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs": [
                 (200, load_fixture("workday_list.json")),
-                (200, load_fixture("workday_list.json")),
+                (200, load_fixture("workday_list.json").replace("/job/", "/job/beyond-")),
             ],
         })
         outcome = await WorkdayConnector().fetch(client, self.TARGET)
         assert outcome.complete is False
         assert "undercounts" in outcome.error
+
+    async def test_repeated_adverts_past_total_do_not_void_the_read(self) -> None:
+        """Seen on small Swiss tenants: the extra page repeats listed adverts."""
+        client = FakeClient({
+            "/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs": [
+                (200, load_fixture("workday_list.json")),
+                (200, load_fixture("workday_list.json")),
+            ],
+            "/job/": (200, load_fixture("workday_detail.json")),
+        })
+        outcome = await WorkdayConnector().fetch(client, self.TARGET)
+        assert outcome.complete is True
+        assert len(outcome.jobs) == 3
 
     async def test_a_board_with_zero_roles_needs_no_verification_request(self) -> None:
         """A page that comes back empty is unambiguous; no `total` to second-guess."""

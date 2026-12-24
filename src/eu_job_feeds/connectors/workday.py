@@ -36,6 +36,8 @@ log = logging.getLogger(__name__)
 #: Workday rejects a larger page with HTTP 400. Not a tuning knob.
 PAGE_SIZE = 20
 DETAIL_BUDGET = 200
+#: Above this the search index caps its own window and `total` cannot be trusted.
+INDEX_CAP = 2000
 
 _WD_RE = re.compile(r"^wd\d+$")
 
@@ -157,7 +159,12 @@ class WorkdayConnector:
                 # Trusting `total` there reported `complete=True` on 2000 of
                 # 3237 postings, and the lifecycle went on to close the other
                 # 1237 as if they no longer existed.
-                if page:
+                # Some tenants answer an offset past the end with adverts
+                # already listed. Only unseen ones prove `total` was short;
+                # at the index cap any answer still counts against it.
+                seen = {p.get("externalPath") for p in postings}
+                unseen = any(p.get("externalPath") not in seen for p in page)
+                if page and (unseen or total >= INDEX_CAP):
                     return self._failed(
                         target,
                         f"total ({total}) undercounts the catalogue: offset {offset} "

@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-25T13:49:41+00:00",
+  "generated_at": "2026-12-25T22:58:59+00:00",
   "company_count": 486,
-  "job_count": 52171,
-  "open_job_count": 21757,
+  "job_count": 52173,
+  "open_job_count": 21284,
   "companies": [
     {
       "company_name": "Access AG",
@@ -196,7 +196,7 @@
       "source_board": "ashby",
       "slug": "elevenlabs",
       "job_count": 311,
-      "open_job_count": 68,
+      "open_job_count": 66,
       "updated_at": "2026-12-25T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -223,7 +223,7 @@
       "source_board": "ashby",
       "slug": "frontify",
       "job_count": 37,
-      "open_job_count": 12,
+      "open_job_count": 10,
       "updated_at": "2026-12-25T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -380,9 +380,10 @@
       "source_board": "ashby",
       "slug": "miro",
       "job_count": 35,
-      "open_job_count": 11,
+      "open_job_count": 0,
       "updated_at": "2026-12-25T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-25T00:00:00+00:00"
     },
     {
       "company_name": "Mollie",
@@ -881,7 +882,7 @@
       "source_board": "greenhouse",
       "slug": "dataiku",
       "job_count": 62,
-      "open_job_count": 33,
+      "open_job_count": 32,
       "updated_at": "2026-12-25T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1177,7 +1178,7 @@
       "source_board": "greenhouse",
       "slug": "newrelic",
       "job_count": 138,
-      "open_job_count": 35,
+      "open_job_count": 34,
       "updated_at": "2026-12-25T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1766,7 +1767,7 @@
       "source_board": "recruitee",
       "slug": "climeworks",
       "job_count": 21,
-      "open_job_count": 4,
+      "open_job_count": 3,
       "updated_at": "2026-12-25T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1824,7 +1825,7 @@
       "source_board": "recruitee",
       "slug": "make",
       "job_count": 4,
-      "open_job_count": 3,
+      "open_job_count": 2,
       "updated_at": "2026-12-25T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1887,8 +1888,8 @@
       "company_name": "Audemars Piguet",
       "source_board": "smartrecruiters",
       "slug": "audemarspiguet",
-      "job_count": 237,
-      "open_job_count": 98,
+      "job_count": 239,
+      "open_job_count": 100,
       "updated_at": "2026-12-25T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1897,7 +1898,7 @@
       "source_board": "smartrecruiters",
       "slug": "BoschGroup",
       "job_count": 12005,
-      "open_job_count": 4521,
+      "open_job_count": 4077,
       "updated_at": "2026-12-25T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1951,7 +1952,7 @@
       "source_board": "smartrecruiters",
       "slug": "deliveryhero",
       "job_count": 2928,
-      "open_job_count": 797,
+      "open_job_count": 794,
       "updated_at": "2026-12-25T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -2050,7 +2051,7 @@
       "source_board": "smartrecruiters",
       "slug": "sgs",
       "job_count": 8268,
-      "open_job_count": 3247,
+      "open_job_count": 3239,
       "updated_at": "2026-12-25T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -4184,7 +4185,7 @@
       "source_board": "workable",
       "slug": "sophia-genetics",
       "job_count": 57,
-      "open_job_count": 57,
+      "open_job_count": 56,
       "updated_at": "2026-12-25T00:00:00+00:00",
       "last_read_complete": true
     },

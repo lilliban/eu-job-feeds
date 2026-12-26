@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-26T05:56:57+00:00",
-  "company_count": 486,
-  "job_count": 52174,
-  "open_job_count": 21275,
+  "generated_at": "2026-12-26T13:05:38+00:00",
+  "company_count": 487,
+  "job_count": 52193,
+  "open_job_count": 21226,
   "companies": [
     {
       "company_name": "Access AG",
@@ -590,7 +590,7 @@
       "source_board": "ashby",
       "slug": "snowflake",
       "job_count": 812,
-      "open_job_count": 399,
+      "open_job_count": 398,
       "updated_at": "2026-12-26T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1894,11 +1894,20 @@
       "last_read_complete": true
     },
     {
+      "company_name": "Bella Casa AG",
+      "source_board": "smartrecruiters",
+      "slug": "bellacasa",
+      "job_count": 1,
+      "open_job_count": 1,
+      "updated_at": "2026-12-26T00:00:00+00:00",
+      "last_read_complete": true
+    },
+    {
       "company_name": "Bosch Group",
       "source_board": "smartrecruiters",
       "slug": "BoschGroup",
-      "job_count": 12006,
-      "open_job_count": 4078,
+      "job_count": 12024,
+      "open_job_count": 4032,
       "updated_at": "2026-12-26T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -2051,7 +2060,7 @@
       "source_board": "smartrecruiters",
       "slug": "sgs",
       "job_count": 8268,
-      "open_job_count": 3238,
+      "open_job_count": 3235,
       "updated_at": "2026-12-26T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -4570,7 +4579,8 @@
       "job_count": 22,
       "open_job_count": 22,
       "updated_at": "2026-12-26T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": false,
+      "unhealthy_since": "2026-12-26T00:00:00+00:00"
     },
     {
       "company_name": "Logitech",
@@ -4579,7 +4589,8 @@
       "job_count": 15,
       "open_job_count": 15,
       "updated_at": "2026-12-26T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": false,
+      "unhealthy_since": "2026-12-26T00:00:00+00:00"
     },
     {
       "company_name": "Lonza",

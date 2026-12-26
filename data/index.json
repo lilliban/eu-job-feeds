@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-26T13:05:38+00:00",
+  "generated_at": "2026-12-26T21:54:28+00:00",
   "company_count": 487,
   "job_count": 52193,
-  "open_job_count": 21226,
+  "open_job_count": 21188,
   "companies": [
     {
       "company_name": "Access AG",
@@ -187,7 +187,7 @@
       "source_board": "ashby",
       "slug": "doctolib",
       "job_count": 298,
-      "open_job_count": 117,
+      "open_job_count": 116,
       "updated_at": "2026-12-26T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -663,7 +663,7 @@
       "source_board": "greenhouse",
       "slug": "adyen",
       "job_count": 494,
-      "open_job_count": 194,
+      "open_job_count": 193,
       "updated_at": "2026-12-26T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1088,7 +1088,7 @@
       "source_board": "greenhouse",
       "slug": "klaviyo",
       "job_count": 274,
-      "open_job_count": 114,
+      "open_job_count": 113,
       "updated_at": "2026-12-26T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1907,7 +1907,7 @@
       "source_board": "smartrecruiters",
       "slug": "BoschGroup",
       "job_count": 12024,
-      "open_job_count": 4032,
+      "open_job_count": 4002,
       "updated_at": "2026-12-26T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1961,7 +1961,7 @@
       "source_board": "smartrecruiters",
       "slug": "deliveryhero",
       "job_count": 2928,
-      "open_job_count": 793,
+      "open_job_count": 792,
       "updated_at": "2026-12-26T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -2060,7 +2060,7 @@
       "source_board": "smartrecruiters",
       "slug": "sgs",
       "job_count": 8268,
-      "open_job_count": 3235,
+      "open_job_count": 3231,
       "updated_at": "2026-12-26T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -4534,7 +4534,8 @@
       "job_count": 6,
       "open_job_count": 6,
       "updated_at": "2026-12-26T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": false,
+      "unhealthy_since": "2026-12-26T00:00:00+00:00"
     },
     {
       "company_name": "Ferring",
@@ -4579,8 +4580,7 @@
       "job_count": 22,
       "open_job_count": 22,
       "updated_at": "2026-12-26T00:00:00+00:00",
-      "last_read_complete": false,
-      "unhealthy_since": "2026-12-26T00:00:00+00:00"
+      "last_read_complete": true
     },
     {
       "company_name": "Logitech",
@@ -4589,8 +4589,7 @@
       "job_count": 15,
       "open_job_count": 15,
       "updated_at": "2026-12-26T00:00:00+00:00",
-      "last_read_complete": false,
-      "unhealthy_since": "2026-12-26T00:00:00+00:00"
+      "last_read_complete": true
     },
     {
       "company_name": "Lonza",

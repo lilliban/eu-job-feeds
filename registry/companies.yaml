@@ -1071,6 +1071,12 @@ companies:
   added_at: '2026-11-16T15:52:11+00:00'
   enabled: true
   country: CH
+- name: AKM AG
+  provider: personio
+  slug: akm
+  source: zefix
+  added_at: '2026-12-27T12:35:49+00:00'
+  enabled: true
 - name: Athebio
   provider: personio
   slug: athebio
@@ -1559,6 +1565,12 @@ companies:
   added_at: '2026-11-16T15:52:11+00:00'
   enabled: true
   country: CH
+- name: ASCENT GmbH
+  provider: workable
+  slug: ascent
+  source: zefix
+  added_at: '2026-12-27T12:10:41+00:00'
+  enabled: true
 - name: ASEC AG
   provider: workable
   slug: asec
@@ -2009,6 +2021,12 @@ companies:
   slug: intercom
   source: discovered
   added_at: '2026-09-26T17:20:47+00:00'
+  enabled: true
+- name: IP AG
+  provider: workable
+  slug: ip
+  source: zefix
+  added_at: '2026-12-27T12:10:12+00:00'
   enabled: true
 - name: Isola SA
   provider: workable

@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-27T05:48:35+00:00",
-  "company_count": 487,
-  "job_count": 52212,
-  "open_job_count": 21203,
+  "generated_at": "2026-12-27T13:19:30+00:00",
+  "company_count": 490,
+  "job_count": 52224,
+  "open_job_count": 21194,
   "companies": [
     {
       "company_name": "Access AG",
@@ -809,7 +809,7 @@
       "source_board": "greenhouse",
       "slug": "cloudflare",
       "job_count": 919,
-      "open_job_count": 542,
+      "open_job_count": 541,
       "updated_at": "2026-12-27T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -864,7 +864,7 @@
       "source_board": "greenhouse",
       "slug": "databricks",
       "job_count": 1440,
-      "open_job_count": 719,
+      "open_job_count": 717,
       "updated_at": "2026-12-27T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1178,7 +1178,7 @@
       "source_board": "greenhouse",
       "slug": "newrelic",
       "job_count": 138,
-      "open_job_count": 34,
+      "open_job_count": 33,
       "updated_at": "2026-12-27T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1646,6 +1646,15 @@
       "last_read_complete": true
     },
     {
+      "company_name": "AKM AG",
+      "source_board": "personio",
+      "slug": "akm",
+      "job_count": 2,
+      "open_job_count": 2,
+      "updated_at": "2026-12-27T00:00:00+00:00",
+      "last_read_complete": true
+    },
+    {
       "company_name": "Athebio",
       "source_board": "personio",
       "slug": "athebio",
@@ -1906,8 +1915,8 @@
       "company_name": "Bosch Group",
       "source_board": "smartrecruiters",
       "slug": "BoschGroup",
-      "job_count": 12037,
-      "open_job_count": 4014,
+      "job_count": 12043,
+      "open_job_count": 4006,
       "updated_at": "2026-12-27T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1960,8 +1969,8 @@
       "company_name": "Delivery Hero",
       "source_board": "smartrecruiters",
       "slug": "deliveryhero",
-      "job_count": 2928,
-      "open_job_count": 792,
+      "job_count": 2930,
+      "open_job_count": 794,
       "updated_at": "2026-12-27T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -2059,8 +2068,8 @@
       "company_name": "SGS Group",
       "source_board": "smartrecruiters",
       "slug": "sgs",
-      "job_count": 8269,
-      "open_job_count": 3231,
+      "job_count": 8271,
+      "open_job_count": 3230,
       "updated_at": "2026-12-27T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -2365,6 +2374,16 @@
       "open_job_count": 1,
       "updated_at": "2026-12-27T00:00:00+00:00",
       "last_read_complete": true
+    },
+    {
+      "company_name": "ASCENT GmbH",
+      "source_board": "workable",
+      "slug": "ascent",
+      "job_count": 0,
+      "open_job_count": 0,
+      "updated_at": "2026-12-27T00:00:00+00:00",
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-27T00:00:00+00:00"
     },
     {
       "company_name": "ASEC AG",
@@ -3101,6 +3120,16 @@
       "updated_at": "2026-12-27T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
+    },
+    {
+      "company_name": "IP AG",
+      "source_board": "workable",
+      "slug": "ip",
+      "job_count": 0,
+      "open_job_count": 0,
+      "updated_at": "2026-12-27T00:00:00+00:00",
+      "last_read_complete": true,
+      "unhealthy_since": "2026-12-27T00:00:00+00:00"
     },
     {
       "company_name": "Isola SA",

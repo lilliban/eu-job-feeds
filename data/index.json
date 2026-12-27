@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-27T13:19:30+00:00",
+  "generated_at": "2026-12-27T22:21:33+00:00",
   "company_count": 490,
-  "job_count": 52224,
-  "open_job_count": 21194,
+  "job_count": 52245,
+  "open_job_count": 21207,
   "companies": [
     {
       "company_name": "Access AG",
@@ -119,8 +119,8 @@
       "company_name": "ClickHouse",
       "source_board": "ashby",
       "slug": "clickhouse",
-      "job_count": 370,
-      "open_job_count": 228,
+      "job_count": 371,
+      "open_job_count": 229,
       "updated_at": "2026-12-27T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -790,8 +790,8 @@
       "company_name": "Celonis",
       "source_board": "greenhouse",
       "slug": "celonis",
-      "job_count": 508,
-      "open_job_count": 249,
+      "job_count": 516,
+      "open_job_count": 257,
       "updated_at": "2026-12-27T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -992,8 +992,8 @@
       "company_name": "HelloFresh",
       "source_board": "greenhouse",
       "slug": "hellofresh",
-      "job_count": 1016,
-      "open_job_count": 331,
+      "job_count": 1017,
+      "open_job_count": 332,
       "updated_at": "2026-12-27T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1058,8 +1058,8 @@
       "company_name": "Intercom",
       "source_board": "greenhouse",
       "slug": "intercom",
-      "job_count": 246,
-      "open_job_count": 168,
+      "job_count": 247,
+      "open_job_count": 169,
       "updated_at": "2026-12-27T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1361,7 +1361,7 @@
       "source_board": "greenhouse",
       "slug": "stripe",
       "job_count": 1405,
-      "open_job_count": 721,
+      "open_job_count": 722,
       "updated_at": "2026-12-27T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1898,7 +1898,7 @@
       "source_board": "smartrecruiters",
       "slug": "audemarspiguet",
       "job_count": 239,
-      "open_job_count": 99,
+      "open_job_count": 98,
       "updated_at": "2026-12-27T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1915,8 +1915,8 @@
       "company_name": "Bosch Group",
       "source_board": "smartrecruiters",
       "slug": "BoschGroup",
-      "job_count": 12043,
-      "open_job_count": 4006,
+      "job_count": 12048,
+      "open_job_count": 4010,
       "updated_at": "2026-12-27T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1969,7 +1969,7 @@
       "company_name": "Delivery Hero",
       "source_board": "smartrecruiters",
       "slug": "deliveryhero",
-      "job_count": 2930,
+      "job_count": 2934,
       "open_job_count": 794,
       "updated_at": "2026-12-27T00:00:00+00:00",
       "last_read_complete": true
@@ -2068,8 +2068,8 @@
       "company_name": "SGS Group",
       "source_board": "smartrecruiters",
       "slug": "sgs",
-      "job_count": 8271,
-      "open_job_count": 3230,
+      "job_count": 8272,
+      "open_job_count": 3229,
       "updated_at": "2026-12-27T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -4652,7 +4652,7 @@
       "source_board": "workday",
       "slug": "richemont",
       "job_count": 201,
-      "open_job_count": 197,
+      "open_job_count": 196,
       "updated_at": "2026-12-27T00:00:00+00:00",
       "last_read_complete": true
     },

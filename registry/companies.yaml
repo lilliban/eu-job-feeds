@@ -2634,6 +2634,12 @@ companies:
   source: discovered
   added_at: '2026-09-26T17:16:58+00:00'
   enabled: true
+- name: Selecta AG
+  provider: workable
+  slug: selecta
+  source: zefix
+  added_at: '2026-12-29T14:01:07+00:00'
+  enabled: true
 - name: Selma Finance
   provider: workable
   slug: selma

@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-29T20:01:40+00:00",
+  "generated_at": "2026-12-30T06:25:57+00:00",
   "company_count": 491,
-  "job_count": 52694,
-  "open_job_count": 21086,
+  "job_count": 52752,
+  "open_job_count": 20973,
   "companies": [
     {
       "company_name": "Access AG",
       "source_board": "ashby",
       "slug": "access",
       "job_count": 27,
-      "open_job_count": 19,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "open_job_count": 18,
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -19,7 +19,7 @@
       "slug": "airbyte",
       "job_count": 24,
       "open_job_count": 8,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -28,7 +28,7 @@
       "slug": "airtable",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -37,8 +37,8 @@
       "source_board": "ashby",
       "slug": "alan",
       "job_count": 488,
-      "open_job_count": 122,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "open_job_count": 121,
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -47,7 +47,7 @@
       "slug": "alephalpha",
       "job_count": 9,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -57,7 +57,7 @@
       "slug": "anomalo",
       "job_count": 1,
       "open_job_count": 1,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -66,7 +66,7 @@
       "slug": "arcturus",
       "job_count": 9,
       "open_job_count": 9,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -75,7 +75,7 @@
       "slug": "astronomer",
       "job_count": 46,
       "open_job_count": 15,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -84,7 +84,7 @@
       "slug": "boomi",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -94,7 +94,7 @@
       "slug": "bubble",
       "job_count": 7,
       "open_job_count": 1,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -103,7 +103,7 @@
       "slug": "bureau",
       "job_count": 33,
       "open_job_count": 18,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -112,7 +112,7 @@
       "slug": "bynder",
       "job_count": 43,
       "open_job_count": 27,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -121,7 +121,7 @@
       "slug": "clickhouse",
       "job_count": 372,
       "open_job_count": 230,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -130,7 +130,7 @@
       "slug": "cohere",
       "job_count": 256,
       "open_job_count": 141,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -139,7 +139,7 @@
       "slug": "confluent",
       "job_count": 17,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -149,7 +149,7 @@
       "slug": "count",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -159,7 +159,7 @@
       "slug": "deel",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -169,7 +169,7 @@
       "slug": "deepl",
       "job_count": 30,
       "open_job_count": 6,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -178,7 +178,7 @@
       "slug": "deepnote",
       "job_count": 3,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -188,7 +188,7 @@
       "slug": "doctolib",
       "job_count": 300,
       "open_job_count": 117,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -197,7 +197,7 @@
       "slug": "elevenlabs",
       "job_count": 311,
       "open_job_count": 67,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -206,7 +206,7 @@
       "slug": "filigran",
       "job_count": 20,
       "open_job_count": 18,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -215,16 +215,16 @@
       "slug": "flink",
       "job_count": 14,
       "open_job_count": 14,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
       "company_name": "Frontify",
       "source_board": "ashby",
       "slug": "frontify",
-      "job_count": 37,
-      "open_job_count": 10,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "job_count": 38,
+      "open_job_count": 11,
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -233,7 +233,7 @@
       "slug": "fullstory",
       "job_count": 21,
       "open_job_count": 13,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -242,7 +242,7 @@
       "slug": "gainsight",
       "job_count": 44,
       "open_job_count": 28,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -251,7 +251,7 @@
       "slug": "gigi",
       "job_count": 6,
       "open_job_count": 6,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -260,7 +260,7 @@
       "slug": "gooddata",
       "job_count": 13,
       "open_job_count": 9,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -269,7 +269,7 @@
       "slug": "helion",
       "job_count": 57,
       "open_job_count": 56,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -278,7 +278,7 @@
       "slug": "hex",
       "job_count": 69,
       "open_job_count": 40,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -287,7 +287,7 @@
       "slug": "hightouch",
       "job_count": 1,
       "open_job_count": 1,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -296,7 +296,7 @@
       "slug": "julius",
       "job_count": 6,
       "open_job_count": 6,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -305,7 +305,7 @@
       "slug": "landis",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -315,7 +315,7 @@
       "slug": "launchdarkly",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -325,7 +325,7 @@
       "slug": "lightspeed",
       "job_count": 14,
       "open_job_count": 10,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -334,7 +334,7 @@
       "slug": "linear",
       "job_count": 48,
       "open_job_count": 31,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -343,7 +343,7 @@
       "slug": "loom",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -353,7 +353,7 @@
       "slug": "maincode",
       "job_count": 10,
       "open_job_count": 10,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -362,7 +362,7 @@
       "slug": "materialize",
       "job_count": 5,
       "open_job_count": 5,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -371,7 +371,7 @@
       "slug": "mercury",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -381,7 +381,7 @@
       "slug": "miro",
       "job_count": 35,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-25T00:00:00+00:00"
     },
@@ -391,7 +391,7 @@
       "slug": "mollie",
       "job_count": 113,
       "open_job_count": 37,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -400,7 +400,7 @@
       "slug": "montecarlodata",
       "job_count": 13,
       "open_job_count": 10,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -409,7 +409,7 @@
       "slug": "n8n",
       "job_count": 139,
       "open_job_count": 80,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -418,7 +418,7 @@
       "slug": "neon",
       "job_count": 4,
       "open_job_count": 1,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -427,7 +427,7 @@
       "slug": "notion",
       "job_count": 250,
       "open_job_count": 174,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -436,7 +436,7 @@
       "slug": "paddle",
       "job_count": 46,
       "open_job_count": 12,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -445,7 +445,7 @@
       "slug": "pinecone",
       "job_count": 13,
       "open_job_count": 10,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -453,8 +453,8 @@
       "source_board": "ashby",
       "slug": "plaid",
       "job_count": 228,
-      "open_job_count": 126,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "open_job_count": 123,
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -463,16 +463,16 @@
       "slug": "posthog",
       "job_count": 16,
       "open_job_count": 6,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
       "company_name": "Prefect",
       "source_board": "ashby",
       "slug": "prefect",
-      "job_count": 12,
-      "open_job_count": 3,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "job_count": 13,
+      "open_job_count": 4,
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -481,7 +481,7 @@
       "slug": "qonto",
       "job_count": 174,
       "open_job_count": 49,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -490,7 +490,7 @@
       "slug": "railway",
       "job_count": 8,
       "open_job_count": 7,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -499,7 +499,7 @@
       "slug": "ramp",
       "job_count": 293,
       "open_job_count": 178,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -508,7 +508,7 @@
       "slug": "redis",
       "job_count": 63,
       "open_job_count": 25,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -517,7 +517,7 @@
       "slug": "render",
       "job_count": 69,
       "open_job_count": 48,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -526,7 +526,7 @@
       "slug": "rifa",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -536,7 +536,7 @@
       "slug": "rogo",
       "job_count": 104,
       "open_job_count": 100,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -545,7 +545,7 @@
       "slug": "runway",
       "job_count": 4,
       "open_job_count": 3,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -554,7 +554,7 @@
       "slug": "sentry",
       "job_count": 62,
       "open_job_count": 32,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -563,7 +563,7 @@
       "slug": "sisense",
       "job_count": 8,
       "open_job_count": 3,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -572,7 +572,7 @@
       "slug": "sisu",
       "job_count": 2,
       "open_job_count": 2,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -581,7 +581,7 @@
       "slug": "smallpdf",
       "job_count": 4,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -590,8 +590,8 @@
       "source_board": "ashby",
       "slug": "snowflake",
       "job_count": 815,
-      "open_job_count": 393,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "open_job_count": 392,
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -600,7 +600,7 @@
       "slug": "sunrise",
       "job_count": 18,
       "open_job_count": 11,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -609,7 +609,7 @@
       "slug": "supabase",
       "job_count": 113,
       "open_job_count": 76,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -618,7 +618,7 @@
       "slug": "temporal",
       "job_count": 151,
       "open_job_count": 97,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -627,7 +627,7 @@
       "slug": "vercel",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -637,7 +637,7 @@
       "slug": "volta",
       "job_count": 64,
       "open_job_count": 60,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -646,7 +646,7 @@
       "slug": "weaviate",
       "job_count": 4,
       "open_job_count": 1,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -654,8 +654,8 @@
       "source_board": "ashby",
       "slug": "zapier",
       "job_count": 17,
-      "open_job_count": 2,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "open_job_count": 1,
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -663,8 +663,8 @@
       "source_board": "greenhouse",
       "slug": "adyen",
       "job_count": 496,
-      "open_job_count": 197,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "open_job_count": 191,
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -672,8 +672,8 @@
       "source_board": "greenhouse",
       "slug": "airbnb",
       "job_count": 520,
-      "open_job_count": 198,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "open_job_count": 199,
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -682,7 +682,7 @@
       "slug": "airtable",
       "job_count": 16,
       "open_job_count": 10,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -691,7 +691,7 @@
       "slug": "algolia",
       "job_count": 66,
       "open_job_count": 22,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -700,7 +700,7 @@
       "slug": "alpineeagle",
       "job_count": 39,
       "open_job_count": 31,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -709,7 +709,7 @@
       "slug": "amplitude",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -719,7 +719,7 @@
       "slug": "artest",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -729,7 +729,7 @@
       "slug": "asana",
       "job_count": 248,
       "open_job_count": 117,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -738,7 +738,7 @@
       "slug": "attentive",
       "job_count": 73,
       "open_job_count": 35,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -746,8 +746,8 @@
       "source_board": "greenhouse",
       "slug": "braze",
       "job_count": 767,
-      "open_job_count": 393,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "open_job_count": 384,
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -756,7 +756,7 @@
       "slug": "brex",
       "job_count": 566,
       "open_job_count": 283,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -765,7 +765,7 @@
       "slug": "bridgebio",
       "job_count": 3,
       "open_job_count": 3,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -774,7 +774,7 @@
       "slug": "calendly",
       "job_count": 14,
       "open_job_count": 2,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -783,7 +783,7 @@
       "slug": "celigo",
       "job_count": 36,
       "open_job_count": 13,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -791,8 +791,8 @@
       "source_board": "greenhouse",
       "slug": "celonis",
       "job_count": 516,
-      "open_job_count": 254,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "open_job_count": 247,
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -801,7 +801,7 @@
       "slug": "charles",
       "job_count": 4,
       "open_job_count": 3,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -809,8 +809,8 @@
       "source_board": "greenhouse",
       "slug": "cloudflare",
       "job_count": 921,
-      "open_job_count": 536,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "open_job_count": 534,
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -818,8 +818,8 @@
       "source_board": "greenhouse",
       "slug": "conga",
       "job_count": 97,
-      "open_job_count": 41,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "open_job_count": 39,
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -828,7 +828,7 @@
       "slug": "contentful",
       "job_count": 64,
       "open_job_count": 12,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -837,7 +837,7 @@
       "slug": "coop",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -847,7 +847,7 @@
       "slug": "css",
       "job_count": 27,
       "open_job_count": 25,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -856,16 +856,16 @@
       "slug": "customerio",
       "job_count": 50,
       "open_job_count": 14,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
       "company_name": "Databricks",
       "source_board": "greenhouse",
       "slug": "databricks",
-      "job_count": 1441,
-      "open_job_count": 699,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "job_count": 1444,
+      "open_job_count": 693,
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -873,8 +873,8 @@
       "source_board": "greenhouse",
       "slug": "datadog",
       "job_count": 775,
-      "open_job_count": 377,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "open_job_count": 374,
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -883,7 +883,7 @@
       "slug": "dataiku",
       "job_count": 63,
       "open_job_count": 33,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -892,7 +892,7 @@
       "slug": "dayonebiopharmaceuticals",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -902,7 +902,7 @@
       "slug": "doctolib",
       "job_count": 224,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -912,7 +912,7 @@
       "slug": "dremio",
       "job_count": 13,
       "open_job_count": 9,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -920,8 +920,8 @@
       "source_board": "greenhouse",
       "slug": "elastic",
       "job_count": 898,
-      "open_job_count": 312,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "open_job_count": 298,
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -930,7 +930,7 @@
       "slug": "figma",
       "job_count": 291,
       "open_job_count": 152,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -939,7 +939,7 @@
       "slug": "fivetran",
       "job_count": 430,
       "open_job_count": 170,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -948,7 +948,7 @@
       "slug": "getyourguide",
       "job_count": 93,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -958,7 +958,7 @@
       "slug": "gitlab",
       "job_count": 574,
       "open_job_count": 244,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -966,8 +966,8 @@
       "source_board": "greenhouse",
       "slug": "grafanalabs",
       "job_count": 362,
-      "open_job_count": 93,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "open_job_count": 92,
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -975,8 +975,8 @@
       "source_board": "greenhouse",
       "slug": "grassi",
       "job_count": 58,
-      "open_job_count": 44,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "open_job_count": 43,
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -985,16 +985,16 @@
       "slug": "gusto",
       "job_count": 213,
       "open_job_count": 86,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
       "company_name": "HelloFresh",
       "source_board": "greenhouse",
       "slug": "hellofresh",
-      "job_count": 1024,
-      "open_job_count": 334,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "job_count": 1025,
+      "open_job_count": 324,
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1003,7 +1003,7 @@
       "slug": "help",
       "job_count": 16,
       "open_job_count": 15,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1012,7 +1012,7 @@
       "slug": "hextechnologies",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -1022,7 +1022,7 @@
       "slug": "hightouch",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -1032,7 +1032,7 @@
       "slug": "hubspot",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -1042,7 +1042,7 @@
       "slug": "immoscout24",
       "job_count": 2,
       "open_job_count": 2,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1051,7 +1051,7 @@
       "slug": "imply",
       "job_count": 5,
       "open_job_count": 2,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1060,7 +1060,7 @@
       "slug": "intercom",
       "job_count": 265,
       "open_job_count": 187,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1069,7 +1069,7 @@
       "slug": "inyova",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -1079,7 +1079,7 @@
       "slug": "iterable",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -1088,8 +1088,8 @@
       "source_board": "greenhouse",
       "slug": "klaviyo",
       "job_count": 275,
-      "open_job_count": 112,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "open_job_count": 109,
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1098,7 +1098,7 @@
       "slug": "labelbox",
       "job_count": 16,
       "open_job_count": 14,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1106,8 +1106,8 @@
       "source_board": "greenhouse",
       "slug": "launchdarkly",
       "job_count": 107,
-      "open_job_count": 29,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "open_job_count": 28,
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1116,7 +1116,7 @@
       "slug": "make",
       "job_count": 20,
       "open_job_count": 6,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1125,7 +1125,7 @@
       "slug": "mercury",
       "job_count": 149,
       "open_job_count": 54,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1134,7 +1134,7 @@
       "slug": "mirumpharmaceuticals",
       "job_count": 1,
       "open_job_count": 1,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1143,7 +1143,7 @@
       "slug": "mixpanel",
       "job_count": 103,
       "open_job_count": 42,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1151,8 +1151,8 @@
       "source_board": "greenhouse",
       "slug": "mongodb",
       "job_count": 874,
-      "open_job_count": 436,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "open_job_count": 432,
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1161,7 +1161,7 @@
       "slug": "n26",
       "job_count": 125,
       "open_job_count": 16,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1169,8 +1169,8 @@
       "source_board": "greenhouse",
       "slug": "neo4j",
       "job_count": 128,
-      "open_job_count": 56,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "open_job_count": 54,
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1179,7 +1179,7 @@
       "slug": "newrelic",
       "job_count": 140,
       "open_job_count": 34,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1188,7 +1188,7 @@
       "slug": "ntd",
       "job_count": 6,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -1198,7 +1198,7 @@
       "slug": "numab",
       "job_count": 1,
       "open_job_count": 1,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1207,7 +1207,7 @@
       "slug": "okta",
       "job_count": 835,
       "open_job_count": 309,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1216,7 +1216,7 @@
       "slug": "onrunning",
       "job_count": 236,
       "open_job_count": 92,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1225,7 +1225,7 @@
       "slug": "pagerduty",
       "job_count": 103,
       "open_job_count": 47,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1233,8 +1233,8 @@
       "source_board": "greenhouse",
       "slug": "pendo",
       "job_count": 49,
-      "open_job_count": 20,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "open_job_count": 19,
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1243,7 +1243,7 @@
       "slug": "planetscale",
       "job_count": 18,
       "open_job_count": 6,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1252,7 +1252,7 @@
       "slug": "postscript",
       "job_count": 13,
       "open_job_count": 5,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1261,7 +1261,7 @@
       "slug": "proto",
       "job_count": 4,
       "open_job_count": 1,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1270,7 +1270,7 @@
       "slug": "rab",
       "job_count": 4,
       "open_job_count": 3,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1279,7 +1279,7 @@
       "slug": "remotecom",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -1289,7 +1289,7 @@
       "slug": "scaleai",
       "job_count": 275,
       "open_job_count": 151,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1298,7 +1298,7 @@
       "slug": "scandit",
       "job_count": 49,
       "open_job_count": 12,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1307,7 +1307,7 @@
       "slug": "scout24",
       "job_count": 49,
       "open_job_count": 12,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1316,7 +1316,7 @@
       "slug": "sigmacomputing",
       "job_count": 110,
       "open_job_count": 79,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1325,7 +1325,7 @@
       "slug": "squirro",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -1335,7 +1335,7 @@
       "slug": "stabilityai",
       "job_count": 12,
       "open_job_count": 5,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1344,7 +1344,7 @@
       "slug": "starburst",
       "job_count": 56,
       "open_job_count": 28,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1353,7 +1353,7 @@
       "slug": "storyblok",
       "job_count": 25,
       "open_job_count": 9,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1361,8 +1361,8 @@
       "source_board": "greenhouse",
       "slug": "stripe",
       "job_count": 1408,
-      "open_job_count": 721,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "open_job_count": 720,
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1371,7 +1371,7 @@
       "slug": "sunrise",
       "job_count": 50,
       "open_job_count": 18,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1380,7 +1380,7 @@
       "slug": "tca",
       "job_count": 2,
       "open_job_count": 1,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1389,7 +1389,7 @@
       "slug": "twilio",
       "job_count": 358,
       "open_job_count": 111,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1398,7 +1398,7 @@
       "slug": "typeform",
       "job_count": 17,
       "open_job_count": 6,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1407,16 +1407,16 @@
       "slug": "vaxcyte",
       "job_count": 6,
       "open_job_count": 6,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
       "company_name": "Vercel",
       "source_board": "greenhouse",
       "slug": "vercel",
-      "job_count": 137,
-      "open_job_count": 81,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "job_count": 138,
+      "open_job_count": 82,
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1425,7 +1425,7 @@
       "slug": "webflow",
       "job_count": 27,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -1435,7 +1435,7 @@
       "slug": "workato",
       "job_count": 128,
       "open_job_count": 37,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1444,7 +1444,7 @@
       "slug": "yotpo",
       "job_count": 29,
       "open_job_count": 7,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1453,7 +1453,7 @@
       "slug": "youcom",
       "job_count": 11,
       "open_job_count": 10,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1461,8 +1461,8 @@
       "source_board": "lever",
       "slug": "aero",
       "job_count": 22,
-      "open_job_count": 12,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "open_job_count": 14,
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1470,8 +1470,8 @@
       "source_board": "lever",
       "slug": "aleph",
       "job_count": 290,
-      "open_job_count": 109,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "open_job_count": 108,
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1480,7 +1480,7 @@
       "slug": "anybotics",
       "job_count": 26,
       "open_job_count": 26,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1489,7 +1489,7 @@
       "slug": "blablacar",
       "job_count": 27,
       "open_job_count": 9,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1498,7 +1498,7 @@
       "slug": "clari",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -1508,7 +1508,7 @@
       "slug": "contentsquare",
       "job_count": 57,
       "open_job_count": 18,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1517,7 +1517,7 @@
       "slug": "freshworks",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -1527,7 +1527,7 @@
       "slug": "frontify",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -1537,7 +1537,7 @@
       "slug": "labelbox",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -1547,7 +1547,7 @@
       "slug": "logrocket",
       "job_count": 9,
       "open_job_count": 8,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1556,7 +1556,7 @@
       "slug": "metabase",
       "job_count": 23,
       "open_job_count": 21,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1565,7 +1565,7 @@
       "slug": "mistral",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -1575,7 +1575,7 @@
       "slug": "neon",
       "job_count": 21,
       "open_job_count": 6,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1584,7 +1584,7 @@
       "slug": "palantir",
       "job_count": 402,
       "open_job_count": 315,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1593,7 +1593,7 @@
       "slug": "pipedrive",
       "job_count": 8,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -1603,7 +1603,7 @@
       "slug": "plaid",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -1613,7 +1613,7 @@
       "slug": "qonto",
       "job_count": 92,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -1623,7 +1623,7 @@
       "slug": "spotify",
       "job_count": 198,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -1633,7 +1633,7 @@
       "slug": "tag",
       "job_count": 8,
       "open_job_count": 6,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1642,7 +1642,7 @@
       "slug": "zurichinstruments",
       "job_count": 6,
       "open_job_count": 6,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1651,7 +1651,7 @@
       "slug": "akm",
       "job_count": 2,
       "open_job_count": 2,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1660,7 +1660,7 @@
       "slug": "athebio",
       "job_count": 1,
       "open_job_count": 1,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1669,7 +1669,7 @@
       "slug": "basilea",
       "job_count": 1,
       "open_job_count": 1,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1678,7 +1678,7 @@
       "slug": "baumgartner-partner",
       "job_count": 3,
       "open_job_count": 3,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1687,7 +1687,7 @@
       "slug": "felfel",
       "job_count": 16,
       "open_job_count": 16,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1696,7 +1696,7 @@
       "slug": "gigi",
       "job_count": 3,
       "open_job_count": 3,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1705,7 +1705,7 @@
       "slug": "isolutions",
       "job_count": 14,
       "open_job_count": 14,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1714,7 +1714,7 @@
       "slug": "personio",
       "job_count": 110,
       "open_job_count": 68,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1723,7 +1723,7 @@
       "slug": "speedgoat",
       "job_count": 5,
       "open_job_count": 5,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1732,7 +1732,7 @@
       "slug": "ten23-health",
       "job_count": 14,
       "open_job_count": 14,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1741,7 +1741,7 @@
       "slug": "thepool",
       "job_count": 1,
       "open_job_count": 1,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1750,7 +1750,7 @@
       "slug": "unex-lighting",
       "job_count": 3,
       "open_job_count": 3,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1759,7 +1759,7 @@
       "slug": "yinyang",
       "job_count": 3,
       "open_job_count": 3,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1767,8 +1767,8 @@
       "source_board": "recruitee",
       "slug": "channable",
       "job_count": 20,
-      "open_job_count": 8,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "open_job_count": 7,
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1777,7 +1777,7 @@
       "slug": "climeworks",
       "job_count": 21,
       "open_job_count": 2,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1786,7 +1786,7 @@
       "slug": "deepl",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -1796,7 +1796,7 @@
       "slug": "elca",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -1806,7 +1806,7 @@
       "slug": "flink",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -1815,8 +1815,8 @@
       "source_board": "recruitee",
       "slug": "kuoni",
       "job_count": 130,
-      "open_job_count": 75,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "open_job_count": 74,
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1825,7 +1825,7 @@
       "slug": "logrocket",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -1835,7 +1835,7 @@
       "slug": "make",
       "job_count": 4,
       "open_job_count": 2,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1844,7 +1844,7 @@
       "slug": "memo",
       "job_count": 3,
       "open_job_count": 3,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1853,7 +1853,7 @@
       "slug": "mstudio",
       "job_count": 10,
       "open_job_count": 10,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1862,7 +1862,7 @@
       "slug": "personio",
       "job_count": 1,
       "open_job_count": 1,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1871,7 +1871,7 @@
       "slug": "skycellag",
       "job_count": 3,
       "open_job_count": 2,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1880,7 +1880,7 @@
       "slug": "swisscom",
       "job_count": 23,
       "open_job_count": 5,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1889,7 +1889,7 @@
       "slug": "vip",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -1897,9 +1897,9 @@
       "company_name": "Audemars Piguet",
       "source_board": "smartrecruiters",
       "slug": "audemarspiguet",
-      "job_count": 241,
-      "open_job_count": 100,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "job_count": 242,
+      "open_job_count": 99,
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1908,16 +1908,16 @@
       "slug": "bellacasa",
       "job_count": 1,
       "open_job_count": 1,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
       "company_name": "Bosch Group",
       "source_board": "smartrecruiters",
       "slug": "BoschGroup",
-      "job_count": 12255,
-      "open_job_count": 3924,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "job_count": 12296,
+      "open_job_count": 3942,
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1926,7 +1926,7 @@
       "slug": "canva",
       "job_count": 255,
       "open_job_count": 30,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1935,7 +1935,7 @@
       "slug": "cciconsulting",
       "job_count": 20,
       "open_job_count": 20,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1944,7 +1944,7 @@
       "slug": "conforama",
       "job_count": 158,
       "open_job_count": 153,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1953,7 +1953,7 @@
       "slug": "crealogix",
       "job_count": 19,
       "open_job_count": 9,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1962,7 +1962,7 @@
       "slug": "dataiku",
       "job_count": 1,
       "open_job_count": 1,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1970,8 +1970,8 @@
       "source_board": "smartrecruiters",
       "slug": "deliveryhero",
       "job_count": 2967,
-      "open_job_count": 802,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "open_job_count": 785,
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1979,8 +1979,8 @@
       "source_board": "smartrecruiters",
       "slug": "evolution",
       "job_count": 381,
-      "open_job_count": 272,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "open_job_count": 271,
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1989,7 +1989,7 @@
       "slug": "freshworks",
       "job_count": 340,
       "open_job_count": 116,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -1998,7 +1998,7 @@
       "slug": "gainsight",
       "job_count": 1,
       "open_job_count": 1,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -2007,7 +2007,7 @@
       "slug": "glean",
       "job_count": 1,
       "open_job_count": 1,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -2016,7 +2016,7 @@
       "slug": "meritis",
       "job_count": 500,
       "open_job_count": 147,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -2025,7 +2025,7 @@
       "slug": "newrelic",
       "job_count": 3,
       "open_job_count": 3,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -2034,7 +2034,7 @@
       "slug": "nexthink",
       "job_count": 219,
       "open_job_count": 61,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -2043,7 +2043,7 @@
       "slug": "onda",
       "job_count": 2,
       "open_job_count": 2,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -2052,7 +2052,7 @@
       "slug": "palantir",
       "job_count": 10,
       "open_job_count": 10,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -2060,17 +2060,17 @@
       "source_board": "smartrecruiters",
       "slug": "prt",
       "job_count": 29,
-      "open_job_count": 11,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "open_job_count": 10,
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
       "company_name": "SGS Group",
       "source_board": "smartrecruiters",
       "slug": "sgs",
-      "job_count": 8329,
-      "open_job_count": 3185,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "job_count": 8336,
+      "open_job_count": 3161,
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -2079,7 +2079,7 @@
       "slug": "SmartRecruiters",
       "job_count": 7,
       "open_job_count": 1,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -2088,7 +2088,7 @@
       "slug": "swissquote",
       "job_count": 126,
       "open_job_count": 48,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -2096,17 +2096,17 @@
       "source_board": "smartrecruiters",
       "slug": "vitol",
       "job_count": 68,
-      "open_job_count": 36,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "open_job_count": 35,
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
       "company_name": "Wise",
       "source_board": "smartrecruiters",
       "slug": "wise",
-      "job_count": 1601,
-      "open_job_count": 269,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "job_count": 1602,
+      "open_job_count": 263,
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -2115,7 +2115,7 @@
       "slug": "workato",
       "job_count": 6,
       "open_job_count": 6,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -2124,7 +2124,7 @@
       "slug": "11teamsports",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2134,7 +2134,7 @@
       "slug": "aced",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2144,7 +2144,7 @@
       "slug": "actelion",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2154,7 +2154,7 @@
       "slug": "ad",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2164,7 +2164,7 @@
       "slug": "adams",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2174,7 +2174,7 @@
       "slug": "adas",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2184,7 +2184,7 @@
       "slug": "admin",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2194,7 +2194,7 @@
       "slug": "admiral",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2204,7 +2204,7 @@
       "slug": "ados",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2214,7 +2214,7 @@
       "slug": "advance",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2224,7 +2224,7 @@
       "slug": "adyen",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2234,7 +2234,7 @@
       "slug": "airbnb",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2244,7 +2244,7 @@
       "slug": "airbyte",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2254,7 +2254,7 @@
       "slug": "albex",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2264,7 +2264,7 @@
       "slug": "aleph",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2274,7 +2274,7 @@
       "slug": "alexandra",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2284,7 +2284,7 @@
       "slug": "algolia",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2294,7 +2294,7 @@
       "slug": "alteryx",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2304,7 +2304,7 @@
       "slug": "amatus",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2313,8 +2313,8 @@
       "source_board": "workable",
       "slug": "amazingcarecareers",
       "job_count": 375,
-      "open_job_count": 251,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "open_job_count": 250,
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -2323,7 +2323,7 @@
       "slug": "amcor",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2333,7 +2333,7 @@
       "slug": "archetype",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2343,7 +2343,7 @@
       "slug": "aro",
       "job_count": 7,
       "open_job_count": 2,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -2352,7 +2352,7 @@
       "slug": "artic",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2362,7 +2362,7 @@
       "slug": "asana",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2372,7 +2372,7 @@
       "slug": "ascendis-pharma",
       "job_count": 1,
       "open_job_count": 1,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -2381,7 +2381,7 @@
       "slug": "ascent",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-27T00:00:00+00:00"
     },
@@ -2391,7 +2391,7 @@
       "slug": "asec",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2401,7 +2401,7 @@
       "slug": "autodesk",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2411,7 +2411,7 @@
       "slug": "ava-women",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2421,7 +2421,7 @@
       "slug": "avp",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2431,7 +2431,7 @@
       "slug": "axa",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2441,7 +2441,7 @@
       "slug": "barsam",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2451,7 +2451,7 @@
       "slug": "bch",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2461,7 +2461,7 @@
       "slug": "belimo",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2471,7 +2471,7 @@
       "slug": "blablacar",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2481,7 +2481,7 @@
       "slug": "brainz",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2491,7 +2491,7 @@
       "slug": "bubble",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2501,7 +2501,7 @@
       "slug": "buhler",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2511,7 +2511,7 @@
       "slug": "canva",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2521,7 +2521,7 @@
       "slug": "cartier",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2531,7 +2531,7 @@
       "slug": "celigo",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2541,7 +2541,7 @@
       "slug": "celonis",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2551,7 +2551,7 @@
       "slug": "chanel",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2561,7 +2561,7 @@
       "slug": "chargebee",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2571,7 +2571,7 @@
       "slug": "charles",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2581,7 +2581,7 @@
       "slug": "chartio",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2591,7 +2591,7 @@
       "slug": "climeworks",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2601,7 +2601,7 @@
       "slug": "cloudera",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2611,7 +2611,7 @@
       "slug": "cms-consulting",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2621,7 +2621,7 @@
       "slug": "codem",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2631,7 +2631,7 @@
       "slug": "cohere",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2641,7 +2641,7 @@
       "slug": "confluent",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2651,7 +2651,7 @@
       "slug": "conforama",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2661,7 +2661,7 @@
       "slug": "contentsquare",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2671,7 +2671,7 @@
       "slug": "credit-suisse",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2681,7 +2681,7 @@
       "slug": "datadog",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2691,7 +2691,7 @@
       "slug": "dataiku",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2701,7 +2701,7 @@
       "slug": "datarobot",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2711,7 +2711,7 @@
       "slug": "debiopharm",
       "job_count": 5,
       "open_job_count": 5,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -2720,7 +2720,7 @@
       "slug": "deel",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2730,7 +2730,7 @@
       "slug": "dietsmann",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2740,7 +2740,7 @@
       "slug": "distalmotion",
       "job_count": 13,
       "open_job_count": 13,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -2749,7 +2749,7 @@
       "slug": "doctolib",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2759,7 +2759,7 @@
       "slug": "dominion",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2769,7 +2769,7 @@
       "slug": "dormakaba",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2779,7 +2779,7 @@
       "slug": "dover",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2789,7 +2789,7 @@
       "slug": "dunex",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2799,7 +2799,7 @@
       "slug": "elastic",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2809,7 +2809,7 @@
       "slug": "elca-informatique",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2819,7 +2819,7 @@
       "slug": "ems",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2829,7 +2829,7 @@
       "slug": "explo",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2839,7 +2839,7 @@
       "slug": "fabo",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2849,7 +2849,7 @@
       "slug": "figma",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2859,7 +2859,7 @@
       "slug": "fivetran",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2869,7 +2869,7 @@
       "slug": "flyability",
       "job_count": 9,
       "open_job_count": 9,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -2878,7 +2878,7 @@
       "slug": "freshworks",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2888,7 +2888,7 @@
       "slug": "frontify",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2898,7 +2898,7 @@
       "slug": "fujifilm",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2908,7 +2908,7 @@
       "slug": "fujitsu-technology-solutions",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2918,7 +2918,7 @@
       "slug": "fullstory",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2928,7 +2928,7 @@
       "slug": "futurae",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2938,7 +2938,7 @@
       "slug": "gainsight",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2948,7 +2948,7 @@
       "slug": "getyourguide",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2958,7 +2958,7 @@
       "slug": "gif",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2968,7 +2968,7 @@
       "slug": "gitlab",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2978,7 +2978,7 @@
       "slug": "glencore",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2988,7 +2988,7 @@
       "slug": "gloria",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -2998,7 +2998,7 @@
       "slug": "gooddata",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3008,7 +3008,7 @@
       "slug": "grafana",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3018,7 +3018,7 @@
       "slug": "gucci",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3028,7 +3028,7 @@
       "slug": "gusto",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3038,7 +3038,7 @@
       "slug": "hashicorp",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3048,7 +3048,7 @@
       "slug": "hellofresh",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3058,7 +3058,7 @@
       "slug": "henrys",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3068,7 +3068,7 @@
       "slug": "hermes",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3078,7 +3078,7 @@
       "slug": "hero",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3088,7 +3088,7 @@
       "slug": "hex-technologies",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3098,7 +3098,7 @@
       "slug": "holistics",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3108,7 +3108,7 @@
       "slug": "huggingface",
       "job_count": 14,
       "open_job_count": 7,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -3117,7 +3117,7 @@
       "slug": "intercom",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3127,7 +3127,7 @@
       "slug": "ip",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-27T00:00:00+00:00"
     },
@@ -3137,7 +3137,7 @@
       "slug": "isola",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3147,7 +3147,7 @@
       "slug": "iwc",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3157,7 +3157,7 @@
       "slug": "jaeger",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3167,7 +3167,7 @@
       "slug": "japan-tobacco-international",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3177,7 +3177,7 @@
       "slug": "jps",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3187,7 +3187,7 @@
       "slug": "julius",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3197,7 +3197,7 @@
       "slug": "kawa",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3207,7 +3207,7 @@
       "slug": "khalid",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3217,7 +3217,7 @@
       "slug": "kim",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3227,7 +3227,7 @@
       "slug": "klara",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3237,7 +3237,7 @@
       "slug": "klaviyo",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3247,7 +3247,7 @@
       "slug": "kyon",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3257,7 +3257,7 @@
       "slug": "la-ruche",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3267,7 +3267,7 @@
       "slug": "laura",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3277,7 +3277,7 @@
       "slug": "lembro",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3287,7 +3287,7 @@
       "slug": "lightspeed",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3297,7 +3297,7 @@
       "slug": "liip",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3307,7 +3307,7 @@
       "slug": "linco",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3317,7 +3317,7 @@
       "slug": "loreal",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3327,7 +3327,7 @@
       "slug": "louis-vuitton",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3337,7 +3337,7 @@
       "slug": "lula",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3347,7 +3347,7 @@
       "slug": "make",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3357,7 +3357,7 @@
       "slug": "mediatrix",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3367,7 +3367,7 @@
       "slug": "meilisearch",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3377,7 +3377,7 @@
       "slug": "memo",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3387,7 +3387,7 @@
       "slug": "mercury",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3397,7 +3397,7 @@
       "slug": "metabase",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3407,7 +3407,7 @@
       "slug": "metanord",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3417,7 +3417,7 @@
       "slug": "midland",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3427,7 +3427,7 @@
       "slug": "migros",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3437,7 +3437,7 @@
       "slug": "miro",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3447,7 +3447,7 @@
       "slug": "mode",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3457,7 +3457,7 @@
       "slug": "mongodb",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3467,7 +3467,7 @@
       "slug": "mulesoft",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3477,7 +3477,7 @@
       "slug": "n26",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3487,7 +3487,7 @@
       "slug": "n8n",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3497,7 +3497,7 @@
       "slug": "neon",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3507,7 +3507,7 @@
       "slug": "nespresso",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3517,7 +3517,7 @@
       "slug": "nestle",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3527,7 +3527,7 @@
       "slug": "netcetera",
       "job_count": 48,
       "open_job_count": 38,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -3536,7 +3536,7 @@
       "slug": "new-media",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3546,7 +3546,7 @@
       "slug": "new-relic",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3556,7 +3556,7 @@
       "slug": "nexthink",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3566,7 +3566,7 @@
       "slug": "nmc",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3576,7 +3576,7 @@
       "slug": "notion",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3586,7 +3586,7 @@
       "slug": "novamont",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3596,7 +3596,7 @@
       "slug": "ntd",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3606,7 +3606,7 @@
       "slug": "oculis",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3616,7 +3616,7 @@
       "slug": "okta",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3626,7 +3626,7 @@
       "slug": "omega",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3636,7 +3636,7 @@
       "slug": "onda",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3646,7 +3646,7 @@
       "slug": "osea",
       "job_count": 8,
       "open_job_count": 4,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -3655,7 +3655,7 @@
       "slug": "paca",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3665,7 +3665,7 @@
       "slug": "paddle",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3675,7 +3675,7 @@
       "slug": "pagerduty",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3685,7 +3685,7 @@
       "slug": "paros",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3695,7 +3695,7 @@
       "slug": "peerless",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3705,7 +3705,7 @@
       "slug": "pendo",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3715,7 +3715,7 @@
       "slug": "pensa",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3725,7 +3725,7 @@
       "slug": "personio",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3735,7 +3735,7 @@
       "slug": "philip-morris-international",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3745,7 +3745,7 @@
       "slug": "piaget",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3755,7 +3755,7 @@
       "slug": "plaid",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3765,7 +3765,7 @@
       "slug": "prada",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3775,7 +3775,7 @@
       "slug": "prefect",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3785,7 +3785,7 @@
       "slug": "presto",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3795,7 +3795,7 @@
       "slug": "pricehubble",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3805,7 +3805,7 @@
       "slug": "proto",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3815,7 +3815,7 @@
       "slug": "prt",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3825,7 +3825,7 @@
       "slug": "ptm",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3835,7 +3835,7 @@
       "slug": "puzzle",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3845,7 +3845,7 @@
       "slug": "pvo",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3855,7 +3855,7 @@
       "slug": "qdrant",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3865,7 +3865,7 @@
       "slug": "qonto",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3875,7 +3875,7 @@
       "slug": "rab",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3885,7 +3885,7 @@
       "slug": "raiffeisen",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3895,7 +3895,7 @@
       "slug": "railway",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3905,7 +3905,7 @@
       "slug": "recurly",
       "job_count": 16,
       "open_job_count": 6,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -3914,7 +3914,7 @@
       "slug": "redpanda",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3924,7 +3924,7 @@
       "slug": "render",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3934,7 +3934,7 @@
       "slug": "revolut",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3944,7 +3944,7 @@
       "slug": "ricardo",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3954,7 +3954,7 @@
       "slug": "richard",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3964,7 +3964,7 @@
       "slug": "ringier",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3974,7 +3974,7 @@
       "slug": "rippling",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3984,7 +3984,7 @@
       "slug": "rod",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -3994,7 +3994,7 @@
       "slug": "runway",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -4004,7 +4004,7 @@
       "slug": "sabo",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -4014,7 +4014,7 @@
       "slug": "sabra",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -4024,7 +4024,7 @@
       "slug": "salt",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -4034,7 +4034,7 @@
       "slug": "sandoz",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -4044,7 +4044,7 @@
       "slug": "scale",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -4054,7 +4054,7 @@
       "slug": "scandit",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -4064,7 +4064,7 @@
       "slug": "schindler",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -4074,7 +4074,7 @@
       "slug": "segment",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -4084,7 +4084,7 @@
       "slug": "selecta",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-29T00:00:00+00:00"
     },
@@ -4094,7 +4094,7 @@
       "slug": "selma",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -4104,7 +4104,7 @@
       "slug": "sentry",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -4114,7 +4114,7 @@
       "slug": "sgs",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -4124,7 +4124,7 @@
       "slug": "sigma-computing",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -4134,7 +4134,7 @@
       "slug": "sisense",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -4144,7 +4144,7 @@
       "slug": "sisu",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -4154,7 +4154,7 @@
       "slug": "sitel",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -4164,7 +4164,7 @@
       "slug": "six",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -4174,7 +4174,7 @@
       "slug": "smallpdf",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -4184,7 +4184,7 @@
       "slug": "smartpension",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -4194,7 +4194,7 @@
       "slug": "softec",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -4204,7 +4204,7 @@
       "slug": "solidus",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -4214,7 +4214,7 @@
       "slug": "sonesta",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -4224,7 +4224,7 @@
       "slug": "sonova",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -4233,8 +4233,8 @@
       "source_board": "workable",
       "slug": "sophia-genetics",
       "job_count": 56,
-      "open_job_count": 55,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "open_job_count": 54,
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -4243,7 +4243,7 @@
       "slug": "squirro",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -4253,7 +4253,7 @@
       "slug": "stability",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -4263,7 +4263,7 @@
       "slug": "straumann-group",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -4273,7 +4273,7 @@
       "slug": "stripe",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -4283,7 +4283,7 @@
       "slug": "sunrise",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -4293,7 +4293,7 @@
       "slug": "supertext",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -4303,7 +4303,7 @@
       "slug": "swarovski",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -4313,7 +4313,7 @@
       "slug": "swatchgroup",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -4323,7 +4323,7 @@
       "slug": "swicon",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -4333,7 +4333,7 @@
       "slug": "swiss-re",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -4343,7 +4343,7 @@
       "slug": "tag-heuer",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -4353,7 +4353,7 @@
       "slug": "thoughtspot",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -4363,7 +4363,7 @@
       "slug": "tim",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -4373,7 +4373,7 @@
       "slug": "travelperk",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -4383,7 +4383,7 @@
       "slug": "true-wealth",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -4393,7 +4393,7 @@
       "slug": "twilio",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -4403,7 +4403,7 @@
       "slug": "typeform",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -4413,7 +4413,7 @@
       "slug": "ubs",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -4423,7 +4423,7 @@
       "slug": "unilabs",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -4433,7 +4433,7 @@
       "slug": "unit8",
       "job_count": 7,
       "open_job_count": 7,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -4442,7 +4442,7 @@
       "slug": "usertesting",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -4452,7 +4452,7 @@
       "slug": "viana",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -4462,7 +4462,7 @@
       "slug": "visa",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -4472,7 +4472,7 @@
       "slug": "wander",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -4482,7 +4482,7 @@
       "slug": "whimsical",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -4492,7 +4492,7 @@
       "slug": "wisekey",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -4502,7 +4502,7 @@
       "slug": "workato",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -4512,7 +4512,7 @@
       "slug": "wti",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -4522,7 +4522,7 @@
       "slug": "zalando",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -4532,7 +4532,7 @@
       "slug": "zapier",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -4542,7 +4542,7 @@
       "slug": "zendesk",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -4552,7 +4552,7 @@
       "slug": "zenith",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -4562,7 +4562,7 @@
       "slug": "zurich-insurance",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -4572,8 +4572,9 @@
       "slug": "alcon",
       "job_count": 6,
       "open_job_count": 6,
-      "updated_at": "2026-12-29T00:00:00+00:00",
-      "last_read_complete": true
+      "updated_at": "2026-12-30T00:00:00+00:00",
+      "last_read_complete": false,
+      "unhealthy_since": "2026-12-30T00:00:00+00:00"
     },
     {
       "company_name": "Ferring",
@@ -4581,7 +4582,7 @@
       "slug": "ferring",
       "job_count": 5,
       "open_job_count": 5,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -4590,7 +4591,7 @@
       "slug": "galderma",
       "job_count": 4,
       "open_job_count": 4,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -4599,7 +4600,7 @@
       "slug": "georgfischer",
       "job_count": 18,
       "open_job_count": 18,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -4608,7 +4609,7 @@
       "slug": "hamilton",
       "job_count": 32,
       "open_job_count": 32,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -4617,7 +4618,7 @@
       "slug": "lindtspruengli",
       "job_count": 22,
       "open_job_count": 21,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -4626,7 +4627,7 @@
       "slug": "logitech",
       "job_count": 15,
       "open_job_count": 15,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -4634,17 +4635,17 @@
       "source_board": "workday",
       "slug": "lonza",
       "job_count": 238,
-      "open_job_count": 232,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "open_job_count": 230,
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
       "company_name": "Novartis",
       "source_board": "workday",
       "slug": "novartis",
-      "job_count": 40,
-      "open_job_count": 39,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "job_count": 41,
+      "open_job_count": 40,
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -4653,7 +4654,7 @@
       "slug": "nvidia",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": false,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -4663,7 +4664,7 @@
       "slug": "richemont",
       "job_count": 204,
       "open_job_count": 198,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -4672,7 +4673,7 @@
       "slug": "siegfried",
       "job_count": 17,
       "open_job_count": 16,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -4681,7 +4682,7 @@
       "slug": "sulzer",
       "job_count": 5,
       "open_job_count": 5,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": true
     },
     {
@@ -4690,7 +4691,7 @@
       "slug": "temenos",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": false,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     },
@@ -4700,7 +4701,7 @@
       "slug": "zuehlke",
       "job_count": 0,
       "open_job_count": 0,
-      "updated_at": "2026-12-29T00:00:00+00:00",
+      "updated_at": "2026-12-30T00:00:00+00:00",
       "last_read_complete": false,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
     }

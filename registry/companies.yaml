@@ -600,6 +600,12 @@ companies:
   source: discovered
   added_at: '2026-09-26T17:16:48+00:00'
   enabled: true
+- name: euNetworks AG
+  provider: greenhouse
+  slug: eunetworks
+  source: zefix
+  added_at: '2026-12-30T13:34:25+00:00'
+  enabled: true
 - name: Figma
   provider: greenhouse
   slug: figma
@@ -1143,6 +1149,12 @@ companies:
   source: zefix
   added_at: '2026-12-16T16:47:25+00:00'
   enabled: true
+- name: Triple A GmbH
+  provider: personio
+  slug: triple-a
+  source: zefix
+  added_at: '2026-12-30T13:32:51+00:00'
+  enabled: true
 - name: unex lighting AG
   provider: personio
   slug: unex-lighting
@@ -1239,6 +1251,12 @@ companies:
   slug: swisscom
   source: curated
   added_at: '2026-09-24T20:27:54+00:00'
+  enabled: true
+- name: Triple A GmbH
+  provider: recruitee
+  slug: triplea
+  source: zefix
+  added_at: '2026-12-30T13:32:50+00:00'
   enabled: true
 - name: V.I.P. SA
   provider: recruitee

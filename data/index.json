@@ -1,8 +1,8 @@
 {
-  "generated_at": "2027-01-01T06:57:14+00:00",
-  "company_count": 494,
-  "job_count": 53003,
-  "open_job_count": 20860,
+  "generated_at": "2027-01-01T19:55:41+00:00",
+  "company_count": 495,
+  "job_count": 53091,
+  "open_job_count": 20931,
   "companies": [
     {
       "company_name": "Access AG",
@@ -196,7 +196,7 @@
       "source_board": "ashby",
       "slug": "elevenlabs",
       "job_count": 311,
-      "open_job_count": 66,
+      "open_job_count": 63,
       "updated_at": "2027-01-01T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -920,7 +920,7 @@
       "source_board": "greenhouse",
       "slug": "elastic",
       "job_count": 899,
-      "open_job_count": 294,
+      "open_job_count": 293,
       "updated_at": "2027-01-01T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -994,6 +994,15 @@
       "slug": "gusto",
       "job_count": 213,
       "open_job_count": 85,
+      "updated_at": "2027-01-01T00:00:00+00:00",
+      "last_read_complete": true
+    },
+    {
+      "company_name": "Hasbro SA",
+      "source_board": "greenhouse",
+      "slug": "hasbro",
+      "job_count": 87,
+      "open_job_count": 87,
       "updated_at": "2027-01-01T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1160,7 +1169,7 @@
       "source_board": "greenhouse",
       "slug": "mongodb",
       "job_count": 877,
-      "open_job_count": 427,
+      "open_job_count": 426,
       "updated_at": "2027-01-01T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1997,8 +2006,8 @@
       "company_name": "Delivery Hero",
       "source_board": "smartrecruiters",
       "slug": "deliveryhero",
-      "job_count": 2991,
-      "open_job_count": 783,
+      "job_count": 2992,
+      "open_job_count": 784,
       "updated_at": "2027-01-01T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -2097,7 +2106,7 @@
       "source_board": "smartrecruiters",
       "slug": "sgs",
       "job_count": 8381,
-      "open_job_count": 3126,
+      "open_job_count": 3114,
       "updated_at": "2027-01-01T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -4655,7 +4664,8 @@
       "job_count": 15,
       "open_job_count": 15,
       "updated_at": "2027-01-01T00:00:00+00:00",
-      "last_read_complete": true
+      "last_read_complete": false,
+      "unhealthy_since": "2027-01-01T00:00:00+00:00"
     },
     {
       "company_name": "Lonza",

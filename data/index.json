@@ -1,8 +1,8 @@
 {
-  "generated_at": "2027-01-02T06:13:06+00:00",
-  "company_count": 495,
-  "job_count": 53094,
-  "open_job_count": 20925,
+  "generated_at": "2027-01-02T13:44:39+00:00",
+  "company_count": 496,
+  "job_count": 53096,
+  "open_job_count": 20905,
   "companies": [
     {
       "company_name": "Access AG",
@@ -690,7 +690,7 @@
       "source_board": "greenhouse",
       "slug": "algolia",
       "job_count": 66,
-      "open_job_count": 22,
+      "open_job_count": 21,
       "updated_at": "2027-01-02T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -827,7 +827,7 @@
       "source_board": "greenhouse",
       "slug": "contentful",
       "job_count": 64,
-      "open_job_count": 12,
+      "open_job_count": 7,
       "updated_at": "2027-01-02T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -872,8 +872,8 @@
       "company_name": "Datadog",
       "source_board": "greenhouse",
       "slug": "datadog",
-      "job_count": 775,
-      "open_job_count": 373,
+      "job_count": 776,
+      "open_job_count": 378,
       "updated_at": "2027-01-02T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -966,7 +966,7 @@
       "source_board": "greenhouse",
       "slug": "gitlab",
       "job_count": 574,
-      "open_job_count": 242,
+      "open_job_count": 240,
       "updated_at": "2027-01-02T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1242,7 +1242,7 @@
       "source_board": "greenhouse",
       "slug": "pagerduty",
       "job_count": 103,
-      "open_job_count": 48,
+      "open_job_count": 47,
       "updated_at": "2027-01-02T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1379,7 +1379,7 @@
       "source_board": "greenhouse",
       "slug": "stripe",
       "job_count": 1408,
-      "open_job_count": 717,
+      "open_job_count": 716,
       "updated_at": "2027-01-02T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1548,6 +1548,16 @@
       "updated_at": "2027-01-02T00:00:00+00:00",
       "last_read_complete": true,
       "unhealthy_since": "2026-12-24T00:00:00+00:00"
+    },
+    {
+      "company_name": "Index Ventures SA",
+      "source_board": "lever",
+      "slug": "indexventures",
+      "job_count": 0,
+      "open_job_count": 0,
+      "updated_at": "2027-01-02T00:00:00+00:00",
+      "last_read_complete": true,
+      "unhealthy_since": "2027-01-02T00:00:00+00:00"
     },
     {
       "company_name": "Labelbox",
@@ -1953,7 +1963,7 @@
       "source_board": "smartrecruiters",
       "slug": "BoschGroup",
       "job_count": 12361,
-      "open_job_count": 3908,
+      "open_job_count": 3907,
       "updated_at": "2027-01-02T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -1979,8 +1989,8 @@
       "company_name": "Conforama Switzerland",
       "source_board": "smartrecruiters",
       "slug": "conforama",
-      "job_count": 159,
-      "open_job_count": 151,
+      "job_count": 160,
+      "open_job_count": 152,
       "updated_at": "2027-01-02T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -2007,7 +2017,7 @@
       "source_board": "smartrecruiters",
       "slug": "deliveryhero",
       "job_count": 2992,
-      "open_job_count": 781,
+      "open_job_count": 780,
       "updated_at": "2027-01-02T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -2016,7 +2026,7 @@
       "source_board": "smartrecruiters",
       "slug": "evolution",
       "job_count": 386,
-      "open_job_count": 272,
+      "open_job_count": 271,
       "updated_at": "2027-01-02T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -2106,7 +2116,7 @@
       "source_board": "smartrecruiters",
       "slug": "sgs",
       "job_count": 8381,
-      "open_job_count": 3112,
+      "open_job_count": 3099,
       "updated_at": "2027-01-02T00:00:00+00:00",
       "last_read_complete": true
     },
@@ -4701,8 +4711,7 @@
       "job_count": 204,
       "open_job_count": 189,
       "updated_at": "2027-01-02T00:00:00+00:00",
-      "last_read_complete": false,
-      "unhealthy_since": "2027-01-02T00:00:00+00:00"
+      "last_read_complete": true
     },
     {
       "company_name": "Siegfried",
